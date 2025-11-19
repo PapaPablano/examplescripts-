@@ -1,0 +1,607 @@
+2025-11-05 08:29:05.227 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:05.282 
+  [33m[1mWarning:[0m to view this Streamlit app on a browser, run it with the following
+  command:
+
+    streamlit run scripts/comprehensive_backtest.py [ARGUMENTS]
+2025-11-05 08:29:05.282 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:05.282 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.feature_engine:[CACHE] Feature cache dir: .feature_cache
+INFO:main_production_system.dashboard.core.redis_cache_manager:[CACHE] ✅ Redis connection established
+INFO:main_production_system.dashboard.core.redis_cache_manager:[CACHE] Using Redis cache (namespace: ml_dashboard)
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:05.992694] | symbol=CRWD, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching CRWD data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for CRWD 1h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.data_infrastructure.market_calendar:✅ NYSE market calendar initialized
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: CRWD 1h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 1h/regular needs 132 trading days (191 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (132 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching CRWD from 2025-04-28 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+2025-11-05 08:29:07.125 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:07.125 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:07.125 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:07.125 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.data_infrastructure.timescale_fetcher:TimescaleDBFetcher initialized for localhost:5432/timescale
+ERROR:main_production_system.data_infrastructure.timescale_fetcher:❌ Failed to connect to TimescaleDB: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+
+WARNING:main_production_system.dashboard.core.data_pipeline:TimescaleDB fetcher not connected
+2025-11-05 08:29:07.152 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:07.152 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:07.152 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching CRWD from 2024-10-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching CRWD from 2024-03-21 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching CRWD from 2023-09-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching CRWD from 2023-02-19 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:07.152938] | symbol=CRWD, timeframe=1h, days=180 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for CRWD...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching CRWD 1h 180d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 1256 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:07.798740] | rows=1256 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:07.798870] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:07.799250] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:07.799860] | version=2.0.0 [PREPROCESS] Found 13 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:07.800530] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-849818.41, 1713536.25]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:07.800566] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:07.802080] | version=2.0.0 [PREPROCESS] Found 179 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:07.803277] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:07.803797] | version=2.0.0 [PREPROCESS] ✅ Complete: 1256/1256 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:07.804442] | rows=1256, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 1256 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[CACHE] HIT: CRWD 1h (1227 rows, 65 cols)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ Using cached features for CRWD (1227 rows)
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1227 rows, 2025-02-25 15:30:00 to 2025-11-04 20:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:29:07.813 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:07.813 Session state does not function when running a script without `streamlit run`
+2025-11-05 08:29:07.813 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:07.813 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:07.813 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:07.813 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:07.813 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:07.813 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:07.813 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:07.813734] | candles=1227, features=59 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1227 candles + 59 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:07.814092] | symbol=CRWD, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching CRWD data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for CRWD 4h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: CRWD 4h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 4h/regular needs 792 trading days (1163 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (792 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching CRWD from 2022-08-30 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching CRWD from 2019-05-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching CRWD from 2016-02-02 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching CRWD from 2012-11-01 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching CRWD from 2009-08-01 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 4h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:13.571863] | symbol=CRWD, timeframe=4h, days=730 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for CRWD...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching CRWD 4h 730d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 1454 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:13.921781] | rows=1454 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:13.921910] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:13.922272] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:13.922864] | version=2.0.0 [PREPROCESS] Found 18 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:13.923532] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-4296764.54, 7895512.95]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:13.923567] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:13.925046] | version=2.0.0 [PREPROCESS] Found 729 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:13.929183] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:13.929679] | version=2.0.0 [PREPROCESS] ✅ Complete: 1454/1454 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:13.930387] | rows=1454, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 1454 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[CACHE] HIT: CRWD 4h (1425 rows, 65 cols)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ Using cached features for CRWD (1425 rows)
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1425 rows, 2022-12-28 18:30:00 to 2025-11-04 18:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:29:13.941 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:13.941 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:13.941 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:13.941 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:13.941 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:13.941 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:13.941 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:13.941 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:13.941708] | candles=1425, features=59 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1425 candles + 59 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:13.942097] | symbol=CRWD, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching CRWD data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:13.942159] | symbol=CRWD, timeframe=1d, days=500 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for CRWD...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching CRWD 1d 500d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 500 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:14.157094] | rows=500 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:14.157229] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:14.157608] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:14.158210] | version=2.0.0 [PREPROCESS] Found 7 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:14.158901] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-9467006.19, 17830574.59]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:14.158938] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:14.160115] | version=2.0.0 [PREPROCESS] Found 112 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:14.161001] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:14.161587] | version=2.0.0 [PREPROCESS] ✅ Complete: 500/500 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:14.162055] | rows=500, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 500 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[CACHE] HIT: CRWD 1d (471 rows, 72 cols)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ Using cached features for CRWD (471 rows)
+2025-11-05 08:29:14.169 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:14.169 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:14.169 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:14.169 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:14.169 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:14.169 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:14.169 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:14.169 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:14.169248] | candles=471, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 471 candles + 66 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:14.169734] | symbol=AAPL, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching AAPL data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for AAPL 1h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: AAPL 1h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 1h/regular needs 132 trading days (191 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (132 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching AAPL from 2025-04-28 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching AAPL from 2024-10-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching AAPL from 2024-03-21 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching AAPL from 2023-09-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching AAPL from 2023-02-19 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 1h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:15.136570] | symbol=AAPL, timeframe=1h, days=180 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for AAPL...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching AAPL 1h 180d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 1256 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:15.690578] | rows=1256 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:15.690691] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:15.691015] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:15.691502] | version=2.0.0 [PREPROCESS] Found 27 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:15.692096] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-8232270.31, 20744844.20]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:15.692129] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:15.693385] | version=2.0.0 [PREPROCESS] Found 179 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:15.694428] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:15.694916] | version=2.0.0 [PREPROCESS] ✅ Complete: 1256/1256 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:15.695565] | rows=1256, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 1256 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[CACHE] HIT: AAPL 1h (1227 rows, 65 cols)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ Using cached features for AAPL (1227 rows)
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1227 rows, 2025-02-25 15:30:00 to 2025-11-04 20:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:29:15.705 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:15.705 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:15.705 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:15.705 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:15.705 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:15.705 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:15.705 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:15.705 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:15.705322] | candles=1227, features=59 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1227 candles + 59 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:15.705685] | symbol=AAPL, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching AAPL data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for AAPL 4h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: AAPL 4h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 4h/regular needs 792 trading days (1163 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (792 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching AAPL from 2022-08-30 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching AAPL from 2019-05-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching AAPL from 2016-02-02 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching AAPL from 2012-11-01 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching AAPL from 2009-08-01 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 4h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:21.458425] | symbol=AAPL, timeframe=4h, days=730 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for AAPL...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching AAPL 4h 730d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 1454 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:21.922555] | rows=1454 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:21.922672] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:21.922996] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:21.923504] | version=2.0.0 [PREPROCESS] Found 25 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:21.924125] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-14679970.09, 60790627.20]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:21.924158] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:21.925469] | version=2.0.0 [PREPROCESS] Found 729 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:21.929501] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:21.929926] | version=2.0.0 [PREPROCESS] ✅ Complete: 1454/1454 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:21.930551] | rows=1454, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 1454 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[CACHE] HIT: AAPL 4h (1425 rows, 65 cols)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ Using cached features for AAPL (1425 rows)
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1425 rows, 2022-12-28 18:30:00 to 2025-11-04 18:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:29:21.938 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:21.938 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:21.938 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:21.938 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:21.938 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:21.938 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:21.938 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:21.938 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:21.938811] | candles=1425, features=59 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1425 candles + 59 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:21.939138] | symbol=AAPL, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching AAPL data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:21.939176] | symbol=AAPL, timeframe=1d, days=500 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for AAPL...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching AAPL 1d 500d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 500 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:22.305275] | rows=500 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:22.305419] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:22.305824] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:22.306455] | version=2.0.0 [PREPROCESS] Found 9 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:22.307177] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-24866215.75, 137334220.55]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:22.307214] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:22.308378] | version=2.0.0 [PREPROCESS] Found 112 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:22.309339] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:22.309923] | version=2.0.0 [PREPROCESS] ✅ Complete: 500/500 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:22.310325] | rows=500, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 500 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[CACHE] HIT: AAPL 1d (471 rows, 72 cols)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ Using cached features for AAPL (471 rows)
+2025-11-05 08:29:22.315 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:22.315 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:22.315 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:22.315 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:22.315 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:22.315 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:22.315 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:22.315 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:22.315993] | candles=471, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 471 candles + 66 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:22.316418] | symbol=SPY, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching SPY data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for SPY 1h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: SPY 1h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 1h/regular needs 132 trading days (191 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (132 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching SPY from 2025-04-28 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching SPY from 2024-10-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching SPY from 2024-03-21 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching SPY from 2023-09-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching SPY from 2023-02-19 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 1h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:23.284701] | symbol=SPY, timeframe=1h, days=180 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for SPY...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching SPY 1h 180d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 1256 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:23.574766] | rows=1256 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:23.574888] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:23.575258] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:23.575832] | version=2.0.0 [PREPROCESS] Found 18 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:23.576448] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-7696558.02, 26591577.29]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:23.576481] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:23.577918] | version=2.0.0 [PREPROCESS] Found 179 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:23.579121] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:23.579667] | version=2.0.0 [PREPROCESS] ✅ Complete: 1256/1256 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:23.580397] | rows=1256, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 1256 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[CACHE] HIT: SPY 1h (1227 rows, 65 cols)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ Using cached features for SPY (1227 rows)
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1227 rows, 2025-02-25 15:30:00 to 2025-11-04 20:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:29:23.588 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:23.588 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:23.588 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:23.588 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:23.588 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:23.588 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:23.588 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:23.588 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:23.588999] | candles=1227, features=59 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1227 candles + 59 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:23.589421] | symbol=SPY, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching SPY data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for SPY 4h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: SPY 4h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 4h/regular needs 792 trading days (1163 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (792 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching SPY from 2022-08-30 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching SPY from 2019-05-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching SPY from 2016-02-02 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching SPY from 2012-11-01 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching SPY from 2009-08-01 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 4h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:29.366637] | symbol=SPY, timeframe=4h, days=730 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for SPY...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching SPY 4h 730d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 1454 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:29.721411] | rows=1454 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:29.721535] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:29.721897] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:29.722458] | version=2.0.0 [PREPROCESS] Found 19 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:29.723108] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-10295435.63, 71464205.11]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:29.723145] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:29.724573] | version=2.0.0 [PREPROCESS] Found 729 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:29.728496] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:29.728967] | version=2.0.0 [PREPROCESS] ✅ Complete: 1454/1454 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:29.729676] | rows=1454, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 1454 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[CACHE] HIT: SPY 4h (1425 rows, 65 cols)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ Using cached features for SPY (1425 rows)
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1425 rows, 2022-12-28 18:30:00 to 2025-11-04 18:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:29:29.742 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:29.742 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:29.742 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:29.742 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:29.742 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:29.742 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:29.742 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:29.742 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:29.742209] | candles=1425, features=59 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1425 candles + 59 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:29.742563] | symbol=SPY, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching SPY data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:29.742607] | symbol=SPY, timeframe=1d, days=500 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for SPY...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching SPY 1d 500d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 500 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:30.102840] | rows=500 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:30.102964] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:30.103313] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:30.103869] | version=2.0.0 [PREPROCESS] Found 7 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:30.104488] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-13189518.21, 141894653.41]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:30.104520] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:30.105540] | version=2.0.0 [PREPROCESS] Found 112 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:30.106312] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:30.106851] | version=2.0.0 [PREPROCESS] ✅ Complete: 500/500 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:29:30.107247] | rows=500, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 500 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[CACHE] HIT: SPY 1d (471 rows, 72 cols)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ Using cached features for SPY (471 rows)
+2025-11-05 08:29:30.112 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:30.112 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:30.112 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:30.112 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:30.112 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:30.112 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:30.112 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:30.112 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:30.112863] | candles=471, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 471 candles + 66 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:30.113301] | symbol=CRWD, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching CRWD data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for CRWD 1h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: CRWD 1h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 1h/regular needs 132 trading days (191 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (132 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching CRWD from 2025-04-28 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching CRWD from 2024-10-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching CRWD from 2024-03-21 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching CRWD from 2023-09-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching CRWD from 2023-02-19 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:31.087340] | symbol=CRWD, timeframe=1h, days=180 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for CRWD...
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1227 rows, 2025-02-25 15:30:00 to 2025-11-04 20:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:29:31.094 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:31.094 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:31.094 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:31.094 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:31.094 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:31.094 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:31.094 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:29:31.094 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:29:31.094425] | candles=1227, features=59 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1227 candles + 59 features
+WARNING:core.kaggle_hybrid_with_prophet:TensorFlow not available. BiLSTM features will be disabled.
+WARNING:core.kaggle_hybrid_with_prophet:Prophet not available. Prophet features will be disabled.
+========================================================================================================================
+🧪 COMPREHENSIVE BACKTEST: ML Stock Analysis System
+========================================================================================================================
+
+[1/5] DATA VALIDATION
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+✅ CRWD 1h :  1227 rows, 65 features, NaN:   0
+✅ CRWD 4h :  1425 rows, 65 features, NaN:   0
+✅ CRWD 1d :   471 rows, 72 features, NaN:   0
+✅ AAPL 1h :  1227 rows, 65 features, NaN:   0
+✅ AAPL 4h :  1425 rows, 65 features, NaN:   0
+✅ AAPL 1d :   471 rows, 72 features, NaN:   0
+✅ SPY 1h :  1227 rows, 65 features, NaN:   0
+✅ SPY 4h :  1425 rows, 65 features, NaN:   0
+✅ SPY 1d :   471 rows, 72 features, NaN:   0
+
+[2/5] FEATURE QUALITY ANALYSIS
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+📊 Feature Statistics for CRWD (1h):
+  Total rows: 1227
+  Total features: 65
+  Feature columns:
+    ├─ Momentum: 6 (['close_rsi_14', 'close_macd', 'close_macd_signal']...)
+    ├─ Trend: 2 (['SuperTrend', 'Volume_SMA']...)
+    ├─ Volatility: 1 (['st_atr']...)
+    ├─ Volume: 11 (['Volume', 'volume_ma_10', 'volume_ma_20']...)
+    └─ Lags: 27 (t-1 to t-5 periods)
+
+[3/5] SIGNAL ACCURACY ANALYSIS
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+📈 Price Movement Distribution (1h candles):
+  Up moves:    653 (54.1%)
+  Down moves:  555 (45.9%)
+  Random baseline (50/50): 604 / 604
+  Average move: +0.036%
+  Avg up move: +0.718%
+  Avg down move: -0.765%
+
+[4/5] FORECAST QUALITY METRICS
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+🎯 Confidence Interval Calibration:
+  90% CI should contain ~90% of actual moves
+  95% CI should contain ~95% of actual moves
+  99% CI should contain ~99% of actual moves
+
+📊 Market Volatility:
+  Hourly volatility: 1.168%
+  Expected 1h move range: 2.34% (2σ)
+  Expected daily move: 5.72%
+
+[5/5] RISK METRICS & PERFORMANCE
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+💰 Return Metrics:
+  Total return: +nan%
+  Annualized return: +nan%
+  Best day: +6.65%
+  Worst day: -8.40%
+
+⚠️ Risk Metrics:
+  Volatility (annual): 18.54%
+  Sharpe ratio: nan (>1.0 is good, >2.0 is excellent)
+  Sortino ratio: nan
+  Max drawdown: -339.09%
+  Win rate: 53.8%
+
+[6/6] MODEL SIGNAL VALIDATION
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/scripts/comprehensive_backtest.py", line 161, in <module>
+    from main_production_system.dashboard.core.model_manager import generate_signal
+ImportError: cannot import name 'generate_signal' from 'main_production_system.dashboard.core.model_manager' (/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py)

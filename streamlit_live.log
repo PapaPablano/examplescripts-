@@ -1,0 +1,63 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://192.168.1.199:8501
+  External URL: http://69.236.121.152:8501
+
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | root | Logging initialized
+[32mINFO[0m | root | Log level: INFO
+[32mINFO[0m | root | Log file: logs/dashboard.log
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | root | Logging initialized
+[32mINFO[0m | root | Log level: INFO
+[32mINFO[0m | root | Log file: logs/train_ensemble.log
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | __main__ | ✅ Critical fixes modules loaded successfully
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | root | Logging initialized
+[32mINFO[0m | root | Log level: INFO
+[32mINFO[0m | root | Log file: logs/dashboard.log
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | __main__ | ✅ Critical fixes modules loaded successfully
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | root | Logging initialized
+[32mINFO[0m | root | Log level: INFO
+[32mINFO[0m | root | Log file: logs/dashboard.log
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | __main__ | ✅ Critical fixes modules loaded successfully
+[32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | Preparing ultimate chart data for crwd...
+[32mINFO[0m | kaggle_inspired_dashboard.data.data_service | DataService initialized with yfinance provider
+[32mINFO[0m | kaggle_inspired_dashboard.data.data_service | Fetched 249 rows for crwd
+[32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | Starting advanced feature engineering pipeline...
+[32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | Adding expanding window features...
+[32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | Adding time-based features...
+[32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | Adding STL decomposition...
+[32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | Performing STL decomposition on 'close'
+[32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | ✓ STL decomposition complete
+[32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | ✓ Advanced feature engineering complete: +55 features
+[32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | DirectForecaster: 6 horizons (t+1 to t+28)
+[32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | Training 6 models in parallel...
+[32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | ✅ Trained 6 horizon-specific models
+[32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | ✓ Prophet model initialized
+[32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | Training Prophet on 249 samples
+[32mINFO[0m | cmdstanpy | Chain [1] start processing
+[32mINFO[0m | cmdstanpy | Chain [1] done processing
+[32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | ✓ Prophet training complete
+[32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | ✓ Generated 28-day forecast
+[32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | ✓ All chart data prepared
+2025-11-09 12:10:54.604 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-11-09 12:10:54.615 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.

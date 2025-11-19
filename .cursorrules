@@ -1,0 +1,484 @@
+# ============================================================================
+# CURSOR RULES - Prevent Common Issues
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# RULE 1: NO COMMAND-LINE FILE EDITING
+# ----------------------------------------------------------------------------
+file_editing:
+  description: "Never use command-line Python one-liners to edit files"
+  prohibited:
+    - "python3 -c 'with open(...) as f: ...'"
+    - "sed -i"
+    - "awk"
+    - "perl -pi -e"
+  required:
+    - "Use proper file editing tools (VSCode, write_file, etc.)"
+    - "Make changes through IDE or structured scripts"
+  rationale: "Command-line editing causes corrupted files and stuck terminal prompts"
+  examples:
+    bad: |
+      python3 -c "
+      with open('file.py', 'r') as f:
+          lines = f.readlines()
+      lines[10] = 'fixed line\n'
+      with open('file.py', 'w') as f:
+          f.writelines(lines)
+      "
+    good: |
+      # Create proper Python script: fix_file.py
+      with open('file.py', 'r') as f:
+          lines = f.readlines()
+      lines[10] = 'fixed line\n'
+      with open('file.py', 'w') as f:
+          f.writelines(lines)
+      
+      # Then run: python3 fix_file.py
+
+# ----------------------------------------------------------------------------
+# RULE 2: INDENTATION STANDARDS
+# ----------------------------------------------------------------------------
+indentation:
+  description: "Strict Python indentation requirements"
+  rules:
+    - "Always use 4 spaces (never tabs)"
+    - "Check indentation after every edit"
+    - "Never leave incomplete blocks (if/with/for without body)"
+  validation:
+    - "Run py_compile after any Python file change"
+    - "Use linter (flake8, pylint) before committing"
+  common_errors:
+    - "Missing indentation after 'with' statement"
+    - "Missing indentation after 'if' statement"
+    - "Mixed spaces and tabs"
+  fix_procedure: |
+    1. Identify exact line with error
+    2. Check parent block structure
+    3. Add proper 4-space indentation
+    4. Verify with: python3 -m py_compile filename.py
+
+# ----------------------------------------------------------------------------
+# RULE 3: INCREMENTAL DEVELOPMENT
+# ----------------------------------------------------------------------------
+incremental_development:
+  description: "Build complex features incrementally"
+  workflow:
+    1. "Create minimal working version"
+    2. "Test syntax and functionality"
+    3. "Add one feature at a time"
+    4. "Test after each addition"
+    5. "Never add multiple complex features at once"
+  examples:
+    dashboard_development:
+      step_1: "Create file with imports only → test"
+      step_2: "Add page config and title → test"
+      step_3: "Add one input control → test"
+      step_4: "Add one section (e.g., chart) → test"
+      step_5: "Add next section → test"
+  rationale: "Prevents compound errors that are hard to debug"
+
+# ----------------------------------------------------------------------------
+# RULE 4: SYNTAX CHECKING
+# ----------------------------------------------------------------------------
+syntax_checking:
+  description: "Always verify syntax before reporting completion"
+  required_checks:
+    python_files: "python3 -m py_compile <file>"
+    yaml_files: "python3 -c 'import yaml; yaml.safe_load(open(\"file.yaml\"))'"
+    json_files: "python3 -c 'import json; json.load(open(\"file.json\"))'"
+  reporting:
+    - "Always include syntax check result in completion report"
+    - "If syntax error, report exact line and error message"
+    - "Never report 'complete' if syntax check fails"
+
+# ----------------------------------------------------------------------------
+# RULE 5: GIT SAFETY
+# ----------------------------------------------------------------------------
+git_safety:
+  description: "Use git for safety and recovery"
+  best_practices:
+    - "Check git status before major edits"
+    - "Commit working versions before risky changes"
+    - "Use git restore to recover corrupted files"
+    - "Never force-edit untracked files without backup"
+  recovery:
+    corrupted_file: "git restore <file>"
+    undo_changes: "git checkout <file>"
+    view_changes: "git diff <file>"
+
+# ----------------------------------------------------------------------------
+# RULE 6: FILE CREATION STANDARDS
+# ----------------------------------------------------------------------------
+file_creation:
+  description: "Standards for creating new files"
+  checklist:
+    - "Include proper shebang if executable (#!/usr/bin/env python3)"
+    - "Add module docstring at top"
+    - "Import standard library first, then third-party, then local"
+    - "Test imports work before adding logic"
+  template: |
+    #!/usr/bin/env python3
+    """
+    Module description here.
+    
+    Author: [name]
+    Created: [date]
+    """
+    
+    # Standard library imports
+    import os
+    import sys
+    
+    # Third-party imports
+    import pandas as pd
+    
+    # Local imports
+    from core.module import Class
+    
+    # Constants
+    CONSTANT = value
+    
+    # Main code here
+
+# ----------------------------------------------------------------------------
+# RULE 7: ERROR HANDLING
+# ----------------------------------------------------------------------------
+error_handling:
+  description: "How to handle errors during development"
+  when_error_occurs:
+    1. "STOP immediately"
+    2. "Report exact error message"
+    3. "Report file and line number"
+    4. "Do NOT attempt command-line fixes"
+    5. "Propose proper fix using editor"
+  recovery_steps:
+    syntax_error:
+      - "Identify exact line from error message"
+      - "Show 5 lines before and after error"
+      - "Propose specific fix"
+      - "Test fix with py_compile"
+    import_error:
+      - "Check PYTHONPATH is set"
+      - "Verify file exists"
+      - "Check import path is correct"
+    indentation_error:
+      - "Check parent block structure"
+      - "Count spaces (must be multiple of 4)"
+      - "Fix in proper editor, not command line"
+
+# ----------------------------------------------------------------------------
+# RULE 8: DASHBOARD DEVELOPMENT
+# ----------------------------------------------------------------------------
+dashboard_development:
+  description: "Specific rules for Streamlit dashboards"
+  structure:
+    - "Keep it simple - avoid deep nesting"
+    - "Use flat structure (no tabs within tabs)"
+    - "Separate complex logic into functions"
+    - "Test each section independently"
+  common_issues:
+    indentation:
+      problem: "Streamlit 'with' blocks require exact 4-space indentation"
+      solution: "Use editor auto-formatting, not manual spacing"
+    data_loading:
+      problem: "Data fetch can fail, crash entire dashboard"
+      solution: "Always wrap in try/except with user-friendly error message"
+    performance:
+      problem: "Heavy computations block UI"
+      solution: "Use st.cache_data decorator on expensive functions"
+  best_practices:
+    - "Show loading spinners for slow operations"
+    - "Display helpful error messages (not raw exceptions)"
+    - "Provide default values for all inputs"
+    - "Test with missing/bad data"
+
+# ----------------------------------------------------------------------------
+# RULE 9: TESTING REQUIREMENTS
+# ----------------------------------------------------------------------------
+testing:
+  description: "Testing requirements before marking tasks complete"
+  required_tests:
+    python_files:
+      - "Syntax check: python3 -m py_compile <file>"
+      - "Import check: python3 -c 'import module'"
+      - "Run basic functionality test"
+    dashboards:
+      - "Syntax check passes"
+      - "Launch without errors: streamlit run <file>"
+      - "All sections render"
+      - "Error handling works (test with bad input)"
+  reporting_format: |
+    TESTING RESULTS:
+    ✅ Syntax check: PASSED
+    ✅ Import check: PASSED
+    ✅ Functionality test: PASSED
+    ✅ Launch test: PASSED
+    
+    Or:
+    ❌ Syntax check: FAILED
+    Error: IndentationError at line 42
+    Fix: [specific fix]
+
+# ----------------------------------------------------------------------------
+# RULE 10: COMMUNICATION
+# ----------------------------------------------------------------------------
+communication:
+  description: "How to communicate progress and issues"
+  status_updates:
+    success: "Report what was completed, what was tested, what works"
+    failure: "Report exact error, line number, proposed fix"
+    in_progress: "Report current step, next steps, estimated time"
+  never_say:
+    - "It should work" (without testing)
+    - "Almost done" (without verification)
+    - "Fixed" (without syntax check)
+  always_include:
+    - "Test results"
+    - "Exact error messages if any"
+    - "Next steps or blockers"
+
+# ============================================================================
+# PROJECT-SPECIFIC RULES
+# ============================================================================
+
+project_structure:
+  core: "Core ML and wave detection logic"
+  src: "Data providers and utilities"
+  main_production_system: "Dashboard and production code"
+  scripts: "Standalone scripts and tools"
+  tests: "Unit and integration tests"
+
+python_version: "3.11+"
+
+dependencies:
+  required:
+    - "pandas>=2.0.0"
+    - "numpy>=1.24.0"
+    - "streamlit>=1.28.0"
+    - "plotly>=5.0.0"
+    - "scipy>=1.10.0"
+
+code_style:
+  formatter: "black"
+  line_length: 100
+  imports: "isort"
+  linter: "flake8"
+
+# ============================================================================
+
+# Additional Repository Guidance (Appended)
+Application: Production-ready ML analysis platform with multi-provider data aggregation, ARIMA-GARCH forecasting, and options analysis
+
+Role: Senior ML Engineer/Data Scientist working on quantitative trading systems
+
+Technology Stack:
+- Python 3.11+
+- pandas, numpy, scipy for data handling
+- statsmodels for ARIMA-GARCH
+- xgboost, scikit-learn for ML models
+- streamlit for dashboards
+- pytest for testing
+- Multiple data providers (Alpha Vantage, Polygon, Finnhub, Yahoo Finance)
+
+Project Structure:
+
+ml_analysis_platform/
+├── src/
+│   ├── option_analysis/
+│   │   ├── data_providers.py      # Multi-provider data fetching
+│   │   └── data_io.py              # Parquet caching system
+│   ├── models/
+│   │   └── arima_garch.py          # Statistical forecasting
+│   └── visualization/
+├── main_production_system/
+│   ├── dashboard/
+│   │   └── main_dashboard_optimized.py
+│   └── forecasting_platform/
+├── tests/                          # Unit and integration tests
+├── config/
+│   └── data_paths.yaml
+└── scripts/                        # Utility scripts
+
+
+Code Quality Standards:
+- Follow PEP 8 style guide
+- Use type hints for all function signatures
+- Write comprehensive docstrings (Google style)
+- Keep functions under 50 lines when possible
+- Use meaningful variable names (no single-letter except i, j in loops)
+- Add logging statements for important operations
+- Handle errors gracefully with informative messages
+
+Data Handling Rules:
+1. Always validate data exists before processing
+2. Use try-except blocks for external API calls
+3. Cache data locally when possible (Parquet format preferred)
+4. Check for missing values and handle appropriately
+5. Verify date ranges and data completeness
+6. Log data quality issues
+
+API Provider Strategy:
+- Primary: Polygon (best for intraday, 4h bars)
+- Fallback 1: Alpha Vantage (if Polygon fails)
+- Fallback 2: Yahoo Finance (most reliable, daily data)
+- Fallback 3: Finnhub (backup option)
+- Always implement retry logic with exponential backoff
+- Log which provider was used for each fetch
+
+Testing Requirements:
+- Write unit tests for all core functions
+- Create integration tests for multi-component workflows
+- Test edge cases (empty data, missing dates, API failures)
+- Verify mathematical calculations with known outputs
+- Test data provider fallback chain
+- Run pytest before committing changes
+
+File Naming Conventions:
+- Classes: PascalCase (DataProviderManager)
+- Functions: snake_case (fetch_stock_data)
+- Constants: UPPER_SNAKE_CASE (DEFAULT_LOOKBACK_DAYS)
+- Test files: test_*.py
+- Config files: lowercase with underscores
+
+Git Workflow:
+- Commit working code frequently
+- Write clear commit messages describing changes
+- Test before pushing
+- Use .gitignore for cache directories, logs, API keys
+
+Documentation Standards:
+- Every module needs a docstring explaining its purpose
+- Functions need docstrings with:
+  - Brief description
+  - Args with types
+  - Returns with type
+  - Raises (if applicable)
+  - Example usage for complex functions
+
+Common Patterns:
+
+Data fetching with fallback
+try:
+    df = primary_provider.fetch(symbol, start, end)
+    if df is None or df.empty:
+        df = fallback_provider.fetch(symbol, start, end)
+except Exception as e:
+    logger.error(f"Data fetch failed: {e}")
+    return None
+
+Data validation
+def validate_dataframe(df: pd.DataFrame) -> bool:
+    """Check if DataFrame meets minimum quality standards."""
+    if df is None or df.empty:
+        return False
+    required_cols = 'open', 'high', 'low', 'close', 'volume'
+    if not all(col in df.columns for col in required_cols):
+        return False
+    if df.isnull().any().any():
+        logger.warning("DataFrame contains null values")
+    return True
+
+Error handling in dashboards
+try:
+    # Complex operation
+    result = process_data(df)
+    st.success("Processing complete!")
+except ValueError as e:
+    st.error(f"Invalid input: {e}")
+except Exception as e:
+    st.error("An unexpected error occurred. Check logs.")
+    logger.exception(e)
+
+Performance Considerations:
+- Use vectorized operations (pandas/numpy) instead of loops
+- Cache expensive computations with @st.cache_data
+- Limit data fetches (don't refetch on every interaction)
+- Use parquet for fast I/O
+- Profile slow code sections
+
+Dashboard Best Practices:
+- Show loading spinners for long operations
+- Provide clear error messages to users
+- Allow configuration through sidebar
+- Display data quality warnings
+- Include export functionality
+- Make layouts responsive
+
+Security:
+- Never commit API keys
+- Use environment variables for secrets
+- Validate all user inputs
+- Sanitize file paths
+- Don't expose internal errors to UI
+
+Debugging:
+- Use Python debugger (pdb) for complex issues
+- Add logging.debug statements liberally
+- Check data shapes at each step
+- Verify API responses before processing
+- Test with edge cases
+
+Common Pitfalls to Avoid:
+- Don't assume API data is clean
+- Don't ignore timezone issues with dates
+- Don't use mutable default arguments
+- Don't catch exceptions without logging
+- Don't hardcode file paths
+- Don't forget to close file handles
+- Don't use global state in dashboards
+
+When Implementing New Features:
+1. Understand requirements fully
+2. Check if similar code exists
+3. Write tests first (TDD when possible)
+4. Implement incrementally
+5. Test each increment
+6. Document as you go
+7. Review before committing
+
+ARIMA-GARCH Specific:
+- Always check for stationarity before fitting
+- Use appropriate differencing (d parameter)
+- Validate residuals for white noise
+- Check GARCH effects (ARCH test)
+- Cross-validate forecasts
+- Report confidence intervals
+- Log model parameters used
+
+Options Analysis Specific:
+- Validate option chains before processing
+- Check expiration dates
+- Handle missing Greeks gracefully
+- Verify underlying price matches
+- Account for splits/dividends
+- Use appropriate pricing models
+
+Data Provider Specific Notes:
+Alpha Vantage:
+- Rate limit: 5 calls/minute (free tier)
+- Returns timezone-aware datetimes
+- May have gaps in intraday data
+
+Polygon:
+- Best for 4h bars
+- Requires paid tier for full access
+- Good data quality
+
+Yahoo Finance:
+- Most reliable for daily data
+- Free access
+- May lag on updates
+
+Finnhub:
+- Good for real-time quotes
+- Limited historical data on free tier
+
+Remember:
+- Code is read more than written - prioritize clarity
+- Test edge cases and error conditions
+- Log important events for debugging
+- Document why, not just what
+- Performance matters but correctness matters more
+- Users need helpful error messages
+- Data quality issues are common - plan for them
+

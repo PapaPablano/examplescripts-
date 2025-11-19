@@ -1,0 +1,14 @@
+{
+  "timestamp": "20251107_214035",
+  "tests_passed": [
+    "Missing values OK for close",
+    "Missing values OK for volume",
+    "Missing values OK for sma_20",
+    "Missing values OK for rsi",
+    "Missing values OK for volatility",
+    "Duplicate rate OK",
+    "Drift OK: 0.0%"
+  ],
+  "tests_failed": [],
+  "all_passed": true
+}

@@ -1,0 +1,12 @@
+Best Accuracy: 57.94%
+
+Parameters:
+max_depth = 5
+learning_rate = 0.05722254612428182
+n_estimators = 150
+subsample = 0.6035430083038171
+colsample_bytree = 0.8418785406442618
+min_child_weight = 1
+gamma = 0.28280528860346865
+reg_alpha = 0.5902001512530208
+reg_lambda = 0.5269645149110974

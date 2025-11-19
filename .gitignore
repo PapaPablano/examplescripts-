@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.Trash/
+
+# Project specific
+*.pkl
+*.csv
+!garch_optimization_results*.csv
+experiments/
+models/
+cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment
+.env

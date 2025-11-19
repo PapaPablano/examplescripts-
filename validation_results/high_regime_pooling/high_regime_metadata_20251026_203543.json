@@ -1,0 +1,26 @@
+{
+  "timestamp": "20251026_203543",
+  "total_windows": 1141,
+  "tickers": [
+    "CLSK",
+    "CRWD",
+    "TSM",
+    "SMR",
+    "SOFI",
+    "DIS"
+  ],
+  "window_distribution": {
+    "CLSK": 645,
+    "CRWD": 101,
+    "SMR": 101,
+    "TSM": 99,
+    "DIS": 99,
+    "SOFI": 96
+  },
+  "date_range": {
+    "start": "0",
+    "end": "1140"
+  },
+  "features_created": 104,
+  "samples_with_features": 1135
+}

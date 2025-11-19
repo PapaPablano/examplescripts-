@@ -1,0 +1,15 @@
+{
+  "total_periods": 10,
+  "regime_distribution": {
+    "TRANSITION": 5,
+    "TRENDING": 4,
+    "RANGING": 1
+  },
+  "regime_percentages": {
+    "TRANSITION": 50.0,
+    "TRENDING": 40.0,
+    "RANGING": 10.0
+  },
+  "avg_volatility": 0.01635761032387836,
+  "avg_trend_strength": 0.0022513190909993442
+}

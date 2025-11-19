@@ -1,0 +1,102 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Data Drift Report</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; }
+                h1 { color: #388e3c; }
+                table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+                th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                th { background-color: #f2f2f2; }
+                .drifted { background-color: #ffebee; }
+                .summary { background-color: #e3f2fd; padding: 15px; border-radius: 5px; margin: 20px 0; }
+            </style>
+        </head>
+        <body>
+            <h1>✅ No Data Drift</h1>
+            
+            <div class="summary">
+                <h2>Summary</h2>
+                <p><strong>Reference Data:</strong> 1000 samples</p>
+                <p><strong>Current Data:</strong> 500 samples</p>
+                <p><strong>Features Tested:</strong> 5</p>
+                <p><strong>Drifted Features:</strong> 0</p>
+                <p><strong>Drift Threshold:</strong> p-value < 0.05</p>
+            </div>
+            
+            <h2>Feature Drift Details</h2>
+            <table>
+                <tr>
+                    <th>Feature</th>
+                    <th>Status</th>
+                    <th>P-Value</th>
+                    <th>KS Statistic</th>
+                    <th>Ref Mean</th>
+                    <th>Cur Mean</th>
+                    <th>Ref Std</th>
+                    <th>Cur Std</th>
+                </tr>
+        
+                <tr class="">
+                    <td><strong>close</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.9396</td>
+                    <td>0.0290</td>
+                    <td>100.19</td>
+                    <td>99.99</td>
+                    <td>9.79</td>
+                    <td>10.13</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>rsi</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.5639</td>
+                    <td>0.0430</td>
+                    <td>49.61</td>
+                    <td>49.09</td>
+                    <td>11.45</td>
+                    <td>11.64</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>sma_20</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.5639</td>
+                    <td>0.0430</td>
+                    <td>100.03</td>
+                    <td>99.78</td>
+                    <td>4.92</td>
+                    <td>5.30</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>volatility</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.6249</td>
+                    <td>0.0410</td>
+                    <td>2.01</td>
+                    <td>1.86</td>
+                    <td>2.00</td>
+                    <td>1.85</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>volume</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.0683</td>
+                    <td>0.0710</td>
+                    <td>5723687.06</td>
+                    <td>5169815.72</td>
+                    <td>7042249.88</td>
+                    <td>6891413.40</td>
+                </tr>
+            
+            </table>
+            <p style="margin-top: 20px; color: #666;">
+                <small>Generated using Kolmogorov-Smirnov test for distribution comparison</small>
+            </p>
+        </body>
+        </html>
+        

@@ -1,0 +1,17 @@
+{
+  "ticker": "CLSK",
+  "model_type": "balanced_production",
+  "timestamp": "2025-10-26T20:18:04.850167",
+  "total_windows": 557,
+  "mean_mae": 1.7440586328545775,
+  "mean_mae_pct": 12.786364129649211,
+  "mean_directional_accuracy": 49.38445755321877,
+  "stable_windows": 538,
+  "volatile_windows": 19,
+  "best_window_mae": 0.015583333333333105,
+  "worst_window_mae": 25.23450833333336,
+  "expected_mae_pct": 0.15,
+  "expected_direction": 49.4,
+  "mae_improvement": 12.63636412964921,
+  "direction_improvement": -0.015542446781225294
+}

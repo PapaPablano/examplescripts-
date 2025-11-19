@@ -1,0 +1,39 @@
+2025-10-26 20:08:06,499 - __main__ - INFO - Specialized Training Master initialized
+2025-10-26 20:08:06,500 - __main__ - INFO - Start time: 2025-10-26 20:08:06
+2025-10-26 20:08:06,500 - __main__ - INFO - 
+======================================================================
+2025-10-26 20:08:06,500 - __main__ - INFO - SPECIALIZED TRAINING MASTER - STARTING ALL PHASES
+2025-10-26 20:08:06,500 - __main__ - INFO - ======================================================================
+2025-10-26 20:08:06,500 - __main__ - INFO - 
+======================================================================
+2025-10-26 20:08:06,500 - __main__ - INFO - PHASE 1: SHADOW MODE DEPLOYMENT
+2025-10-26 20:08:06,500 - __main__ - INFO - ======================================================================
+2025-10-26 20:08:07,766 - main_production_system.core.walk_forward_validation - WARNING - ARIMAGARCHStudyProtocol not available
+2025-10-26 20:08:07,767 - __main__ - ERROR - Shadow mode deployment failed: [Errno 2] No such file or directory: '/Users/ericpeterson/ml_analysis_platform/validation_results/shadow_mode/shadow_deployment.log'
+2025-10-26 20:08:07,767 - __main__ - INFO - 
+======================================================================
+2025-10-26 20:08:07,767 - __main__ - INFO - PHASE 2: SOFI DIRECTIONAL TRAINING
+2025-10-26 20:08:07,767 - __main__ - INFO - ======================================================================
+2025-10-26 20:08:07,769 - __main__ - ERROR - SOFI directional training failed: [Errno 2] No such file or directory: '/Users/ericpeterson/ml_analysis_platform/validation_results/directional_tuning/sofi_tuning.log'
+2025-10-26 20:08:07,769 - __main__ - INFO - 
+======================================================================
+2025-10-26 20:08:07,769 - __main__ - INFO - PHASE 3: DIS ARIMA WEIGHT ADJUSTMENT
+2025-10-26 20:08:07,769 - __main__ - INFO - ======================================================================
+2025-10-26 20:08:07,770 - __main__ - ERROR - DIS ARIMA adjustment failed: [Errno 2] No such file or directory: '/Users/ericpeterson/ml_analysis_platform/validation_results/arima_adjustment/dis_adjustment.log'
+2025-10-26 20:08:07,770 - __main__ - INFO - 
+======================================================================
+2025-10-26 20:08:07,770 - __main__ - INFO - PHASE 4: HIGH REGIME POOLING
+2025-10-26 20:08:07,770 - __main__ - INFO - ======================================================================
+2025-10-26 20:08:07,772 - __main__ - ERROR - High regime pooling failed: [Errno 2] No such file or directory: '/Users/ericpeterson/ml_analysis_platform/validation_results/high_regime_pooling/high_regime_training.log'
+2025-10-26 20:08:07,772 - __main__ - INFO - 
+======================================================================
+2025-10-26 20:08:07,772 - __main__ - INFO - GENERATING MASTER REPORT
+2025-10-26 20:08:07,772 - __main__ - INFO - ======================================================================
+2025-10-26 20:08:07,772 - __main__ - INFO - ✓ Master report saved: validation_results/specialized_training/reports/master_report_20251026_200807.json
+2025-10-26 20:08:07,772 - __main__ - INFO - 
+======================================================================
+2025-10-26 20:08:07,772 - __main__ - INFO - SPECIALIZED TRAINING MASTER - COMPLETED
+2025-10-26 20:08:07,772 - __main__ - INFO - ======================================================================
+2025-10-26 20:08:07,772 - __main__ - INFO - Phases completed: 0/4
+2025-10-26 20:08:07,772 - __main__ - INFO - Duration: 0.0 minutes
+2025-10-26 20:08:07,772 - __main__ - WARNING - ⚠️  4 phases failed - check logs for details

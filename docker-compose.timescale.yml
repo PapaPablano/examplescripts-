@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  timescaledb:
+    image: timescale/timescaledb:latest-pg15
+    container_name: timescaledb-trading
+    environment:
+      POSTGRES_DB: market_data
+      POSTGRES_USER: ericmpterson
+      POSTGRES_PASSWORD: Stars2990#
+      PGDATA: /var/lib/postgresql/data/pgdata
+    volumes:
+      - timescale_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    networks:
+      - trading-net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U trading_user -d market_data"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+networks:
+  trading-net:
+    driver: bridge
+
+volumes:
+  timescale_data:
+    driver: local
+

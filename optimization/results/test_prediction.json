@@ -1,0 +1,8 @@
+{
+  "timestamp": "2025-10-24T23:19:48.881939",
+  "ensemble_forecast": 476.0518798828125,
+  "xgboost_forecast": 476.0518798828125,
+  "arima_forecast": null,
+  "confidence_score": 0.6,
+  "directional_signal": "NEUTRAL"
+}

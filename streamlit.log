@@ -1,0 +1,19 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://192.168.1.200:8501
+  External URL: http://69.236.121.152:8501
+
+STL decomposition failed: Unable to determine period from endog
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/joblib/externals/loky/backend/resource_tracker.py:359: UserWarning: resource_tracker: There appear to be 18 leaked semlock objects to clean up at shutdown
+  warnings.warn(
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/joblib/externals/loky/backend/resource_tracker.py:359: UserWarning: resource_tracker: There appear to be 2 leaked folder objects to clean up at shutdown
+  warnings.warn(
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/vg/4j48hqwn5mlgvq8cxr5pznzm0000gn/T/joblib_memmapping_folder_52839_fb350da7e57940939c954d91d7b8f72f_8ca61545f99549878c55e8a5837ccb2c: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/vg/4j48hqwn5mlgvq8cxr5pznzm0000gn/T/joblib_memmapping_folder_52839_fb350da7e57940939c954d91d7b8f72f_31428bee64e34c7a84e74dd9d33ccf5d: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")

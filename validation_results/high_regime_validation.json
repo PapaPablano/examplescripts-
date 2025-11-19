@@ -1,0 +1,14 @@
+{
+  "CLSK_high_windows": {
+    "directional_accuracy": 50.0,
+    "high_windows": 4,
+    "total_windows": 325,
+    "mean_mae": 1.418542328897436
+  },
+  "CRWD_high_windows": {
+    "directional_accuracy": 0,
+    "high_windows": 0,
+    "total_windows": 18,
+    "mean_mae": 24.453630460185206
+  }
+}

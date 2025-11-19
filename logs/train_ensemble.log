@@ -1,0 +1,514 @@
+2025-11-07 22:14:08 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:14:08 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:14:08 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:14:08 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-07 22:14:08 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:14:25 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:14:25 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:14:25 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:14:25 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-07 22:14:25 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:14:25 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:268 | ======================================================================
+2025-11-07 22:14:25 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:269 | TRAINING WITH ALL CRITICAL FIXES (M5 Kaggle Methods)
+2025-11-07 22:14:25 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:270 | ======================================================================
+2025-11-07 22:14:25 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:279 | Dataset: 186 samples, 7 features
+2025-11-07 22:14:25 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:282 | 
+🔄 Fix #2: Walk-Forward Cross-Validation
+2025-11-07 22:14:25 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | __init__:42 | Walk-Forward CV: 3 splits, 28 days test, 0 days gap
+2025-11-07 22:14:25 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:286 | 
+🤖 Fix #1: LightGBM with linear_tree=True
+2025-11-07 22:14:25 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | __init__:36 | ✓ linear_tree=True: Model can extrapolate for time series
+2025-11-07 22:14:57 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:14:57 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:14:57 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:14:57 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-07 22:14:57 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:14:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:268 | ======================================================================
+2025-11-07 22:14:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:269 | TRAINING WITH ALL CRITICAL FIXES (M5 Kaggle Methods)
+2025-11-07 22:14:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:270 | ======================================================================
+2025-11-07 22:14:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:279 | Dataset: 186 samples, 7 features
+2025-11-07 22:14:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:282 | 
+🔄 Fix #2: Walk-Forward Cross-Validation
+2025-11-07 22:14:57 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | __init__:42 | Walk-Forward CV: 3 splits, 28 days test, 0 days gap
+2025-11-07 22:14:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:286 | 
+🤖 Fix #1: LightGBM with linear_tree=True
+2025-11-07 22:14:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | __init__:36 | ✓ linear_tree=True: Model can extrapolate for time series
+2025-11-07 22:15:22 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:15:22 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:15:22 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:15:22 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-07 22:15:22 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:268 | ======================================================================
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:269 | TRAINING WITH ALL CRITICAL FIXES (M5 Kaggle Methods)
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:270 | ======================================================================
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:279 | Dataset: 186 samples, 7 features
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:282 | 
+🔄 Fix #2: Walk-Forward Cross-Validation
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | __init__:42 | Walk-Forward CV: 3 splits, 28 days test, 0 days gap
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:286 | 
+🤖 Fix #1: LightGBM with linear_tree=True
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | __init__:36 | ✓ linear_tree=True: Model can extrapolate for time series
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 1/3: MAE=4.3296, RMSE=5.1726, R²=0.3937, Dir Acc=22.22%
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 2/3: MAE=5.9946, RMSE=6.4815, R²=0.4031, Dir Acc=55.56%
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 3/3: MAE=4.0122, RMSE=4.5174, R²=0.7347, Dir Acc=66.67%
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:161 | 
+============================================================
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:162 | Walk-Forward CV Summary:
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:163 |   MAE:  4.7788 ± 0.8694
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:164 |   RMSE: 5.3905 ± 0.8165
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:167 |   R²:   0.5105 ± 0.1586
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:168 |   Dir Acc: 48.15%
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:169 | ============================================================
+
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:296 | 
+📊 Walk-Forward CV Results:
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:297 |   MAE:     4.7788 ± 0.8694
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:298 |   RMSE:    5.3905 ± 0.8165
+2025-11-07 22:15:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:299 |   R²:      0.5105 ± 0.1586
+2025-11-07 22:15:38 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:15:38 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:15:38 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:15:38 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-07 22:15:38 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:15:38 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:268 | ======================================================================
+2025-11-07 22:15:38 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:269 | TRAINING WITH ALL CRITICAL FIXES (M5 Kaggle Methods)
+2025-11-07 22:15:38 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:270 | ======================================================================
+2025-11-07 22:15:38 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:279 | Dataset: 186 samples, 7 features
+2025-11-07 22:15:38 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:282 | 
+🔄 Fix #2: Walk-Forward Cross-Validation
+2025-11-07 22:15:38 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | __init__:42 | Walk-Forward CV: 3 splits, 28 days test, 0 days gap
+2025-11-07 22:15:38 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:286 | 
+🤖 Fix #1: LightGBM with linear_tree=True
+2025-11-07 22:15:38 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | __init__:36 | ✓ linear_tree=True: Model can extrapolate for time series
+2025-11-07 22:15:38 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 1/3: MAE=4.3296, RMSE=5.1726, R²=0.3937, Dir Acc=22.22%
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 2/3: MAE=5.9946, RMSE=6.4815, R²=0.4031, Dir Acc=55.56%
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 3/3: MAE=4.0122, RMSE=4.5174, R²=0.7347, Dir Acc=66.67%
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:161 | 
+============================================================
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:162 | Walk-Forward CV Summary:
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:163 |   MAE:  4.7788 ± 0.8694
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:164 |   RMSE: 5.3905 ± 0.8165
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:167 |   R²:   0.5105 ± 0.1586
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:168 |   Dir Acc: 48.15%
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:169 | ============================================================
+
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:296 | 
+📊 Walk-Forward CV Results:
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:297 |   MAE:     4.7788 ± 0.8694
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:298 |   RMSE:    5.3905 ± 0.8165
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:299 |   R²:      0.5105 ± 0.1586
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:300 |   Dir Acc: 48.15%
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:303 | 
+🎯 Training final LightGBM model on full dataset...
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | train:48 | Training LightGBM on 186 samples, 7 features
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | train:65 | ✓ Training complete: 100 trees
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:307 | 
+📈 Fix #5: Direct Multi-Horizon Forecasting
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:308 |   Training 28 horizon-specific models in parallel...
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 28 horizons (t+1 to t+28)
+2025-11-07 22:15:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 28 models in parallel...
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 28 horizon-specific models
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:312 |   ✅ Trained 28 models (t+1 to t+28)
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:315 | 
+🔍 Fix #3: Data Drift Detection
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:316 |   Initializing drift detector with training data...
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | __init__:44 | ✓ DriftDetector initialized
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:318 |   ✅ Drift detector ready for production monitoring
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:321 | 
+======================================================================
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:322 | TRAINING COMPLETE - ALL FIXES INTEGRATED
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:323 | ======================================================================
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:324 | 
+Models trained:
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:325 |   ✅ LightGBM (linear_tree=True) - Single-step forecasting
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:326 |   ✅ Direct Forecaster (28 models) - Multi-horizon forecasting
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:327 |   ✅ Drift Detector - Production monitoring
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:328 | 
+Validation:
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:329 |   ✅ Walk-Forward CV: 3 splits, MAPE=2.66%
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:330 |   ✅ Directional Accuracy: 48.15%
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:70 | Checking drift: Reference=186, Current=50
+2025-11-07 22:15:40 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:131 | ✓ Drift report saved: logs/drift_reports/drift_report_20251107_221540.html
+2025-11-07 22:15:40 | [33mWARNING[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:134 | ⚠️  DRIFT DETECTED: 6 features drifted (85.7%)
+2025-11-07 22:19:35 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:19:35 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:19:35 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:19:35 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-07 22:19:35 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:19:35 | [32mINFO[0m | kaggle_inspired_dashboard.app | <module>:54 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:19:59 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:19:59 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:19:59 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:19:59 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-07 22:19:59 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:19:59 | [32mINFO[0m | kaggle_inspired_dashboard.app | <module>:54 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:21:31 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:21:31 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:21:31 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:21:31 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-07 22:21:31 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:21:31 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:21:31 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-07 22:21:31 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-07 22:21:31 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-07 22:21:31 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-07 22:21:31 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-07 22:21:31 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-07 22:21:31 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-07 22:21:32 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-07 22:21:32 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-07 22:21:32 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-07 22:21:32 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-07 22:21:32 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-07 22:21:32 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-07 22:21:32 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-07 22:31:55 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:31:55 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:31:55 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:31:55 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-07 22:31:55 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:31:55 | [32mINFO[0m | kaggle_inspired_dashboard.app | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:40:54 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:40:54 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:40:54 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:40:54 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-07 22:40:54 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:40:54 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-07 22:40:54 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-07 23:18:08 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:18:08 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:18:08 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:18:08 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-07 23:18:08 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:18:08 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-07 23:18:08 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-07 23:18:40 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for crwd...
+2025-11-07 23:18:40 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:18:49 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for crwd...
+2025-11-07 23:18:49 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:18:52 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for crwd...
+2025-11-07 23:18:52 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:19:03 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for crwd...
+2025-11-07 23:19:03 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:19:03 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for crwd...
+2025-11-07 23:19:03 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:19:04 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for crwd...
+2025-11-07 23:19:04 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:27:22 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:27:22 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:27:22 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:27:22 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-07 23:27:22 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:27:22 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-07 23:27:22 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-08 03:36:02 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:36:02 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:36:02 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:36:02 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-08 03:36:02 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:36:02 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-08 03:36:02 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-08 03:47:08 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:47:08 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:47:08 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:47:08 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-08 03:47:08 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:47:08 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:47:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-08 03:47:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-08 03:47:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-08 03:47:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-08 03:47:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-08 03:47:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-08 03:47:08 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-08 03:47:09 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-08 03:47:09 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-08 03:47:09 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-08 03:47:09 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-08 03:47:09 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-08 03:47:09 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-08 03:47:09 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-08 03:51:19 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:51:19 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:51:19 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:51:19 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-08 03:51:19 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:51:19 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-08 03:51:20 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-08 05:34:43 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 05:34:43 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 05:34:43 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 05:34:43 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-08 05:34:43 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 05:34:43 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 05:34:43 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-08 05:34:43 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-08 05:34:43 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-08 05:34:43 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-08 05:34:43 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-08 05:34:43 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-08 05:34:43 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-08 05:34:44 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-08 05:34:44 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-08 05:34:44 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-08 05:34:44 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-08 05:34:44 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-08 05:34:44 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-08 05:34:44 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-08 05:34:53 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-08 05:34:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-08 05:34:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 69 rows for AAPL
+2025-11-08 05:34:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:37 | Starting advanced feature engineering pipeline...
+2025-11-08 05:34:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:42 | Adding expanding window features...
+2025-11-08 05:34:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:47 | Adding time-based features...
+2025-11-08 05:34:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:52 | Adding STL decomposition...
+2025-11-08 05:34:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:170 | Performing STL decomposition on 'close'
+2025-11-08 05:34:53 | [31mERROR[0m | kaggle_inspired_dashboard.data.stl_decomposition | stl_decompose:70 | STL decomposition failed: Unable to determine period from endog
+2025-11-08 05:34:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:204 | ✓ STL decomposition complete
+2025-11-08 05:34:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:58 | ✓ Advanced feature engineering complete: +55 features
+2025-11-08 05:34:53 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 6 horizons (t+1 to t+28)
+2025-11-08 05:34:53 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 6 models in parallel...
+2025-11-08 05:34:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 6 horizon-specific models
+2025-11-08 05:36:26 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 05:36:26 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 05:36:26 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 05:36:26 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-08 05:36:26 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 05:36:26 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-08 05:36:26 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-08 05:36:35 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-08 05:36:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-08 05:36:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 64 rows for AAPL
+2025-11-08 05:36:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:37 | Starting advanced feature engineering pipeline...
+2025-11-08 05:36:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:42 | Adding expanding window features...
+2025-11-08 05:36:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:47 | Adding time-based features...
+2025-11-08 05:36:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:52 | Adding STL decomposition...
+2025-11-08 05:36:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:170 | Performing STL decomposition on 'close'
+2025-11-08 05:36:35 | [31mERROR[0m | kaggle_inspired_dashboard.data.stl_decomposition | stl_decompose:70 | STL decomposition failed: Unable to determine period from endog
+2025-11-08 05:36:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:204 | ✓ STL decomposition complete
+2025-11-08 05:36:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:58 | ✓ Advanced feature engineering complete: +55 features
+2025-11-08 05:36:35 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 6 horizons (t+1 to t+28)
+2025-11-08 05:36:35 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 6 models in parallel...
+2025-11-08 05:36:36 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 6 horizon-specific models
+2025-11-08 05:36:36 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | __init__:63 | ✓ Prophet model initialized
+2025-11-08 05:36:36 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:85 | Training Prophet on 64 samples
+2025-11-08 05:36:36 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2104 | Chain [1] start processing
+2025-11-08 05:36:37 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2161 | Chain [1] done processing
+2025-11-08 05:36:37 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:89 | ✓ Prophet training complete
+2025-11-08 05:36:37 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | predict:117 | ✓ Generated 28-day forecast
+2025-11-08 05:36:37 | [31mERROR[0m | kaggle_inspired_dashboard.data.stl_decomposition | stl_decompose:70 | STL decomposition failed: Unable to determine period from endog
+2025-11-08 05:36:37 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:446 | ✓ All chart data prepared
+2025-11-08 05:37:53 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-08 05:37:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-08 05:37:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 128 rows for AAPL
+2025-11-08 05:37:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:37 | Starting advanced feature engineering pipeline...
+2025-11-08 05:37:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:42 | Adding expanding window features...
+2025-11-08 05:37:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:47 | Adding time-based features...
+2025-11-08 05:37:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:52 | Adding STL decomposition...
+2025-11-08 05:37:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:170 | Performing STL decomposition on 'close'
+2025-11-08 05:37:54 | [31mERROR[0m | kaggle_inspired_dashboard.data.stl_decomposition | stl_decompose:70 | STL decomposition failed: Unable to determine period from endog
+2025-11-08 05:37:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:204 | ✓ STL decomposition complete
+2025-11-08 05:37:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:58 | ✓ Advanced feature engineering complete: +55 features
+2025-11-08 05:37:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 6 horizons (t+1 to t+28)
+2025-11-08 05:37:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 6 models in parallel...
+2025-11-08 05:37:55 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 6 horizon-specific models
+2025-11-08 05:37:55 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | __init__:63 | ✓ Prophet model initialized
+2025-11-08 05:37:55 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:85 | Training Prophet on 128 samples
+2025-11-08 05:37:55 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2104 | Chain [1] start processing
+2025-11-08 05:37:55 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2161 | Chain [1] done processing
+2025-11-08 05:37:55 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:89 | ✓ Prophet training complete
+2025-11-08 05:37:55 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | predict:117 | ✓ Generated 28-day forecast
+2025-11-08 05:37:55 | [31mERROR[0m | kaggle_inspired_dashboard.data.stl_decomposition | stl_decompose:70 | STL decomposition failed: Unable to determine period from endog
+2025-11-08 05:37:55 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:446 | ✓ All chart data prepared
+2025-11-08 05:38:17 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-08 05:38:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-08 05:38:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 250 rows for AAPL
+2025-11-08 05:38:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:37 | Starting advanced feature engineering pipeline...
+2025-11-08 05:38:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:42 | Adding expanding window features...
+2025-11-08 05:38:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:47 | Adding time-based features...
+2025-11-08 05:38:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:52 | Adding STL decomposition...
+2025-11-08 05:38:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:170 | Performing STL decomposition on 'close'
+2025-11-08 05:38:17 | [31mERROR[0m | kaggle_inspired_dashboard.data.stl_decomposition | stl_decompose:70 | STL decomposition failed: Unable to determine period from endog
+2025-11-08 05:38:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:204 | ✓ STL decomposition complete
+2025-11-08 05:38:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:58 | ✓ Advanced feature engineering complete: +55 features
+2025-11-08 05:38:17 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 6 horizons (t+1 to t+28)
+2025-11-08 05:38:17 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 6 models in parallel...
+2025-11-08 05:38:18 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 6 horizon-specific models
+2025-11-08 05:38:18 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | __init__:63 | ✓ Prophet model initialized
+2025-11-08 05:38:18 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:85 | Training Prophet on 250 samples
+2025-11-08 05:38:18 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2104 | Chain [1] start processing
+2025-11-08 05:38:18 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2161 | Chain [1] done processing
+2025-11-08 05:38:18 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:89 | ✓ Prophet training complete
+2025-11-08 05:38:18 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | predict:117 | ✓ Generated 28-day forecast
+2025-11-08 05:38:18 | [31mERROR[0m | kaggle_inspired_dashboard.data.stl_decomposition | stl_decompose:70 | STL decomposition failed: Unable to determine period from endog
+2025-11-08 05:38:18 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:446 | ✓ All chart data prepared
+2025-11-08 06:22:04 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 06:22:04 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 06:22:04 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 06:22:04 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-08 06:22:04 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 06:22:04 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-08 06:22:04 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-08 06:30:49 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 06:30:49 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 06:30:49 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 06:30:49 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-08 06:30:49 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 06:30:49 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 06:31:02 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-08 06:31:02 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-08 06:31:03 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 143 rows for AAPL
+2025-11-08 06:31:03 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:37 | Starting advanced feature engineering pipeline...
+2025-11-08 06:31:03 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:42 | Adding expanding window features...
+2025-11-08 06:31:03 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:47 | Adding time-based features...
+2025-11-08 06:31:03 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:52 | Adding STL decomposition...
+2025-11-08 06:31:03 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:195 | Performing STL decomposition on 'close'
+2025-11-08 06:31:03 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:229 | ✓ STL decomposition complete
+2025-11-08 06:31:03 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:60 | ✓ Advanced feature engineering complete: +55 features
+2025-11-08 06:31:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 6 horizons (t+1 to t+28)
+2025-11-08 06:31:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 6 models in parallel...
+2025-11-08 06:31:04 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 6 horizon-specific models
+2025-11-08 06:31:04 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | __init__:63 | ✓ Prophet model initialized
+2025-11-08 06:31:04 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:85 | Training Prophet on 143 samples
+2025-11-08 06:31:04 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2104 | Chain [1] start processing
+2025-11-08 06:31:04 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2161 | Chain [1] done processing
+2025-11-08 06:31:04 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:89 | ✓ Prophet training complete
+2025-11-08 06:31:04 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | predict:117 | ✓ Generated 28-day forecast
+2025-11-08 06:31:04 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:446 | ✓ All chart data prepared
+2025-11-08 21:11:57 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 21:11:57 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 21:11:57 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 21:11:57 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-08 21:11:57 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 21:11:57 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-08 21:11:57 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:419 | Preparing ultimate chart data for AAPL...
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 249 rows for AAPL
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:37 | Starting advanced feature engineering pipeline...
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:42 | Adding expanding window features...
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:47 | Adding time-based features...
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:52 | Adding STL decomposition...
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:195 | Performing STL decomposition on 'close'
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:229 | ✓ STL decomposition complete
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:60 | ✓ Advanced feature engineering complete: +55 features
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 6 horizons (t+1 to t+28)
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 6 models in parallel...
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 6 horizon-specific models
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | __init__:63 | ✓ Prophet model initialized
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:85 | Training Prophet on 249 samples
+2025-11-08 21:11:59 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2104 | Chain [1] start processing
+2025-11-08 21:11:59 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2161 | Chain [1] done processing
+2025-11-08 21:11:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:89 | ✓ Prophet training complete
+2025-11-08 21:12:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | predict:117 | ✓ Generated 28-day forecast
+2025-11-08 21:12:00 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:455 | ✓ All chart data prepared
+2025-11-09 12:10:09 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-09 12:10:09 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-09 12:10:09 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-09 12:10:09 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/train_ensemble.log
+2025-11-09 12:10:09 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-09 12:10:09 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully

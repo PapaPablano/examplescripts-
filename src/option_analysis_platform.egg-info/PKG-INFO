@@ -1,0 +1,47 @@
+Metadata-Version: 2.4
+Name: option-analysis-platform
+Version: 0.1.0
+Summary: Predictive modeling platform for options market data
+Author: Eric Peterson
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: pandas>=2.1
+Requires-Dist: numpy>=1.26
+Requires-Dist: xgboost>=2.0
+Requires-Dist: pyarrow>=14.0
+Requires-Dist: scikit-learn>=1.3
+Provides-Extra: test
+Requires-Dist: pytest>=7.4; extra == "test"
+Requires-Dist: pytest-cov>=4.1; extra == "test"
+
+# Option Analysis Platform
+
+Predictive modeling and analytics platform for options market data, featuring feature engineering, data processing, and XGBoost-based modeling.
+
+## Project Goals
+- Standardize and validate data ingestion for options datasets.
+- Engineer stable features and compute option Greeks.
+- Train and evaluate gradient boosted tree models for pricing and risk metrics.
+- Provide dashboards (future work) for interactive visualization of model outputs.
+
+## Project Structure
+- `src/option_analysis/`: Core source code for configuration, data loading, feature engineering, modeling, and pipeline orchestration.
+- `tests/`: Automated tests.
+- `data/`: Default location for input data files.
+
+## Getting Started
+1. Create a virtual environment.
+2. Install dependencies:
+   ```bash
+   pip install -e .[test]
+   ```
+3. Run the test suite:
+   ```bash
+   pytest
+   ```
+
+## Docker Execution
+```bash
+docker build -t option-analysis-platform .
+docker run --rm option-analysis-platform
+```

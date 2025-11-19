@@ -1,0 +1,562 @@
+{
+  "top_features": [
+    "kdj_tf_any_overbought",
+    "volume_spike",
+    "kdj_oversold_50",
+    "macd_positive",
+    "kdj_j_cross_d_up_200",
+    "kdj_tf_all_oversold",
+    "kdj_overbought_5",
+    "kdj_oversold_200",
+    "bb_width",
+    "kdj_tf_cross_up_count",
+    "kdj_tf_all_bearish",
+    "kdj_j_20",
+    "exiting_low_volatility",
+    "kdj_j_cross_d_up_50",
+    "close_macd_signal",
+    "price_touch_lower_bb",
+    "kdj_j_50",
+    "kdj_k_200",
+    "volatility_20",
+    "close_bollinger_upper",
+    "higher_low",
+    "volatility_5",
+    "kdj_k_20",
+    "kdj_j_200",
+    "kdj_j_position_20",
+    "kdj_overbought_20",
+    "price_momentum_10",
+    "kdj_overbought_50",
+    "kdj_j_position_50",
+    "kdj_j_5",
+    "kdj_k_5",
+    "kdj_d_50",
+    "macd_cross_signal",
+    "kdj_d_20",
+    "kdj_tf_bullish_count",
+    "bullish_volume",
+    "kdj_j_position_200",
+    "kdj_j_cross_d_up_20",
+    "price_momentum_20",
+    "macd_histogram_positive"
+  ],
+  "feature_importance_summary": [
+    {
+      "feature": "kdj_tf_any_overbought",
+      "mean_importance": 0.04150383570231497,
+      "max_importance": 0.10641039162874222,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "volume_spike",
+      "mean_importance": 0.037606178782880306,
+      "max_importance": 0.04754013940691948,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_oversold_50",
+      "mean_importance": 0.029866407392546535,
+      "max_importance": 0.05215345695614815,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "macd_positive",
+      "mean_importance": 0.029564432566985488,
+      "max_importance": 0.050700705498456955,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_j_cross_d_up_200",
+      "mean_importance": 0.02916235150769353,
+      "max_importance": 0.04348514974117279,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "kdj_tf_all_oversold",
+      "mean_importance": 0.0289161967812106,
+      "max_importance": 0.11312127858400345,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_overbought_5",
+      "mean_importance": 0.027868013828992844,
+      "max_importance": 0.027868013828992844,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "kdj_oversold_200",
+      "mean_importance": 0.022138548083603382,
+      "max_importance": 0.03278535231947899,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "bb_width",
+      "mean_importance": 0.021641015075147152,
+      "max_importance": 0.024899335578083992,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_tf_cross_up_count",
+      "mean_importance": 0.020937799476087093,
+      "max_importance": 0.06736926734447479,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_tf_all_bearish",
+      "mean_importance": 0.020410526543855667,
+      "max_importance": 0.02981576882302761,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_j_20",
+      "mean_importance": 0.02011728845536709,
+      "max_importance": 0.02011728845536709,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "exiting_low_volatility",
+      "mean_importance": 0.019730858970433474,
+      "max_importance": 0.026872241869568825,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_j_cross_d_up_50",
+      "mean_importance": 0.01962641254067421,
+      "max_importance": 0.021588053554296494,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "close_macd_signal",
+      "mean_importance": 0.019495940767228603,
+      "max_importance": 0.02159339189529419,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "price_touch_lower_bb",
+      "mean_importance": 0.018939773552119732,
+      "max_importance": 0.02133246511220932,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_j_50",
+      "mean_importance": 0.018497859127819538,
+      "max_importance": 0.019033201038837433,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "kdj_k_200",
+      "mean_importance": 0.01847430318593979,
+      "max_importance": 0.019180528819561005,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "volatility_20",
+      "mean_importance": 0.01815878413617611,
+      "max_importance": 0.02376829832792282,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "close_bollinger_upper",
+      "mean_importance": 0.01815518783405423,
+      "max_importance": 0.019537420943379402,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "higher_low",
+      "mean_importance": 0.017986342310905457,
+      "max_importance": 0.021684663370251656,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "volatility_5",
+      "mean_importance": 0.017978826770558953,
+      "max_importance": 0.021814337000250816,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_k_20",
+      "mean_importance": 0.01780068688094616,
+      "max_importance": 0.01780068688094616,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "kdj_j_200",
+      "mean_importance": 0.017743808217346668,
+      "max_importance": 0.019123686477541924,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "kdj_j_position_20",
+      "mean_importance": 0.017707115039229393,
+      "max_importance": 0.017707115039229393,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "kdj_overbought_20",
+      "mean_importance": 0.01756339706480503,
+      "max_importance": 0.01756339706480503,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "price_momentum_10",
+      "mean_importance": 0.017379393335431814,
+      "max_importance": 0.019755039364099503,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_overbought_50",
+      "mean_importance": 0.017304503358900547,
+      "max_importance": 0.020340148359537125,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "kdj_j_position_50",
+      "mean_importance": 0.017258210573345423,
+      "max_importance": 0.019250929355621338,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "kdj_j_5",
+      "mean_importance": 0.017247159034013748,
+      "max_importance": 0.017247159034013748,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "kdj_k_5",
+      "mean_importance": 0.017226310446858406,
+      "max_importance": 0.017226310446858406,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "kdj_d_50",
+      "mean_importance": 0.017172522842884064,
+      "max_importance": 0.01753382757306099,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "macd_cross_signal",
+      "mean_importance": 0.017118031857535243,
+      "max_importance": 0.01875244826078415,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_d_20",
+      "mean_importance": 0.016655631363391876,
+      "max_importance": 0.016655631363391876,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "kdj_tf_bullish_count",
+      "mean_importance": 0.01665248186327517,
+      "max_importance": 0.022829614579677582,
+      "appears_in_n_timeframes": 8
+    },
+    {
+      "feature": "bullish_volume",
+      "mean_importance": 0.01664289296604693,
+      "max_importance": 0.02603882923722267,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_j_position_200",
+      "mean_importance": 0.016561429016292095,
+      "max_importance": 0.017896851524710655,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "kdj_j_cross_d_up_20",
+      "mean_importance": 0.016462264582514763,
+      "max_importance": 0.016462264582514763,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "price_momentum_20",
+      "mean_importance": 0.016406152164563537,
+      "max_importance": 0.0178439412266016,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "macd_histogram_positive",
+      "mean_importance": 0.016328381141647696,
+      "max_importance": 0.017615310847759247,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "bb_position",
+      "mean_importance": 0.016285282094031572,
+      "max_importance": 0.01798052340745926,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "bearish_engulfing",
+      "mean_importance": 0.016272916924208403,
+      "max_importance": 0.02283758670091629,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "bearish_volume",
+      "mean_importance": 0.01614495529793203,
+      "max_importance": 0.018629804253578186,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "lower_low",
+      "mean_importance": 0.016142594162374735,
+      "max_importance": 0.02058459259569645,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_tf_consensus_strength",
+      "mean_importance": 0.01603688602335751,
+      "max_importance": 0.023408520966768265,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "macd_acceleration",
+      "mean_importance": 0.015921853948384523,
+      "max_importance": 0.019551197066903114,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_j_minus_d_20",
+      "mean_importance": 0.01588098704814911,
+      "max_importance": 0.01588098704814911,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "kdj_tf_any_cross_down",
+      "mean_importance": 0.01585602224804461,
+      "max_importance": 0.03757287561893463,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_k_50",
+      "mean_importance": 0.01561749866232276,
+      "max_importance": 0.01631671003997326,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "kdj_j_minus_d_200",
+      "mean_importance": 0.015540480148047209,
+      "max_importance": 0.01607302390038967,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "macd_momentum",
+      "mean_importance": 0.015473431441932917,
+      "max_importance": 0.016905581578612328,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_d_200",
+      "mean_importance": 0.015441410709172487,
+      "max_importance": 0.016513532027602196,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "price_momentum_5",
+      "mean_importance": 0.015245140297338367,
+      "max_importance": 0.01871180348098278,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_j_position_5",
+      "mean_importance": 0.015234118327498436,
+      "max_importance": 0.015234118327498436,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "kdj_j_cross_d_down_200",
+      "mean_importance": 0.015216624829918146,
+      "max_importance": 0.019499899819493294,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "kdj_tf_any_cross_up",
+      "mean_importance": 0.015213728183880448,
+      "max_importance": 0.028441980481147766,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_oversold_5",
+      "mean_importance": 0.014875415712594986,
+      "max_importance": 0.014875415712594986,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "macd_histogram",
+      "mean_importance": 0.014657330699265003,
+      "max_importance": 0.03579081594944,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_d_5",
+      "mean_importance": 0.014630701392889023,
+      "max_importance": 0.014630701392889023,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "kdj_j_minus_d_50",
+      "mean_importance": 0.013736867811530828,
+      "max_importance": 0.013982836157083511,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "higher_high",
+      "mean_importance": 0.013736769556999207,
+      "max_importance": 0.017752202227711678,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_tf_all_cross_up",
+      "mean_importance": 0.013736714405240491,
+      "max_importance": 0.05040886253118515,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "volume_surge",
+      "mean_importance": 0.01334763178601861,
+      "max_importance": 0.01730712130665779,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_j_minus_d_5",
+      "mean_importance": 0.012956186197698116,
+      "max_importance": 0.012956186197698116,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "kdj_j_cross_d_up_5",
+      "mean_importance": 0.012327192351222038,
+      "max_importance": 0.012327192351222038,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "bullish_engulfing",
+      "mean_importance": 0.011153603554703295,
+      "max_importance": 0.016344282776117325,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_tf_all_cross_down",
+      "mean_importance": 0.011078623589128256,
+      "max_importance": 0.016926974058151245,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_overbought_200",
+      "mean_importance": 0.010528896935284138,
+      "max_importance": 0.017056358978152275,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "kdj_tf_all_bullish",
+      "mean_importance": 0.010497353505343199,
+      "max_importance": 0.012734043411910534,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_j_cross_d_down_5",
+      "mean_importance": 0.010491498745977879,
+      "max_importance": 0.010491498745977879,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "lower_high",
+      "mean_importance": 0.010222894605249166,
+      "max_importance": 0.011439240537583828,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_tf_all_overbought",
+      "mean_importance": 0.010205709375441074,
+      "max_importance": 0.023426836356520653,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "entering_high_volatility",
+      "mean_importance": 0.010022929171100259,
+      "max_importance": 0.011681705713272095,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "exiting_high_volatility",
+      "mean_importance": 0.009655896865297109,
+      "max_importance": 0.01905355602502823,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_j_cross_d_down_20",
+      "mean_importance": 0.008026285097002983,
+      "max_importance": 0.008026285097002983,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "kdj_j_cross_d_down_50",
+      "mean_importance": 0.007523968815803528,
+      "max_importance": 0.00951627641916275,
+      "appears_in_n_timeframes": 2
+    },
+    {
+      "feature": "kdj_oversold_20",
+      "mean_importance": 0.007416673004627228,
+      "max_importance": 0.007416673004627228,
+      "appears_in_n_timeframes": 1
+    },
+    {
+      "feature": "close_bollinger_lower",
+      "mean_importance": 0.006884355447255075,
+      "max_importance": 0.009444943629205227,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_tf_any_oversold",
+      "mean_importance": 0.005789679853478447,
+      "max_importance": 0.012412269599735737,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "macd_above_signal",
+      "mean_importance": 0.005246581742540002,
+      "max_importance": 0.005978825502097607,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "bb_squeeze",
+      "mean_importance": 0.005205023509915918,
+      "max_importance": 0.008035671897232533,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_tf_cross_down_count",
+      "mean_importance": 0.005017302930355072,
+      "max_importance": 0.020069211721420288,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "entering_low_volatility",
+      "mean_importance": 0.004613444616552442,
+      "max_importance": 0.006117121782153845,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "volume_divergence",
+      "mean_importance": 0.003302035911474377,
+      "max_importance": 0.004406976047903299,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_tf_unanimous_bearish",
+      "mean_importance": 0.0,
+      "max_importance": 0.0,
+      "appears_in_n_timeframes": 4
+    },
+    {
+      "feature": "kdj_tf_unanimous_bullish",
+      "mean_importance": 0.0,
+      "max_importance": 0.0,
+      "appears_in_n_timeframes": 4
+    }
+  ]
+}

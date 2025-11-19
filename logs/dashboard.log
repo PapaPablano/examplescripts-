@@ -1,0 +1,1784 @@
+2025-11-07 19:06:15 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:06:15 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:06:15 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:06:15 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:06:15 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:07:33 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:07:33 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:07:33 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:07:33 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:07:33 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:07:33 | [31mERROR[0m | __main__ | <module>:614 | Dashboard error: Config has no attribute 'env'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 30, in __getattr__
+    return self._data[key]
+           ~~~~~~~~~~^^^^^
+KeyError: 'env'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 612, in <module>
+    main()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 363, in main
+    controls = render_sidebar()
+               ^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 166, in render_sidebar
+    f"**Environment:** {config.env}  \n"
+                        ^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 32, in __getattr__
+    raise AttributeError(f"Config has no attribute '{key}'")
+AttributeError: Config has no attribute 'env'
+2025-11-07 19:07:36 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:07:36 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:07:36 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:07:36 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:07:36 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:07:36 | [31mERROR[0m | __main__ | <module>:614 | Dashboard error: Config has no attribute 'env'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 30, in __getattr__
+    return self._data[key]
+           ~~~~~~~~~~^^^^^
+KeyError: 'env'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 612, in <module>
+    main()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 363, in main
+    controls = render_sidebar()
+               ^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 166, in render_sidebar
+    f"**Environment:** {config.env}  \n"
+                        ^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 32, in __getattr__
+    raise AttributeError(f"Config has no attribute '{key}'")
+AttributeError: Config has no attribute 'env'
+2025-11-07 19:07:46 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:07:46 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:07:46 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:07:46 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:07:46 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:07:46 | [31mERROR[0m | __main__ | <module>:614 | Dashboard error: Config has no attribute 'env'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 30, in __getattr__
+    return self._data[key]
+           ~~~~~~~~~~^^^^^
+KeyError: 'env'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 612, in <module>
+    main()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 363, in main
+    controls = render_sidebar()
+               ^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 166, in render_sidebar
+    f"**Environment:** {config.env}  \n"
+                        ^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 32, in __getattr__
+    raise AttributeError(f"Config has no attribute '{key}'")
+AttributeError: Config has no attribute 'env'
+2025-11-07 19:07:50 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:07:50 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:07:50 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:07:50 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:07:50 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:07:50 | [31mERROR[0m | __main__ | <module>:614 | Dashboard error: Config has no attribute 'env'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 30, in __getattr__
+    return self._data[key]
+           ~~~~~~~~~~^^^^^
+KeyError: 'env'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 612, in <module>
+    main()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 363, in main
+    controls = render_sidebar()
+               ^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 166, in render_sidebar
+    f"**Environment:** {config.env}  \n"
+                        ^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 32, in __getattr__
+    raise AttributeError(f"Config has no attribute '{key}'")
+AttributeError: Config has no attribute 'env'
+2025-11-07 19:08:47 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:08:47 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:08:47 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:08:47 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:08:47 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:08:47 | [31mERROR[0m | __main__ | <module>:614 | Dashboard error: Config has no attribute 'keys'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 30, in __getattr__
+    return self._data[key]
+           ~~~~~~~~~~^^^^^
+KeyError: 'keys'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 612, in <module>
+    main()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 363, in main
+    controls = render_sidebar()
+               ^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 168, in render_sidebar
+    f"**Models:** {', '.join(config.model.ensemble_weights.keys() if config.model.ensemble_weights else [])}"
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 32, in __getattr__
+    raise AttributeError(f"Config has no attribute '{key}'")
+AttributeError: Config has no attribute 'keys'
+2025-11-07 19:09:05 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:09:05 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:09:05 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:09:05 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:09:05 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:09:05 | [31mERROR[0m | __main__ | <module>:614 | Dashboard error: Config has no attribute 'keys'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 30, in __getattr__
+    return self._data[key]
+           ~~~~~~~~~~^^^^^
+KeyError: 'keys'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 612, in <module>
+    main()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 363, in main
+    controls = render_sidebar()
+               ^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 168, in render_sidebar
+    f"**Models:** {', '.join(config.model.ensemble_weights.keys() if config.model.ensemble_weights else [])}"
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 32, in __getattr__
+    raise AttributeError(f"Config has no attribute '{key}'")
+AttributeError: Config has no attribute 'keys'
+2025-11-07 19:11:45 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:11:45 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:11:45 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:11:45 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:11:45 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:11:45 | [31mERROR[0m | __main__ | <module>:614 | Dashboard error: Config has no attribute 'max_symbols_batch'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 30, in __getattr__
+    return self._data[key]
+           ~~~~~~~~~~^^^^^
+KeyError: 'max_symbols_batch'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 612, in <module>
+    main()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 553, in main
+    api_handler = get_api_handler()
+                  ^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 228, in __call__
+    return self._get_or_create_cached_value(args, kwargs, spinner_message)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 270, in _get_or_create_cached_value
+    return self._handle_cache_miss(cache, value_key, func_args, func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 329, in _handle_cache_miss
+    computed_value = self._info.func(*func_args, **func_kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 82, in get_api_handler
+    return APIHandler()
+           ^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/api/api_handler.py", line 36, in __init__
+    self.data_service = DataService()
+                        ^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/data/integrated_service.py", line 41, in __init__
+    self._max_symbols = self.config.max_symbols_batch if self.config else 10
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 32, in __getattr__
+    raise AttributeError(f"Config has no attribute '{key}'")
+AttributeError: Config has no attribute 'max_symbols_batch'
+2025-11-07 19:12:55 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:12:55 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:12:55 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:12:55 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:12:55 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:12:55 | [31mERROR[0m | __main__ | <module>:614 | Dashboard error: Config has no attribute 'max_symbols_batch'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 30, in __getattr__
+    return self._data[key]
+           ~~~~~~~~~~^^^^^
+KeyError: 'max_symbols_batch'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 612, in <module>
+    main()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 553, in main
+    api_handler = get_api_handler()
+                  ^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 228, in __call__
+    return self._get_or_create_cached_value(args, kwargs, spinner_message)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 270, in _get_or_create_cached_value
+    return self._handle_cache_miss(cache, value_key, func_args, func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 329, in _handle_cache_miss
+    computed_value = self._info.func(*func_args, **func_kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 82, in get_api_handler
+    return APIHandler()
+           ^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/api/api_handler.py", line 36, in __init__
+    self.data_service = DataService()
+                        ^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/data/integrated_service.py", line 41, in __init__
+    self._max_symbols = self.config.max_symbols_batch if self.config else 10
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 32, in __getattr__
+    raise AttributeError(f"Config has no attribute '{key}'")
+AttributeError: Config has no attribute 'max_symbols_batch'
+2025-11-07 19:13:04 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:13:04 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:13:04 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:13:04 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:13:04 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:13:41 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:13:41 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:13:41 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:13:41 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:13:41 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:13:41 | [32mINFO[0m | __main__ | main:394 | Starting analysis for AAPL (1d)
+2025-11-07 19:13:41 | [32mINFO[0m | __main__ | main:477 | Using local model for AAPL
+2025-11-07 19:13:41 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 19:13:41 | [31mERROR[0m | kaggle_inspired_dashboard.models.model_service | _load_models:76 | Error loading models: Config has no attribute 'use_xgboost'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 30, in __getattr__
+    return self._data[key]
+           ~~~~~~~~~~^^^^^
+KeyError: 'use_xgboost'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/models/model_service.py", line 37, in _load_models
+    if self.config.use_xgboost:
+       ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 32, in __getattr__
+    raise AttributeError(f"Config has no attribute '{key}'")
+AttributeError: Config has no attribute 'use_xgboost'
+2025-11-07 19:13:41 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: []
+2025-11-07 19:13:42 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 126 rows for AAPL
+2025-11-07 19:13:42 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | engineer_features:228 | Engineered 33 features for 0 rows
+2025-11-07 19:13:42 | [31mERROR[0m | __main__ | main:497 | Local model failed for AAPL: columns overlap but no suffix specified: Index(['macd', 'macd_signal', 'close_lag_1', 'close_lag_3'], dtype='object')
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 478, in main
+    features_df = load_features(single_symbol, timeframe, lookback_days)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 228, in __call__
+    return self._get_or_create_cached_value(args, kwargs, spinner_message)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 270, in _get_or_create_cached_value
+    return self._handle_cache_miss(cache, value_key, func_args, func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 329, in _handle_cache_miss
+    computed_value = self._info.func(*func_args, **func_kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 95, in load_features
+    df = ds.fetch_and_process(
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/data/data_service.py", line 293, in fetch_and_process
+    merged = base_features.join(engineered_adv, how="inner")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/pandas/core/frame.py", line 10784, in join
+    return merge(
+           ^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/pandas/core/reshape/merge.py", line 184, in merge
+    return op.get_result(copy=copy)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/pandas/core/reshape/merge.py", line 888, in get_result
+    result = self._reindex_and_concat(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/pandas/core/reshape/merge.py", line 840, in _reindex_and_concat
+    llabels, rlabels = _items_overlap_with_suffix(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/pandas/core/reshape/merge.py", line 2721, in _items_overlap_with_suffix
+    raise ValueError(f"columns overlap but no suffix specified: {to_rename}")
+ValueError: columns overlap but no suffix specified: Index(['macd', 'macd_signal', 'close_lag_1', 'close_lag_3'], dtype='object')
+2025-11-07 19:20:59 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:20:59 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:20:59 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:20:59 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:20:59 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:20:59 | [31mERROR[0m | __main__ | <module>:614 | Dashboard error: Config has no attribute 'max_symbols_batch'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 30, in __getattr__
+    return self._data[key]
+           ~~~~~~~~~~^^^^^
+KeyError: 'max_symbols_batch'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 612, in <module>
+    main()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 553, in main
+    api_handler = get_api_handler()
+                  ^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 228, in __call__
+    return self._get_or_create_cached_value(args, kwargs, spinner_message)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 270, in _get_or_create_cached_value
+    return self._handle_cache_miss(cache, value_key, func_args, func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 329, in _handle_cache_miss
+    computed_value = self._info.func(*func_args, **func_kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 82, in get_api_handler
+    return APIHandler()
+           ^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/api/api_handler.py", line 36, in __init__
+    self.data_service = DataService()
+                        ^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/data/integrated_service.py", line 41, in __init__
+    self._max_symbols = self.config.max_symbols_batch if self.config else 10
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 32, in __getattr__
+    raise AttributeError(f"Config has no attribute '{key}'")
+AttributeError: Config has no attribute 'max_symbols_batch'
+2025-11-07 19:29:31 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:29:31 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:29:31 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:29:31 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:29:31 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:29:31 | [31mERROR[0m | __main__ | <module>:614 | Dashboard error: Config has no attribute 'max_symbols_batch'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 30, in __getattr__
+    return self._data[key]
+           ~~~~~~~~~~^^^^^
+KeyError: 'max_symbols_batch'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 612, in <module>
+    main()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 553, in main
+    api_handler = get_api_handler()
+                  ^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 228, in __call__
+    return self._get_or_create_cached_value(args, kwargs, spinner_message)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 270, in _get_or_create_cached_value
+    return self._handle_cache_miss(cache, value_key, func_args, func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/streamlit/runtime/caching/cache_utils.py", line 329, in _handle_cache_miss
+    computed_value = self._info.func(*func_args, **func_kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 82, in get_api_handler
+    return APIHandler()
+           ^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/api/api_handler.py", line 36, in __init__
+    self.data_service = DataService()
+                        ^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/data/integrated_service.py", line 41, in __init__
+    self._max_symbols = self.config.max_symbols_batch if self.config else 10
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 32, in __getattr__
+    raise AttributeError(f"Config has no attribute '{key}'")
+AttributeError: Config has no attribute 'max_symbols_batch'
+2025-11-07 19:59:57 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 19:59:57 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 19:59:57 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 19:59:57 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 19:59:57 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 19:59:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-07 19:59:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-07 19:59:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-07 19:59:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-07 19:59:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-07 19:59:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-07 19:59:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-07 19:59:58 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-07 19:59:58 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-07 19:59:58 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-07 19:59:58 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-07 19:59:58 | [31mERROR[0m | kaggle_inspired_dashboard.models.model_service | _load_models:76 | Error loading models: Config has no attribute 'use_arima_garch'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 30, in __getattr__
+    return self._data[key]
+           ~~~~~~~~~~^^^^^
+KeyError: 'use_arima_garch'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/models/model_service.py", line 69, in _load_models
+    if self.config and self.config.use_arima_garch:
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 32, in __getattr__
+    raise AttributeError(f"Config has no attribute '{key}'")
+AttributeError: Config has no attribute 'use_arima_garch'
+2025-11-07 19:59:58 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-07 19:59:58 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-07 20:00:03 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 20:00:03 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 20:00:03 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 20:00:03 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 20:00:03 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 20:00:07 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 20:00:07 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 20:00:07 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 20:00:07 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 20:00:07 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 20:00:09 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 20:00:09 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 20:00:09 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 20:00:09 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 20:00:09 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 20:00:09 | [32mINFO[0m | __main__ | main:394 | Starting analysis for CRWD (1d)
+2025-11-07 20:00:09 | [32mINFO[0m | __main__ | main:477 | Using local model for CRWD
+2025-11-07 20:00:09 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 20:00:09 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-07 20:00:09 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-07 20:00:09 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-07 20:00:09 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-07 20:00:09 | [31mERROR[0m | kaggle_inspired_dashboard.models.model_service | _load_models:76 | Error loading models: Config has no attribute 'use_arima_garch'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 30, in __getattr__
+    return self._data[key]
+           ~~~~~~~~~~^^^^^
+KeyError: 'use_arima_garch'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/models/model_service.py", line 69, in _load_models
+    if self.config and self.config.use_arima_garch:
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/config.py", line 32, in __getattr__
+    raise AttributeError(f"Config has no attribute '{key}'")
+AttributeError: Config has no attribute 'use_arima_garch'
+2025-11-07 20:00:09 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-07 20:00:10 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 126 rows for CRWD
+2025-11-07 20:00:10 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | engineer_features:228 | Engineered 33 features for 0 rows
+2025-11-07 20:00:10 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_and_process:299 | Fetch+Process complete for CRWD: base_cols=33 advanced_cols=78 merged=0 rows
+2025-11-07 20:00:10 | [33mWARNING[0m | __main__ | main:480 | No features generated for CRWD
+2025-11-07 20:00:40 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 20:00:40 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 20:00:40 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 20:00:40 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 20:00:40 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 20:00:41 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 20:00:41 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 20:00:41 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 20:00:41 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 20:00:41 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 20:00:41 | [32mINFO[0m | __main__ | main:394 | Starting analysis for CRWD (1d)
+2025-11-07 20:00:41 | [32mINFO[0m | __main__ | main:477 | Using local model for CRWD
+2025-11-07 20:00:41 | [33mWARNING[0m | __main__ | main:480 | No features generated for CRWD
+2025-11-07 21:01:00 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 21:01:00 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 21:01:00 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 21:01:00 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 21:01:00 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-07 21:01:00 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-07 21:01:05 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 21:01:05 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 21:01:05 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 21:01:05 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 21:01:05 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 21:01:12 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 21:01:12 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 21:01:12 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 21:01:12 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 21:01:12 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 21:01:15 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 21:01:15 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 21:01:15 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 21:01:15 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 21:01:15 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 21:01:15 | [32mINFO[0m | __main__ | main:394 | Starting analysis for CRWD (1d)
+2025-11-07 21:01:15 | [32mINFO[0m | __main__ | main:477 | Using local model for CRWD
+2025-11-07 21:01:15 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 21:01:15 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-07 21:01:15 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-07 21:01:15 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-07 21:01:15 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-07 21:01:15 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-07 21:01:15 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-07 21:01:16 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 126 rows for CRWD
+2025-11-07 21:01:16 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | engineer_features:240 | Engineered 33 features for 107 rows
+2025-11-07 21:01:16 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_and_process:311 | Fetch+Process complete for CRWD: base_cols=33 advanced_cols=78 merged=91 rows
+2025-11-07 21:01:16 | [33mWARNING[0m | kaggle_inspired_dashboard.models.model_service | _predict_xgboost:137 | XGBoost prediction failed, using baseline: X has 111 features, but RandomForestRegressor is expecting 66 features as input.
+2025-11-07 21:01:16 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | predict:114 | Generated predictions for CRWD: 91 points
+2025-11-07 21:01:16 | [32mINFO[0m | __main__ | main:493 | Predictions generated for CRWD: 4 points
+2025-11-07 21:01:16 | [31mERROR[0m | __main__ | <module>:614 | Dashboard error: cannot access local variable 'pd' where it is not associated with a value
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 612, in <module>
+    main()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 528, in main
+    conf = preds.get("confidence", pd.Series([None])).iloc[-1]
+                                   ^^
+UnboundLocalError: cannot access local variable 'pd' where it is not associated with a value
+2025-11-07 21:08:17 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 21:08:17 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 21:08:17 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 21:08:17 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 21:08:17 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 21:08:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1570 | ℹ️ Polygon provider available but no API key provided
+2025-11-07 21:08:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1594 | ℹ️ Alpha Vantage provider not configured (no API key)
+2025-11-07 21:08:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __post_init__:1284 | ✓ Initialized Yahoo Finance provider (no API key required)
+2025-11-07 21:08:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1610 | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+2025-11-07 21:08:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1634 | 🎯 Active provider: yahoo_finance
+2025-11-07 21:08:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | __init__:1635 | 📊 DataProviderManager ready with 1 provider(s)
+2025-11-07 21:08:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | __init__:49 | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+2025-11-07 21:08:18 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-07 21:08:18 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-07 21:08:18 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-07 21:08:18 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-07 21:08:18 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-07 21:08:18 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-07 21:08:18 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | __init__:38 | APIHandler initialized
+2025-11-07 21:08:20 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 21:08:20 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 21:08:20 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 21:08:20 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 21:08:20 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 21:08:24 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 21:08:24 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 21:08:24 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 21:08:24 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 21:08:24 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 21:08:28 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 21:08:28 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 21:08:28 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 21:08:28 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 21:08:28 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 21:08:28 | [32mINFO[0m | __main__ | main:394 | Starting analysis for CRWD (1d)
+2025-11-07 21:08:28 | [32mINFO[0m | __main__ | main:476 | Using local model for CRWD
+2025-11-07 21:08:28 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 21:08:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-07 21:08:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-07 21:08:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-07 21:08:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-07 21:08:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-07 21:08:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-07 21:08:28 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 126 rows for CRWD
+2025-11-07 21:08:28 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | engineer_features:240 | Engineered 33 features for 107 rows
+2025-11-07 21:08:28 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_and_process:311 | Fetch+Process complete for CRWD: base_cols=33 advanced_cols=78 merged=91 rows
+2025-11-07 21:08:28 | [33mWARNING[0m | kaggle_inspired_dashboard.models.model_service | _predict_xgboost:137 | XGBoost prediction failed, using baseline: X has 111 features, but RandomForestRegressor is expecting 66 features as input.
+2025-11-07 21:08:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | predict:114 | Generated predictions for CRWD: 91 points
+2025-11-07 21:08:28 | [32mINFO[0m | __main__ | main:492 | Predictions generated for CRWD: 4 points
+2025-11-07 22:19:34 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:19:34 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:19:34 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:19:34 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:19:34 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:19:59 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:19:59 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:19:59 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:19:59 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:19:59 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:21:31 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:21:31 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:21:31 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:21:31 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:21:31 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:21:35 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:21:35 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:21:35 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:21:35 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:21:35 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:21:35 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:21:38 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:21:38 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:21:38 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:21:38 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:21:38 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:21:38 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:21:42 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:21:42 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:21:42 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:21:42 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:21:42 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:21:42 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:21:42 | [32mINFO[0m | __main__ | main:601 | Starting analysis for CRWD (1d)
+2025-11-07 22:21:42 | [32mINFO[0m | __main__ | main:683 | Using local model for CRWD
+2025-11-07 22:21:42 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 22:21:42 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-07 22:21:42 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-07 22:21:42 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-07 22:21:42 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-07 22:21:42 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-07 22:21:42 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-07 22:21:43 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 126 rows for CRWD
+2025-11-07 22:21:43 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | engineer_features:240 | Engineered 33 features for 107 rows
+2025-11-07 22:21:43 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_and_process:311 | Fetch+Process complete for CRWD: base_cols=33 advanced_cols=78 merged=91 rows
+2025-11-07 22:21:43 | [33mWARNING[0m | kaggle_inspired_dashboard.models.model_service | _predict_xgboost:137 | XGBoost prediction failed, using baseline: X has 111 features, but RandomForestRegressor is expecting 66 features as input.
+2025-11-07 22:21:43 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | predict:114 | Generated predictions for CRWD: 91 points
+2025-11-07 22:21:43 | [32mINFO[0m | __main__ | main:699 | Predictions generated for CRWD: 4 points
+2025-11-07 22:21:57 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:21:57 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:21:57 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:21:57 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:21:57 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:21:57 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:21:58 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:21:58 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:21:58 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:21:58 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:21:58 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:21:58 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:21:58 | [32mINFO[0m | __main__ | main:601 | Starting analysis for CRWD (1h)
+2025-11-07 22:21:58 | [32mINFO[0m | __main__ | main:683 | Using local model for CRWD
+2025-11-07 22:21:59 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 878 rows for CRWD
+2025-11-07 22:21:59 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | engineer_features:240 | Engineered 33 features for 859 rows
+2025-11-07 22:21:59 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_and_process:311 | Fetch+Process complete for CRWD: base_cols=33 advanced_cols=78 merged=843 rows
+2025-11-07 22:21:59 | [33mWARNING[0m | kaggle_inspired_dashboard.models.model_service | _predict_xgboost:137 | XGBoost prediction failed, using baseline: X has 111 features, but RandomForestRegressor is expecting 66 features as input.
+2025-11-07 22:21:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | predict:114 | Generated predictions for CRWD: 843 points
+2025-11-07 22:21:59 | [32mINFO[0m | __main__ | main:699 | Predictions generated for CRWD: 4 points
+2025-11-07 22:21:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:268 | ======================================================================
+2025-11-07 22:21:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:269 | TRAINING WITH ALL CRITICAL FIXES (M5 Kaggle Methods)
+2025-11-07 22:21:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:270 | ======================================================================
+2025-11-07 22:21:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:279 | Dataset: 843 samples, 110 features
+2025-11-07 22:21:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:282 | 
+🔄 Fix #2: Walk-Forward Cross-Validation
+2025-11-07 22:21:59 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | __init__:42 | Walk-Forward CV: 3 splits, 28 days test, 0 days gap
+2025-11-07 22:21:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:286 | 
+🤖 Fix #1: LightGBM with linear_tree=True
+2025-11-07 22:21:59 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | __init__:36 | ✓ linear_tree=True: Model can extrapolate for time series
+2025-11-07 22:21:59 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 1/3: MAE=0.4657, RMSE=0.4988, R²=0.9981, Dir Acc=100.00%
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 2/3: MAE=0.4847, RMSE=0.4994, R²=0.9849, Dir Acc=100.00%
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 3/3: MAE=0.3579, RMSE=0.4136, R²=0.9965, Dir Acc=100.00%
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:161 | 
+============================================================
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:162 | Walk-Forward CV Summary:
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:163 |   MAE:  0.4361 ± 0.0558
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:164 |   RMSE: 0.4706 ± 0.0403
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:167 |   R²:   0.9932 ± 0.0059
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:168 |   Dir Acc: 100.00%
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:169 | ============================================================
+
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:297 | 
+📊 Walk-Forward CV Results:
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:298 |   MAE:     0.4361 ± 0.0558
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:301 |   RMSE:    0.4706 ± 0.0403
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:304 |   R²:      0.9932 ± 0.0059
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:307 |   Dir Acc: 100.00%
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:310 | 
+🎯 Training final LightGBM model on full dataset...
+2025-11-07 22:22:00 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | train:48 | Training LightGBM on 843 samples, 110 features
+2025-11-07 22:22:01 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | train:65 | ✓ Training complete: 100 trees
+2025-11-07 22:22:01 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:314 | 
+📈 Fix #5: Direct Multi-Horizon Forecasting
+2025-11-07 22:22:01 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:315 |   Training 28 horizon-specific models in parallel...
+2025-11-07 22:22:01 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 28 horizons (t+1 to t+28)
+2025-11-07 22:22:01 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 28 models in parallel...
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 28 horizon-specific models
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:319 |   ✅ Trained 28 models (t+1 to t+28)
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:322 | 
+🔍 Fix #3: Data Drift Detection
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:323 |   Initializing drift detector with training data...
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | __init__:44 | ✓ DriftDetector initialized
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:325 |   ✅ Drift detector ready for production monitoring
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:328 | 
+======================================================================
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:329 | TRAINING COMPLETE - ALL FIXES INTEGRATED
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:330 | ======================================================================
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:331 | 
+Models trained:
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:332 |   ✅ LightGBM (linear_tree=True) - Single-step forecasting
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:333 |   ✅ Direct Forecaster (28 models) - Multi-horizon forecasting
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:334 |   ✅ Drift Detector - Production monitoring
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:335 | 
+Validation:
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:336 |   ✅ Walk-Forward CV: 3 splits, MAPE=0.08%
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:339 |   ✅ Directional Accuracy: 100.00%
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:70 | Checking drift: Reference=843, Current=253
+2025-11-07 22:22:03 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:131 | ✓ Drift report saved: logs/drift_reports/drift_report_20251107_222203.html
+2025-11-07 22:22:03 | [33mWARNING[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:134 | ⚠️  DRIFT DETECTED: 81 features drifted (73.6%)
+2025-11-07 22:22:03 | [31mERROR[0m | __main__ | render_advanced_metrics:496 | Drift detection failed: 'n_features'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 475, in render_advanced_metrics
+    f"out of {drift_results['n_features']} features ({drift_results['n_drifted_features']/drift_results['n_features']*100:.1f}%)"
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'n_features'
+2025-11-07 22:22:38 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:22:38 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:22:38 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:22:38 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:22:38 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:22:38 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:22:41 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:22:41 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:22:41 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:22:41 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:22:41 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:22:41 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:22:41 | [32mINFO[0m | __main__ | main:601 | Starting analysis for CRWD (1h)
+2025-11-07 22:22:41 | [32mINFO[0m | __main__ | main:683 | Using local model for CRWD
+2025-11-07 22:22:41 | [33mWARNING[0m | kaggle_inspired_dashboard.models.model_service | _predict_xgboost:137 | XGBoost prediction failed, using baseline: X has 111 features, but RandomForestRegressor is expecting 66 features as input.
+2025-11-07 22:22:41 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | predict:114 | Generated predictions for CRWD: 843 points
+2025-11-07 22:22:41 | [32mINFO[0m | __main__ | main:699 | Predictions generated for CRWD: 4 points
+2025-11-07 22:22:41 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:70 | Checking drift: Reference=843, Current=253
+2025-11-07 22:22:41 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:131 | ✓ Drift report saved: logs/drift_reports/drift_report_20251107_222241.html
+2025-11-07 22:22:41 | [33mWARNING[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:134 | ⚠️  DRIFT DETECTED: 81 features drifted (73.6%)
+2025-11-07 22:22:41 | [31mERROR[0m | __main__ | render_advanced_metrics:496 | Drift detection failed: 'n_features'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 475, in render_advanced_metrics
+    f"out of {drift_results['n_features']} features ({drift_results['n_drifted_features']/drift_results['n_features']*100:.1f}%)"
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'n_features'
+2025-11-07 22:22:54 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:22:54 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:22:54 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:22:54 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:22:54 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:22:54 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:23:00 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:23:00 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:23:00 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:23:00 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:23:00 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:23:00 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:23:02 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:23:02 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:23:02 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:23:02 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:23:02 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:23:02 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:23:05 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:23:05 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:23:05 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:23:05 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:23:05 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:23:05 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:23:09 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:23:09 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:23:09 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:23:09 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:23:09 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:23:09 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:23:13 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:23:13 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:23:13 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:23:13 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:23:13 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:23:13 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:23:16 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:23:16 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:23:16 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:23:16 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:23:16 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:23:16 | [32mINFO[0m | __main__ | <module>:55 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:23:16 | [32mINFO[0m | __main__ | main:601 | Starting analysis for CRWD (1d)
+2025-11-07 22:23:16 | [32mINFO[0m | __main__ | main:683 | Using local model for CRWD
+2025-11-07 22:23:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 208 rows for CRWD
+2025-11-07 22:23:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | engineer_features:240 | Engineered 33 features for 189 rows
+2025-11-07 22:23:17 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_and_process:311 | Fetch+Process complete for CRWD: base_cols=33 advanced_cols=78 merged=173 rows
+2025-11-07 22:23:17 | [33mWARNING[0m | kaggle_inspired_dashboard.models.model_service | _predict_xgboost:137 | XGBoost prediction failed, using baseline: X has 111 features, but RandomForestRegressor is expecting 66 features as input.
+2025-11-07 22:23:17 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | predict:114 | Generated predictions for CRWD: 173 points
+2025-11-07 22:23:17 | [32mINFO[0m | __main__ | main:699 | Predictions generated for CRWD: 4 points
+2025-11-07 22:23:17 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:70 | Checking drift: Reference=843, Current=52
+2025-11-07 22:23:17 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:131 | ✓ Drift report saved: logs/drift_reports/drift_report_20251107_222317.html
+2025-11-07 22:23:17 | [33mWARNING[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:134 | ⚠️  DRIFT DETECTED: 92 features drifted (83.6%)
+2025-11-07 22:23:17 | [31mERROR[0m | __main__ | render_advanced_metrics:496 | Drift detection failed: 'n_features'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 475, in render_advanced_metrics
+    f"out of {drift_results['n_features']} features ({drift_results['n_drifted_features']/drift_results['n_features']*100:.1f}%)"
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'n_features'
+2025-11-07 22:31:55 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:31:55 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:31:55 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:31:55 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:31:55 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:40:54 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:40:54 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:40:54 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:40:54 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:40:54 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:41:14 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:41:14 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:41:14 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:41:14 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:41:14 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:41:14 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:41:17 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:41:17 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:41:17 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:41:17 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:41:17 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:41:17 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:41:23 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:41:23 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:41:23 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:41:23 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:41:23 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:41:23 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:41:25 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:41:25 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:41:25 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:41:25 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:41:25 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:41:25 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:41:27 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 22:41:27 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 22:41:27 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 22:41:27 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 22:41:27 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 22:41:27 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 22:41:27 | [32mINFO[0m | __main__ | main:635 | Starting analysis for CRWD (1d)
+2025-11-07 22:41:27 | [32mINFO[0m | __main__ | main:717 | Using local model for CRWD
+2025-11-07 22:41:27 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 22:41:27 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-07 22:41:27 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-07 22:41:27 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-07 22:41:27 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-07 22:41:27 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-07 22:41:27 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 208 rows for CRWD
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | engineer_features:240 | Engineered 33 features for 189 rows
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_and_process:311 | Fetch+Process complete for CRWD: base_cols=33 advanced_cols=78 merged=173 rows
+2025-11-07 22:41:28 | [33mWARNING[0m | kaggle_inspired_dashboard.models.model_service | _predict_xgboost:137 | XGBoost prediction failed, using baseline: X has 111 features, but RandomForestRegressor is expecting 66 features as input.
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | predict:114 | Generated predictions for CRWD: 173 points
+2025-11-07 22:41:28 | [32mINFO[0m | __main__ | main:733 | Predictions generated for CRWD: 4 points
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:268 | ======================================================================
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:269 | TRAINING WITH ALL CRITICAL FIXES (M5 Kaggle Methods)
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:270 | ======================================================================
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:279 | Dataset: 173 samples, 110 features
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:282 | 
+🔄 Fix #2: Walk-Forward Cross-Validation
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | __init__:42 | Walk-Forward CV: 3 splits, 28 days test, 0 days gap
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:286 | 
+🤖 Fix #1: LightGBM with linear_tree=True
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | __init__:36 | ✓ linear_tree=True: Model can extrapolate for time series
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 1/3: MAE=2.5317, RMSE=2.9474, R²=0.9783, Dir Acc=96.30%
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 2/3: MAE=1.2023, RMSE=1.5600, R²=0.9971, Dir Acc=88.89%
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 3/3: MAE=0.5769, RMSE=0.6942, R²=0.9990, Dir Acc=100.00%
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:161 | 
+============================================================
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:162 | Walk-Forward CV Summary:
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:163 |   MAE:  1.4370 ± 0.8151
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:164 |   RMSE: 1.7339 ± 0.9280
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:167 |   R²:   0.9915 ± 0.0093
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:168 |   Dir Acc: 95.06%
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:169 | ============================================================
+
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:297 | 
+📊 Walk-Forward CV Results:
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:298 |   MAE:     1.4370 ± 0.8151
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:301 |   RMSE:    1.7339 ± 0.9280
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:304 |   R²:      0.9915 ± 0.0093
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:307 |   Dir Acc: 95.06%
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:310 | 
+🎯 Training final LightGBM model on full dataset...
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | train:48 | Training LightGBM on 173 samples, 110 features
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | train:65 | ✓ Training complete: 100 trees
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:314 | 
+📈 Fix #5: Direct Multi-Horizon Forecasting
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:315 |   Training 28 horizon-specific models in parallel...
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 28 horizons (t+1 to t+28)
+2025-11-07 22:41:28 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 28 models in parallel...
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 28 horizon-specific models
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:319 |   ✅ Trained 28 models (t+1 to t+28)
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:322 | 
+🔍 Fix #3: Data Drift Detection
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:323 |   Initializing drift detector with training data...
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | __init__:44 | ✓ DriftDetector initialized
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:325 |   ✅ Drift detector ready for production monitoring
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:328 | 
+======================================================================
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:329 | TRAINING COMPLETE - ALL FIXES INTEGRATED
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:330 | ======================================================================
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:331 | 
+Models trained:
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:332 |   ✅ LightGBM (linear_tree=True) - Single-step forecasting
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:333 |   ✅ Direct Forecaster (28 models) - Multi-horizon forecasting
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:334 |   ✅ Drift Detector - Production monitoring
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:335 | 
+Validation:
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:336 |   ✅ Walk-Forward CV: 3 splits, MAPE=0.31%
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:339 |   ✅ Directional Accuracy: 95.06%
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:70 | Checking drift: Reference=173, Current=52
+2025-11-07 22:41:30 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:131 | ✓ Drift report saved: logs/drift_reports/drift_report_20251107_224130.html
+2025-11-07 22:41:30 | [33mWARNING[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:134 | ⚠️  DRIFT DETECTED: 68 features drifted (61.8%)
+2025-11-07 22:41:30 | [31mERROR[0m | __main__ | render_advanced_metrics:530 | Drift detection failed: 'n_features'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 509, in render_advanced_metrics
+    f"out of {drift_results['n_features']} features ({drift_results['n_drifted_features']/drift_results['n_features']*100:.1f}%)"
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'n_features'
+2025-11-07 23:18:07 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:18:07 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:18:07 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:18:07 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:18:07 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:19:32 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:19:32 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:19:32 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:19:32 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:19:32 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:19:32 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:19:36 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:19:36 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:19:36 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:19:36 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:19:36 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:19:36 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:19:36 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-07 23:19:36 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:19:39 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:19:39 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:19:39 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:19:39 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:19:39 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:19:39 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:19:39 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-07 23:19:39 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:19:43 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:19:43 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:19:43 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:19:43 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:19:43 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:19:43 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:19:43 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-07 23:19:43 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:19:45 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:19:45 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:19:45 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:19:45 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:19:45 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:19:45 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:19:45 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-07 23:19:45 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:19:46 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:19:46 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:19:46 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:19:46 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:19:46 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:19:46 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:19:46 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-07 23:19:46 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:19:50 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:19:50 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:19:50 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:19:50 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:19:50 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:19:50 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:19:50 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-07 23:19:50 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:19:52 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:19:52 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:19:52 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:19:52 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:19:52 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:19:52 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:19:53 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-07 23:19:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:19:54 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:19:54 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:19:54 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:19:54 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:19:54 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:19:54 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:19:54 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-07 23:19:54 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:20:09 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:20:09 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:20:09 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:20:09 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:20:09 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:20:09 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:20:11 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:20:11 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:20:11 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:20:11 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:20:11 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:20:11 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:20:14 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:20:14 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:20:14 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:20:14 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:20:14 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:20:14 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:20:17 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:20:17 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:20:17 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:20:17 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:20:17 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:20:17 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:20:24 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:20:24 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:20:24 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:20:24 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:20:24 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:20:24 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:20:32 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:20:32 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:20:32 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:20:32 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:20:32 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:20:32 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:20:35 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:20:35 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:20:35 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:20:35 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:20:35 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:20:35 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:20:35 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:20:35 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:20:35 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:20:35 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:20:35 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:20:35 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:20:59 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for CRWD...
+2025-11-07 23:20:59 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for CRWD...
+2025-11-07 23:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:21:35 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for CRWD...
+2025-11-07 23:21:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:21:35 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for CRWD...
+2025-11-07 23:21:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:21:41 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for CRWD...
+2025-11-07 23:21:41 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:21:42 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for CRWD...
+2025-11-07 23:21:42 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:21:43 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for CRWD...
+2025-11-07 23:21:43 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:22:24 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:22:24 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:22:24 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:22:24 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:22:24 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:22:24 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:22:30 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:22:30 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:22:30 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:22:30 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:22:30 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:22:30 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:22:40 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:22:40 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:22:40 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:22:40 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:22:40 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:22:40 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:22:47 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:22:47 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:22:47 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:22:47 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:22:47 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:22:47 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:22:52 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:22:52 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:22:52 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:22:52 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:22:52 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:22:52 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:23:11 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:23:11 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:23:11 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:23:11 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:23:11 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:23:11 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:23:12 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:23:12 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:23:12 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:23:12 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:23:12 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:23:12 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:23:13 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:23:13 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:23:13 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:23:13 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:23:13 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:23:13 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:23:13 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:23:13 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:23:13 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:23:13 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:23:13 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:23:13 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:23:15 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:23:15 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:23:15 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:23:15 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:23:15 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:23:15 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:23:26 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:23:26 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:23:26 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:23:26 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:23:26 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:23:26 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:23:28 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:23:28 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:23:28 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:23:28 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:23:28 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:23:28 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:23:35 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:23:35 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:23:35 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:23:35 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:23:35 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-07 23:23:35 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-07 23:23:35 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for CRWD...
+2025-11-07 23:23:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-07 23:27:21 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-07 23:27:21 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-07 23:27:21 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-07 23:27:21 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-07 23:27:21 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:33:23 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:33:23 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:33:23 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:33:23 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:33:23 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:33:23 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:33:28 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:33:28 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:33:28 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:33:28 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:33:28 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:33:28 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:33:30 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:33:30 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:33:30 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:33:30 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:33:30 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:33:30 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:33:33 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:33:33 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:33:33 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:33:33 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:33:33 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:33:33 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:33:41 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:33:41 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:33:41 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:33:41 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:33:41 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:33:41 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:33:49 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:33:49 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:33:49 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:33:49 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:33:49 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:33:49 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:33:51 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:33:51 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:33:51 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:33:51 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:33:51 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:33:51 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:34:00 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:34:00 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:34:00 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:34:00 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:34:00 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:34:00 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:34:04 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:34:04 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:34:04 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:34:04 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:34:04 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:34:04 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:34:10 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:34:10 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:34:10 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:34:10 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:34:10 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:34:10 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:34:10 | [32mINFO[0m | __main__ | main:669 | Starting analysis for CRWD (1d)
+2025-11-08 03:34:10 | [32mINFO[0m | __main__ | main:676 | Using REST API for predictions: CRWD
+2025-11-08 03:34:10 | [31mERROR[0m | __main__ | main:741 | REST API call failed for CRWD: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /predict (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x13ca930d0>: Failed to establish a new connection: [Errno 61] Connection refused'))
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connectionpool.py", line 493, in _make_request
+    conn.request(
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connection.py", line 494, in request
+    self.endheaders()
+  File "/Users/ericpeterson/.pyenv/versions/3.11.9/lib/python3.11/http/client.py", line 1298, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Users/ericpeterson/.pyenv/versions/3.11.9/lib/python3.11/http/client.py", line 1058, in _send_output
+    self.send(msg)
+  File "/Users/ericpeterson/.pyenv/versions/3.11.9/lib/python3.11/http/client.py", line 996, in send
+    self.connect()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connection.py", line 325, in connect
+    self.sock = self._new_conn()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connection.py", line 213, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object at 0x13ca930d0>: Failed to establish a new connection: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /predict (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x13ca930d0>: Failed to establish a new connection: [Errno 61] Connection refused'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 683, in main
+    resp = requests.post(
+           ^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/requests/api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/requests/adapters.py", line 677, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /predict (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x13ca930d0>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-11-08 03:34:10 | [32mINFO[0m | __main__ | main:751 | Using local model for CRWD
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 188 rows for CRWD
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | engineer_features:240 | Engineered 33 features for 169 rows
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_and_process:311 | Fetch+Process complete for CRWD: base_cols=33 advanced_cols=78 merged=153 rows
+2025-11-08 03:34:10 | [33mWARNING[0m | kaggle_inspired_dashboard.models.model_service | _predict_xgboost:137 | XGBoost prediction failed, using baseline: X has 111 features, but RandomForestRegressor is expecting 66 features as input.
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | predict:114 | Generated predictions for CRWD: 153 points
+2025-11-08 03:34:10 | [32mINFO[0m | __main__ | main:767 | Predictions generated for CRWD: 4 points
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:268 | ======================================================================
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:269 | TRAINING WITH ALL CRITICAL FIXES (M5 Kaggle Methods)
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:270 | ======================================================================
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:279 | Dataset: 153 samples, 110 features
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:282 | 
+🔄 Fix #2: Walk-Forward Cross-Validation
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | __init__:42 | Walk-Forward CV: 3 splits, 28 days test, 0 days gap
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:286 | 
+🤖 Fix #1: LightGBM with linear_tree=True
+2025-11-08 03:34:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | __init__:36 | ✓ linear_tree=True: Model can extrapolate for time series
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 1/3: MAE=2.4819, RMSE=2.9301, R²=0.9786, Dir Acc=100.00%
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 2/3: MAE=1.1097, RMSE=1.5210, R²=0.9973, Dir Acc=88.89%
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 3/3: MAE=0.5057, RMSE=0.5598, R²=0.9993, Dir Acc=100.00%
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:161 | 
+============================================================
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:162 | Walk-Forward CV Summary:
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:163 |   MAE:  1.3658 ± 0.8269
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:164 |   RMSE: 1.6703 ± 0.9734
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:167 |   R²:   0.9917 ± 0.0093
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:168 |   Dir Acc: 96.30%
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:169 | ============================================================
+
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:297 | 
+📊 Walk-Forward CV Results:
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:298 |   MAE:     1.3658 ± 0.8269
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:301 |   RMSE:    1.6703 ± 0.9734
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:304 |   R²:      0.9917 ± 0.0093
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:307 |   Dir Acc: 96.30%
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:310 | 
+🎯 Training final LightGBM model on full dataset...
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | train:48 | Training LightGBM on 153 samples, 110 features
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | train:65 | ✓ Training complete: 100 trees
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:314 | 
+📈 Fix #5: Direct Multi-Horizon Forecasting
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:315 |   Training 28 horizon-specific models in parallel...
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 28 horizons (t+1 to t+28)
+2025-11-08 03:34:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 28 models in parallel...
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 28 horizon-specific models
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:319 |   ✅ Trained 28 models (t+1 to t+28)
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:322 | 
+🔍 Fix #3: Data Drift Detection
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:323 |   Initializing drift detector with training data...
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | __init__:44 | ✓ DriftDetector initialized
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:325 |   ✅ Drift detector ready for production monitoring
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:328 | 
+======================================================================
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:329 | TRAINING COMPLETE - ALL FIXES INTEGRATED
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:330 | ======================================================================
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:331 | 
+Models trained:
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:332 |   ✅ LightGBM (linear_tree=True) - Single-step forecasting
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:333 |   ✅ Direct Forecaster (28 models) - Multi-horizon forecasting
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:334 |   ✅ Drift Detector - Production monitoring
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:335 | 
+Validation:
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:336 |   ✅ Walk-Forward CV: 3 splits, MAPE=0.30%
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:339 |   ✅ Directional Accuracy: 96.30%
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:70 | Checking drift: Reference=153, Current=46
+2025-11-08 03:34:13 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:131 | ✓ Drift report saved: logs/drift_reports/drift_report_20251108_033413.html
+2025-11-08 03:34:13 | [33mWARNING[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:134 | ⚠️  DRIFT DETECTED: 56 features drifted (50.9%)
+2025-11-08 03:34:13 | [31mERROR[0m | __main__ | render_advanced_metrics:541 | Drift detection failed: 'n_features'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 520, in render_advanced_metrics
+    f"out of {drift_results['n_features']} features ({drift_results['n_drifted_features']/drift_results['n_features']*100:.1f}%)"
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'n_features'
+2025-11-08 03:36:01 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:36:01 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:36:01 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:36:01 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:36:01 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:36:45 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:36:45 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:36:45 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:36:45 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:36:45 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:36:45 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:36:49 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:36:49 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:36:49 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:36:49 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:36:49 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:36:49 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:36:52 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:36:52 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:36:52 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:36:52 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:36:52 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:36:52 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:36:54 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:36:54 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:36:54 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:36:54 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:36:54 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:36:54 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:37:04 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:37:04 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:37:04 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:37:04 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:37:04 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:37:04 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:37:10 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:37:10 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:37:10 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:37:10 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:37:10 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:37:10 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:37:10 | [32mINFO[0m | __main__ | main:669 | Starting analysis for CRWD (1d)
+2025-11-08 03:37:10 | [32mINFO[0m | __main__ | main:676 | Using REST API for predictions: CRWD
+2025-11-08 03:37:10 | [31mERROR[0m | __main__ | main:741 | REST API call failed for CRWD: 403 Client Error: Forbidden for url: http://127.0.0.1:8502/predict
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 688, in main
+    resp.raise_for_status()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: http://127.0.0.1:8502/predict
+2025-11-08 03:37:10 | [32mINFO[0m | __main__ | main:751 | Using local model for CRWD
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:47 | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_low_volatility
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_medium_volatility
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:66 | ✅ Loaded regime model: xgboost_high_volatility
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | _load_models:73 | Total models loaded: 4
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | __init__:29 | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 167 rows for CRWD
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | engineer_features:240 | Engineered 33 features for 148 rows
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_and_process:311 | Fetch+Process complete for CRWD: base_cols=33 advanced_cols=78 merged=132 rows
+2025-11-08 03:37:10 | [33mWARNING[0m | kaggle_inspired_dashboard.models.model_service | _predict_xgboost:137 | XGBoost prediction failed, using baseline: X has 111 features, but RandomForestRegressor is expecting 66 features as input.
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | predict:114 | Generated predictions for CRWD: 132 points
+2025-11-08 03:37:10 | [32mINFO[0m | __main__ | main:767 | Predictions generated for CRWD: 4 points
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:268 | ======================================================================
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:269 | TRAINING WITH ALL CRITICAL FIXES (M5 Kaggle Methods)
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:270 | ======================================================================
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:279 | Dataset: 132 samples, 110 features
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:282 | 
+🔄 Fix #2: Walk-Forward Cross-Validation
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | __init__:42 | Walk-Forward CV: 3 splits, 28 days test, 0 days gap
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:286 | 
+🤖 Fix #1: LightGBM with linear_tree=True
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | __init__:36 | ✓ linear_tree=True: Model can extrapolate for time series
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 1/3: MAE=1.2716, RMSE=1.4840, R²=0.9945, Dir Acc=100.00%
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 2/3: MAE=0.5401, RMSE=0.6849, R²=0.9994, Dir Acc=92.59%
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:141 | Fold 3/3: MAE=0.3436, RMSE=0.3801, R²=0.9997, Dir Acc=92.59%
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:161 | 
+============================================================
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:162 | Walk-Forward CV Summary:
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:163 |   MAE:  0.7184 ± 0.3993
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:164 |   RMSE: 0.8497 ± 0.4655
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:167 |   R²:   0.9979 ± 0.0024
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:168 |   Dir Acc: 95.06%
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.evaluation.walk_forward_cv | validate:169 | ============================================================
+
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:297 | 
+📊 Walk-Forward CV Results:
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:298 |   MAE:     0.7184 ± 0.3993
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:301 |   RMSE:    0.8497 ± 0.4655
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:304 |   R²:      0.9979 ± 0.0024
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:307 |   Dir Acc: 95.06%
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:310 | 
+🎯 Training final LightGBM model on full dataset...
+2025-11-08 03:37:10 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | train:48 | Training LightGBM on 132 samples, 110 features
+2025-11-08 03:37:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.lightgbm_model | train:65 | ✓ Training complete: 100 trees
+2025-11-08 03:37:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:314 | 
+📈 Fix #5: Direct Multi-Horizon Forecasting
+2025-11-08 03:37:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:315 |   Training 28 horizon-specific models in parallel...
+2025-11-08 03:37:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 28 horizons (t+1 to t+28)
+2025-11-08 03:37:11 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 28 models in parallel...
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 28 horizon-specific models
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:319 |   ✅ Trained 28 models (t+1 to t+28)
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:322 | 
+🔍 Fix #3: Data Drift Detection
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:323 |   Initializing drift detector with training data...
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | __init__:44 | ✓ DriftDetector initialized
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:325 |   ✅ Drift detector ready for production monitoring
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:328 | 
+======================================================================
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:329 | TRAINING COMPLETE - ALL FIXES INTEGRATED
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:330 | ======================================================================
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:331 | 
+Models trained:
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:332 |   ✅ LightGBM (linear_tree=True) - Single-step forecasting
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:333 |   ✅ Direct Forecaster (28 models) - Multi-horizon forecasting
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:334 |   ✅ Drift Detector - Production monitoring
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:335 | 
+Validation:
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:336 |   ✅ Walk-Forward CV: 3 splits, MAPE=0.16%
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.models.train_ensemble | train_with_all_fixes:339 |   ✅ Directional Accuracy: 95.06%
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:70 | Checking drift: Reference=132, Current=40
+2025-11-08 03:37:12 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:131 | ✓ Drift report saved: logs/drift_reports/drift_report_20251108_033712.html
+2025-11-08 03:37:12 | [33mWARNING[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:134 | ⚠️  DRIFT DETECTED: 63 features drifted (57.3%)
+2025-11-08 03:37:12 | [31mERROR[0m | __main__ | render_advanced_metrics:541 | Drift detection failed: 'n_features'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 520, in render_advanced_metrics
+    f"out of {drift_results['n_features']} features ({drift_results['n_drifted_features']/drift_results['n_features']*100:.1f}%)"
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'n_features'
+2025-11-08 03:37:34 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:37:34 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:37:34 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:37:34 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:37:34 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:37:34 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:37:36 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:37:36 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:37:36 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:37:36 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:37:36 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:37:36 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 03:37:37 | [32mINFO[0m | __main__ | main:669 | Starting analysis for CRWD (1d)
+2025-11-08 03:37:37 | [32mINFO[0m | __main__ | main:676 | Using REST API for predictions: CRWD
+2025-11-08 03:37:37 | [31mERROR[0m | __main__ | main:741 | REST API call failed for CRWD: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /predict (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x13c73db90>: Failed to establish a new connection: [Errno 61] Connection refused'))
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connectionpool.py", line 493, in _make_request
+    conn.request(
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connection.py", line 494, in request
+    self.endheaders()
+  File "/Users/ericpeterson/.pyenv/versions/3.11.9/lib/python3.11/http/client.py", line 1298, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Users/ericpeterson/.pyenv/versions/3.11.9/lib/python3.11/http/client.py", line 1058, in _send_output
+    self.send(msg)
+  File "/Users/ericpeterson/.pyenv/versions/3.11.9/lib/python3.11/http/client.py", line 996, in send
+    self.connect()
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connection.py", line 325, in connect
+    self.sock = self._new_conn()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connection.py", line 213, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object at 0x13c73db90>: Failed to establish a new connection: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /predict (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x13c73db90>: Failed to establish a new connection: [Errno 61] Connection refused'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 683, in main
+    resp = requests.post(
+           ^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/requests/api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/.venv/lib/python3.11/site-packages/requests/adapters.py", line 677, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /predict (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x13c73db90>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-11-08 03:37:37 | [32mINFO[0m | __main__ | main:751 | Using local model for CRWD
+2025-11-08 03:37:37 | [33mWARNING[0m | kaggle_inspired_dashboard.models.model_service | _predict_xgboost:137 | XGBoost prediction failed, using baseline: X has 111 features, but RandomForestRegressor is expecting 66 features as input.
+2025-11-08 03:37:37 | [32mINFO[0m | kaggle_inspired_dashboard.models.model_service | predict:114 | Generated predictions for CRWD: 132 points
+2025-11-08 03:37:37 | [32mINFO[0m | __main__ | main:767 | Predictions generated for CRWD: 4 points
+2025-11-08 03:37:37 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:70 | Checking drift: Reference=132, Current=40
+2025-11-08 03:37:37 | [32mINFO[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:131 | ✓ Drift report saved: logs/drift_reports/drift_report_20251108_033737.html
+2025-11-08 03:37:37 | [33mWARNING[0m | kaggle_inspired_dashboard.monitoring.drift_detector | detect_data_drift:134 | ⚠️  DRIFT DETECTED: 63 features drifted (57.3%)
+2025-11-08 03:37:37 | [31mERROR[0m | __main__ | render_advanced_metrics:541 | Drift detection failed: 'n_features'
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/kaggle_inspired_dashboard/app.py", line 520, in render_advanced_metrics
+    f"out of {drift_results['n_features']} features ({drift_results['n_drifted_features']/drift_results['n_features']*100:.1f}%)"
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'n_features'
+2025-11-08 03:47:08 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:47:08 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:47:08 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:47:08 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:47:08 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:51:19 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:51:19 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:51:19 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:51:19 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:51:19 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:59:36 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 03:59:36 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 03:59:36 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 03:59:36 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 03:59:36 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 03:59:36 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 04:01:12 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 04:01:12 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 04:01:12 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 04:01:12 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 04:01:12 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 04:01:12 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 04:03:00 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-08 04:03:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-08 04:03:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 250 rows for AAPL
+2025-11-08 04:03:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:37 | Starting advanced feature engineering pipeline...
+2025-11-08 04:03:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:42 | Adding expanding window features...
+2025-11-08 04:03:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:47 | Adding time-based features...
+2025-11-08 04:03:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:52 | Adding STL decomposition...
+2025-11-08 04:03:00 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:88 | Performing STL decomposition on 'close'
+2025-11-08 04:07:35 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for crwd...
+2025-11-08 04:07:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-08 04:07:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 250 rows for crwd
+2025-11-08 04:07:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:37 | Starting advanced feature engineering pipeline...
+2025-11-08 04:07:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:42 | Adding expanding window features...
+2025-11-08 04:07:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:47 | Adding time-based features...
+2025-11-08 04:07:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:52 | Adding STL decomposition...
+2025-11-08 04:07:35 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:88 | Performing STL decomposition on 'close'
+2025-11-08 04:21:17 | [32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | <module>:17 | Using IntegratedDataService (proven data providers)
+2025-11-08 04:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:410 | Preparing ultimate chart data for AAPL...
+2025-11-08 04:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-08 04:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 250 rows for AAPL
+2025-11-08 04:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:37 | Starting advanced feature engineering pipeline...
+2025-11-08 04:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:42 | Adding expanding window features...
+2025-11-08 04:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:47 | Adding time-based features...
+2025-11-08 04:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:52 | Adding STL decomposition...
+2025-11-08 04:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:170 | Performing STL decomposition on 'close'
+2025-11-08 04:21:34 | [31mERROR[0m | kaggle_inspired_dashboard.data.stl_decomposition | stl_decompose:70 | STL decomposition failed: Unable to determine period from endog
+2025-11-08 04:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:204 | ✓ STL decomposition complete
+2025-11-08 04:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:58 | ✓ Advanced feature engineering complete: +55 features
+2025-11-08 04:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 6 horizons (t+1 to t+28)
+2025-11-08 04:21:34 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 6 models in parallel...
+2025-11-08 04:21:35 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 6 horizon-specific models
+2025-11-08 05:34:43 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 05:34:43 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 05:34:43 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 05:34:43 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 05:34:43 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 05:36:26 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 05:36:26 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 05:36:26 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 05:36:26 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 05:36:26 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 06:22:03 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 06:22:03 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 06:22:03 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 06:22:03 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 06:22:03 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 06:22:27 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 06:22:27 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 06:22:27 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 06:22:27 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 06:22:27 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 06:22:27 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 06:22:37 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 06:22:37 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 06:22:37 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 06:22:37 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 06:22:37 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 06:22:37 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 06:22:47 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 06:22:47 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 06:22:47 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 06:22:47 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 06:22:47 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 06:22:47 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 06:23:08 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 06:23:08 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 06:23:08 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 06:23:08 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 06:23:08 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 06:23:08 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 06:30:49 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 06:30:49 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 06:30:49 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 06:30:49 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 06:30:49 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 21:11:56 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 21:11:56 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 21:11:56 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 21:11:56 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 21:11:56 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 21:31:39 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 21:31:39 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 21:31:39 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 21:31:39 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 21:31:39 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 21:31:39 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 21:31:43 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-08 21:31:43 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-08 21:31:43 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-08 21:31:43 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-08 21:31:43 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-08 21:31:43 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-08 21:31:57 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:419 | Preparing ultimate chart data for AAPL...
+2025-11-08 21:31:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-08 21:31:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 249 rows for AAPL
+2025-11-08 21:31:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:37 | Starting advanced feature engineering pipeline...
+2025-11-08 21:31:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:42 | Adding expanding window features...
+2025-11-08 21:31:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:47 | Adding time-based features...
+2025-11-08 21:31:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:52 | Adding STL decomposition...
+2025-11-08 21:31:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:195 | Performing STL decomposition on 'close'
+2025-11-08 21:31:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:229 | ✓ STL decomposition complete
+2025-11-08 21:31:57 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:60 | ✓ Advanced feature engineering complete: +55 features
+2025-11-08 21:31:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 6 horizons (t+1 to t+28)
+2025-11-08 21:31:57 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 6 models in parallel...
+2025-11-08 21:31:58 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 6 horizon-specific models
+2025-11-08 21:31:58 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | __init__:63 | ✓ Prophet model initialized
+2025-11-08 21:31:58 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:85 | Training Prophet on 249 samples
+2025-11-08 21:31:58 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2104 | Chain [1] start processing
+2025-11-08 21:31:58 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2161 | Chain [1] done processing
+2025-11-08 21:31:58 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:89 | ✓ Prophet training complete
+2025-11-08 21:31:58 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | predict:117 | ✓ Generated 28-day forecast
+2025-11-08 21:31:58 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:455 | ✓ All chart data prepared
+2025-11-08 21:32:38 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:419 | Preparing ultimate chart data for AAPL...
+2025-11-08 21:32:38 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-08 21:32:39 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 249 rows for AAPL
+2025-11-08 21:32:39 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:37 | Starting advanced feature engineering pipeline...
+2025-11-08 21:32:39 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:42 | Adding expanding window features...
+2025-11-08 21:32:39 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:47 | Adding time-based features...
+2025-11-08 21:32:39 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:52 | Adding STL decomposition...
+2025-11-08 21:32:39 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:195 | Performing STL decomposition on 'close'
+2025-11-08 21:32:39 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:229 | ✓ STL decomposition complete
+2025-11-08 21:32:39 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:60 | ✓ Advanced feature engineering complete: +55 features
+2025-11-08 21:32:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 6 horizons (t+1 to t+28)
+2025-11-08 21:32:39 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 6 models in parallel...
+2025-11-08 21:32:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 6 horizon-specific models
+2025-11-08 21:32:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | __init__:63 | ✓ Prophet model initialized
+2025-11-08 21:32:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:85 | Training Prophet on 249 samples
+2025-11-08 21:32:40 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2104 | Chain [1] start processing
+2025-11-08 21:32:40 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2161 | Chain [1] done processing
+2025-11-08 21:32:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:89 | ✓ Prophet training complete
+2025-11-08 21:32:40 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | predict:117 | ✓ Generated 28-day forecast
+2025-11-08 21:32:40 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:455 | ✓ All chart data prepared
+2025-11-09 09:52:01 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-09 09:52:01 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-09 09:52:01 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-09 09:52:01 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-09 09:52:01 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-09 09:52:01 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-09 12:10:09 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-09 12:10:09 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-09 12:10:09 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-09 12:10:09 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-09 12:10:09 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-09 12:10:17 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-09 12:10:17 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-09 12:10:17 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-09 12:10:17 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-09 12:10:17 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-09 12:10:17 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-09 12:10:19 | [32mINFO[0m | root | setup_logging:110 | ============================================================
+2025-11-09 12:10:19 | [32mINFO[0m | root | setup_logging:111 | Logging initialized
+2025-11-09 12:10:19 | [32mINFO[0m | root | setup_logging:112 | Log level: INFO
+2025-11-09 12:10:19 | [32mINFO[0m | root | setup_logging:114 | Log file: logs/dashboard.log
+2025-11-09 12:10:19 | [32mINFO[0m | root | setup_logging:115 | ============================================================
+2025-11-09 12:10:19 | [32mINFO[0m | __main__ | <module>:60 | ✅ Critical fixes modules loaded successfully
+2025-11-09 12:10:52 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:419 | Preparing ultimate chart data for crwd...
+2025-11-09 12:10:52 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | __init__:37 | DataService initialized with yfinance provider
+2025-11-09 12:10:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.data_service | fetch_market_data:87 | Fetched 249 rows for crwd
+2025-11-09 12:10:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:37 | Starting advanced feature engineering pipeline...
+2025-11-09 12:10:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:42 | Adding expanding window features...
+2025-11-09 12:10:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:47 | Adding time-based features...
+2025-11-09 12:10:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:52 | Adding STL decomposition...
+2025-11-09 12:10:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:195 | Performing STL decomposition on 'close'
+2025-11-09 12:10:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.stl_decomposition | add_stl_features:229 | ✓ STL decomposition complete
+2025-11-09 12:10:53 | [32mINFO[0m | kaggle_inspired_dashboard.data.advanced_feature_pipeline | engineer_all_features:60 | ✓ Advanced feature engineering complete: +55 features
+2025-11-09 12:10:53 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | __init__:51 | DirectForecaster: 6 horizons (t+1 to t+28)
+2025-11-09 12:10:53 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:65 | Training 6 models in parallel...
+2025-11-09 12:10:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.direct_forecaster | train:76 | ✅ Trained 6 horizon-specific models
+2025-11-09 12:10:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | __init__:63 | ✓ Prophet model initialized
+2025-11-09 12:10:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:85 | Training Prophet on 249 samples
+2025-11-09 12:10:54 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2104 | Chain [1] start processing
+2025-11-09 12:10:54 | [32mINFO[0m | cmdstanpy | _run_cmdstan:2161 | Chain [1] done processing
+2025-11-09 12:10:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | train:89 | ✓ Prophet training complete
+2025-11-09 12:10:54 | [32mINFO[0m | kaggle_inspired_dashboard.models.prophet_model | predict:117 | ✓ Generated 28-day forecast
+2025-11-09 12:10:54 | [32mINFO[0m | kaggle_inspired_dashboard.components.ultimate_chart | prepare_chart_data:455 | ✓ All chart data prepared

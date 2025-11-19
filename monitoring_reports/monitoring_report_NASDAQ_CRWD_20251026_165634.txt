@@ -1,0 +1,31 @@
+================================================================================
+ENHANCED PRODUCTION MONITORING REPORT
+================================================================================
+Timestamp: 2025-10-26T16:56:34.822570
+Ticker: NASDAQ_CRWD
+
+OVERALL PERFORMANCE:
+  Mean MAE: 18.220
+  Mean Directional Accuracy: 50.2%
+  Total Windows: 35
+
+REGIME-SPECIFIC PERFORMANCE:
+  LOW Regime:
+    Windows: 28
+    Directional Accuracy: 51.3% ± 15.7%
+    MAE: 16.172
+  MEDIUM Regime:
+    Windows: 3
+    Directional Accuracy: 47.6% ± 17.8%
+    MAE: 14.656
+  HIGH Regime:
+    Windows: 4
+    Directional Accuracy: 44.6% ± 15.5%
+    MAE: 35.226
+
+ALERTS:
+  [PERFORMANCE_DEGRADATION] LOW regime directional accuracy 51.3% below threshold 52.0% (degradation: 0.7%)
+  [ERROR] Validation failed: 'retrain_threshold'
+
+RECOMMENDATIONS: None
+================================================================================

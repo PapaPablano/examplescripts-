@@ -1,0 +1,18 @@
+{
+  "test_model": {
+    "model_name": "test_model",
+    "baseline_date": "2025-11-06T09:25:15.888221",
+    "mean_mae": 0.01,
+    "mean_rmse": 0.015,
+    "mean_directional_accuracy": 0.6,
+    "prediction_distribution": {
+      "mean": 0.0,
+      "std": 0.1,
+      "p25": -0.05,
+      "p50": 0.0,
+      "p75": 0.05
+    },
+    "feature_importance": {},
+    "sample_size": 0
+  }
+}

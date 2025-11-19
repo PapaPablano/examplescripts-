@@ -1,0 +1,20 @@
+{
+  "detection_timestamp": "2025-10-29T07:46:37.150803",
+  "total_waves": 13,
+  "complete_waves": 13,
+  "direction_distribution": {
+    "up": 4,
+    "down": 2,
+    "sideways": 7
+  },
+  "duration_stats": {
+    "avg_hours": 75.6923076923077,
+    "min_hours": 24,
+    "max_hours": 144
+  },
+  "amplitude_stats": {
+    "avg": 6.058982051282035,
+    "min": 0.3716666666666697,
+    "max": 18.327699999999993
+  }
+}

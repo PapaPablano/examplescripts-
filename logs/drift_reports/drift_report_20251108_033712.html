@@ -1,0 +1,1257 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Data Drift Report</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; }
+                h1 { color: #d32f2f; }
+                table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+                th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                th { background-color: #f2f2f2; }
+                .drifted { background-color: #ffebee; }
+                .summary { background-color: #e3f2fd; padding: 15px; border-radius: 5px; margin: 20px 0; }
+            </style>
+        </head>
+        <body>
+            <h1>⚠️ Data Drift Detected</h1>
+
+            <div class="summary">
+                <h2>Summary</h2>
+                <p><strong>Reference Data:</strong> 132 samples</p>
+                <p><strong>Current Data:</strong> 40 samples</p>
+                <p><strong>Features Tested:</strong> 110</p>
+                <p><strong>Drifted Features:</strong> 63</p>
+                <p><strong>Drift Threshold:</strong> p-value < 0.05</p>
+            </div>
+
+            <h2>Feature Drift Details</h2>
+            <table>
+                <tr>
+                    <th>Feature</th>
+                    <th>Status</th>
+                    <th>P-Value</th>
+                    <th>KS Statistic</th>
+                    <th>Ref Mean</th>
+                    <th>Cur Mean</th>
+                    <th>Ref Std</th>
+                    <th>Cur Std</th>
+                </tr>
+        
+                <tr class="">
+                    <td><strong>Dividends</strong></td>
+                    <td>✅ OK</td>
+                    <td>1.0000</td>
+                    <td>0.0000</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>High</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4356</td>
+                    <td>474.46</td>
+                    <td>504.05</td>
+                    <td>35.03</td>
+                    <td>30.31</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>Low</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4364</td>
+                    <td>460.14</td>
+                    <td>489.41</td>
+                    <td>34.52</td>
+                    <td>30.23</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>Open</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4265</td>
+                    <td>467.17</td>
+                    <td>496.19</td>
+                    <td>34.92</td>
+                    <td>30.43</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>Stock Splits</strong></td>
+                    <td>✅ OK</td>
+                    <td>1.0000</td>
+                    <td>0.0000</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>Volume</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1417</td>
+                    <td>0.2015</td>
+                    <td>3194506.82</td>
+                    <td>2771145.00</td>
+                    <td>1799597.70</td>
+                    <td>1518931.70</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>atr</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0230</td>
+                    <td>0.2629</td>
+                    <td>15.87</td>
+                    <td>15.53</td>
+                    <td>1.53</td>
+                    <td>0.96</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>bb_lower</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0368</td>
+                    <td>0.2485</td>
+                    <td>423.59</td>
+                    <td>433.36</td>
+                    <td>37.88</td>
+                    <td>36.04</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>bb_middle</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.0686</td>
+                    <td>0.2280</td>
+                    <td>458.16</td>
+                    <td>472.40</td>
+                    <td>31.39</td>
+                    <td>30.28</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>bb_position</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0074</td>
+                    <td>0.2947</td>
+                    <td>0.62</td>
+                    <td>0.82</td>
+                    <td>0.34</td>
+                    <td>0.23</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>bb_upper</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0006</td>
+                    <td>0.3530</td>
+                    <td>492.74</td>
+                    <td>511.43</td>
+                    <td>30.40</td>
+                    <td>32.54</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>bb_width</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.0946</td>
+                    <td>0.2167</td>
+                    <td>0.15</td>
+                    <td>0.17</td>
+                    <td>0.07</td>
+                    <td>0.07</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>close</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4386</td>
+                    <td>468.08</td>
+                    <td>497.77</td>
+                    <td>34.98</td>
+                    <td>30.28</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>close_lag_1</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4212</td>
+                    <td>467.30</td>
+                    <td>495.04</td>
+                    <td>34.64</td>
+                    <td>31.81</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>close_lag_10</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0218</td>
+                    <td>0.2644</td>
+                    <td>457.36</td>
+                    <td>468.99</td>
+                    <td>34.33</td>
+                    <td>33.61</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>close_lag_14</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1683</td>
+                    <td>0.1947</td>
+                    <td>453.66</td>
+                    <td>460.95</td>
+                    <td>36.27</td>
+                    <td>35.21</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>close_lag_2</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0001</td>
+                    <td>0.4038</td>
+                    <td>466.46</td>
+                    <td>492.28</td>
+                    <td>34.35</td>
+                    <td>33.11</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>close_lag_3</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0001</td>
+                    <td>0.3864</td>
+                    <td>465.50</td>
+                    <td>489.19</td>
+                    <td>33.72</td>
+                    <td>33.18</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>close_lag_30</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.0536</td>
+                    <td>0.2364</td>
+                    <td>437.33</td>
+                    <td>438.24</td>
+                    <td>44.84</td>
+                    <td>24.37</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>close_lag_5</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0007</td>
+                    <td>0.3515</td>
+                    <td>463.36</td>
+                    <td>482.90</td>
+                    <td>33.38</td>
+                    <td>34.72</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>close_lag_7</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0031</td>
+                    <td>0.3167</td>
+                    <td>460.63</td>
+                    <td>476.25</td>
+                    <td>33.88</td>
+                    <td>34.68</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>day_of_week</strong></td>
+                    <td>✅ OK</td>
+                    <td>1.0000</td>
+                    <td>0.0106</td>
+                    <td>2.01</td>
+                    <td>2.00</td>
+                    <td>1.40</td>
+                    <td>1.43</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>ema_100</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.5250</td>
+                    <td>423.26</td>
+                    <td>449.84</td>
+                    <td>30.05</td>
+                    <td>11.65</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>ema_14</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0109</td>
+                    <td>0.2841</td>
+                    <td>461.49</td>
+                    <td>480.74</td>
+                    <td>30.20</td>
+                    <td>28.86</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>ema_20</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0405</td>
+                    <td>0.2455</td>
+                    <td>458.35</td>
+                    <td>475.29</td>
+                    <td>29.29</td>
+                    <td>26.99</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>ema_30</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1622</td>
+                    <td>0.1962</td>
+                    <td>454.42</td>
+                    <td>469.35</td>
+                    <td>27.45</td>
+                    <td>23.09</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>ema_50</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0035</td>
+                    <td>0.3136</td>
+                    <td>444.01</td>
+                    <td>463.12</td>
+                    <td>29.18</td>
+                    <td>17.03</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>ema_7</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0003</td>
+                    <td>0.3705</td>
+                    <td>465.18</td>
+                    <td>489.20</td>
+                    <td>32.02</td>
+                    <td>29.84</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>high</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4356</td>
+                    <td>474.46</td>
+                    <td>504.05</td>
+                    <td>35.03</td>
+                    <td>30.31</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>high_lag_1</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4182</td>
+                    <td>473.68</td>
+                    <td>501.51</td>
+                    <td>34.81</td>
+                    <td>31.84</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>high_lag_14</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1654</td>
+                    <td>0.1955</td>
+                    <td>460.16</td>
+                    <td>467.35</td>
+                    <td>36.31</td>
+                    <td>36.01</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>high_lag_3</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0001</td>
+                    <td>0.3833</td>
+                    <td>471.78</td>
+                    <td>495.38</td>
+                    <td>33.86</td>
+                    <td>33.22</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>high_lag_30</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0396</td>
+                    <td>0.2462</td>
+                    <td>444.05</td>
+                    <td>445.08</td>
+                    <td>44.09</td>
+                    <td>24.81</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>high_lag_7</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0035</td>
+                    <td>0.3136</td>
+                    <td>466.90</td>
+                    <td>481.98</td>
+                    <td>33.89</td>
+                    <td>35.28</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>hour</strong></td>
+                    <td>✅ OK</td>
+                    <td>1.0000</td>
+                    <td>0.0000</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>is_market_open</strong></td>
+                    <td>✅ OK</td>
+                    <td>1.0000</td>
+                    <td>0.0000</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>is_weekend</strong></td>
+                    <td>✅ OK</td>
+                    <td>1.0000</td>
+                    <td>0.0000</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>log_returns</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.9174</td>
+                    <td>0.0947</td>
+                    <td>0.00</td>
+                    <td>0.01</td>
+                    <td>0.02</td>
+                    <td>0.03</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>low</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4364</td>
+                    <td>460.14</td>
+                    <td>489.41</td>
+                    <td>34.52</td>
+                    <td>30.23</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>low_lag_1</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4189</td>
+                    <td>459.36</td>
+                    <td>486.82</td>
+                    <td>34.18</td>
+                    <td>31.44</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>low_lag_14</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1781</td>
+                    <td>0.1924</td>
+                    <td>445.25</td>
+                    <td>453.17</td>
+                    <td>37.17</td>
+                    <td>34.56</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>low_lag_3</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0001</td>
+                    <td>0.3841</td>
+                    <td>457.48</td>
+                    <td>480.84</td>
+                    <td>33.18</td>
+                    <td>32.46</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>low_lag_30</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.0782</td>
+                    <td>0.2235</td>
+                    <td>428.61</td>
+                    <td>431.02</td>
+                    <td>45.85</td>
+                    <td>22.82</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>low_lag_7</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0034</td>
+                    <td>0.3144</td>
+                    <td>452.53</td>
+                    <td>467.86</td>
+                    <td>33.49</td>
+                    <td>34.09</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>macd</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.0782</td>
+                    <td>0.2235</td>
+                    <td>7.17</td>
+                    <td>11.60</td>
+                    <td>11.28</td>
+                    <td>6.06</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>macd_diff</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0002</td>
+                    <td>0.3742</td>
+                    <td>0.13</td>
+                    <td>2.51</td>
+                    <td>3.12</td>
+                    <td>3.23</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>macd_signal</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1562</td>
+                    <td>0.1977</td>
+                    <td>7.03</td>
+                    <td>9.09</td>
+                    <td>10.63</td>
+                    <td>7.12</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>month</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.6439</td>
+                    <td>7.60</td>
+                    <td>9.72</td>
+                    <td>1.80</td>
+                    <td>0.60</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>open</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4265</td>
+                    <td>467.17</td>
+                    <td>496.19</td>
+                    <td>34.92</td>
+                    <td>30.43</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>price_change_lag_1</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.9174</td>
+                    <td>0.0947</td>
+                    <td>0.00</td>
+                    <td>0.01</td>
+                    <td>0.02</td>
+                    <td>0.03</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>price_change_lag_14</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0136</td>
+                    <td>0.2780</td>
+                    <td>0.04</td>
+                    <td>0.08</td>
+                    <td>0.08</td>
+                    <td>0.06</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>price_change_lag_3</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1654</td>
+                    <td>0.1955</td>
+                    <td>0.01</td>
+                    <td>0.02</td>
+                    <td>0.04</td>
+                    <td>0.04</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>price_change_lag_30</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0396</td>
+                    <td>0.2462</td>
+                    <td>0.08</td>
+                    <td>0.14</td>
+                    <td>0.13</td>
+                    <td>0.07</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>price_change_lag_7</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0177</td>
+                    <td>0.2705</td>
+                    <td>0.02</td>
+                    <td>0.05</td>
+                    <td>0.06</td>
+                    <td>0.05</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>price_pct_sma_20</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0042</td>
+                    <td>0.3091</td>
+                    <td>0.02</td>
+                    <td>0.05</td>
+                    <td>0.05</td>
+                    <td>0.04</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>price_pct_sma_50</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0079</td>
+                    <td>0.2974</td>
+                    <td>0.05</td>
+                    <td>0.09</td>
+                    <td>0.09</td>
+                    <td>0.05</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>price_to_sma_14</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0038</td>
+                    <td>0.3114</td>
+                    <td>1.01</td>
+                    <td>1.04</td>
+                    <td>0.04</td>
+                    <td>0.04</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>price_to_sma_30</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0015</td>
+                    <td>0.3333</td>
+                    <td>1.04</td>
+                    <td>1.08</td>
+                    <td>0.07</td>
+                    <td>0.04</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>price_to_sma_7</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.0614</td>
+                    <td>0.2318</td>
+                    <td>1.01</td>
+                    <td>1.02</td>
+                    <td>0.03</td>
+                    <td>0.03</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>quarter</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4530</td>
+                    <td>2.88</td>
+                    <td>3.65</td>
+                    <td>0.71</td>
+                    <td>0.48</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>resid</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.8984</td>
+                    <td>0.0977</td>
+                    <td>0.01</td>
+                    <td>0.13</td>
+                    <td>7.18</td>
+                    <td>8.60</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>returns</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.9174</td>
+                    <td>0.0947</td>
+                    <td>0.00</td>
+                    <td>0.01</td>
+                    <td>0.02</td>
+                    <td>0.03</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>returns_lag_1</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.9174</td>
+                    <td>0.0947</td>
+                    <td>0.00</td>
+                    <td>0.01</td>
+                    <td>0.02</td>
+                    <td>0.03</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>returns_lag_10</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.9735</td>
+                    <td>0.0818</td>
+                    <td>0.00</td>
+                    <td>0.00</td>
+                    <td>0.02</td>
+                    <td>0.03</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>returns_lag_2</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.9174</td>
+                    <td>0.0947</td>
+                    <td>0.00</td>
+                    <td>0.01</td>
+                    <td>0.02</td>
+                    <td>0.03</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>returns_lag_3</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.9174</td>
+                    <td>0.0947</td>
+                    <td>0.00</td>
+                    <td>0.01</td>
+                    <td>0.02</td>
+                    <td>0.03</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>returns_lag_5</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.9222</td>
+                    <td>0.0939</td>
+                    <td>0.00</td>
+                    <td>0.01</td>
+                    <td>0.02</td>
+                    <td>0.03</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>rolling_max_14</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4432</td>
+                    <td>484.93</td>
+                    <td>507.20</td>
+                    <td>31.78</td>
+                    <td>29.48</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>rolling_max_30</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0025</td>
+                    <td>0.3220</td>
+                    <td>493.69</td>
+                    <td>508.42</td>
+                    <td>28.43</td>
+                    <td>26.86</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>rolling_max_7</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4886</td>
+                    <td>479.68</td>
+                    <td>506.03</td>
+                    <td>33.58</td>
+                    <td>30.45</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>rolling_min_14</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0045</td>
+                    <td>0.3076</td>
+                    <td>439.07</td>
+                    <td>454.06</td>
+                    <td>33.04</td>
+                    <td>30.20</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>rolling_min_30</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0125</td>
+                    <td>0.2803</td>
+                    <td>412.52</td>
+                    <td>426.11</td>
+                    <td>41.28</td>
+                    <td>22.20</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>rolling_min_7</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0002</td>
+                    <td>0.3765</td>
+                    <td>451.81</td>
+                    <td>472.62</td>
+                    <td>32.19</td>
+                    <td>31.66</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>rolling_range_14</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0274</td>
+                    <td>0.2576</td>
+                    <td>45.86</td>
+                    <td>53.15</td>
+                    <td>17.52</td>
+                    <td>21.84</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>rolling_range_30</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0405</td>
+                    <td>0.2455</td>
+                    <td>81.17</td>
+                    <td>82.31</td>
+                    <td>21.86</td>
+                    <td>17.21</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>rolling_range_7</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.2501</td>
+                    <td>0.1780</td>
+                    <td>27.87</td>
+                    <td>33.40</td>
+                    <td>12.14</td>
+                    <td>15.70</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>rolling_std_14</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0177</td>
+                    <td>0.2705</td>
+                    <td>14.45</td>
+                    <td>17.64</td>
+                    <td>6.53</td>
+                    <td>7.89</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>rolling_std_30</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1654</td>
+                    <td>0.1955</td>
+                    <td>23.27</td>
+                    <td>24.84</td>
+                    <td>6.99</td>
+                    <td>7.42</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>rolling_std_7</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1162</td>
+                    <td>0.2091</td>
+                    <td>10.31</td>
+                    <td>12.88</td>
+                    <td>5.01</td>
+                    <td>6.66</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>rolling_var_14</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0177</td>
+                    <td>0.2705</td>
+                    <td>251.12</td>
+                    <td>371.71</td>
+                    <td>239.16</td>
+                    <td>306.15</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>rolling_var_30</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1654</td>
+                    <td>0.1955</td>
+                    <td>590.03</td>
+                    <td>670.69</td>
+                    <td>352.39</td>
+                    <td>349.04</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>rolling_var_7</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1162</td>
+                    <td>0.2091</td>
+                    <td>131.23</td>
+                    <td>209.20</td>
+                    <td>155.97</td>
+                    <td>238.59</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>rsi</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0021</td>
+                    <td>0.3258</td>
+                    <td>55.36</td>
+                    <td>62.40</td>
+                    <td>11.35</td>
+                    <td>6.42</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>rsi_14</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0095</td>
+                    <td>0.2879</td>
+                    <td>55.16</td>
+                    <td>65.40</td>
+                    <td>15.24</td>
+                    <td>10.15</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>rsi_macd_interaction</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.0500</td>
+                    <td>0.2386</td>
+                    <td>509.46</td>
+                    <td>739.69</td>
+                    <td>622.40</td>
+                    <td>391.85</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>seasonal</strong></td>
+                    <td>✅ OK</td>
+                    <td>1.0000</td>
+                    <td>0.0045</td>
+                    <td>-0.01</td>
+                    <td>-0.00</td>
+                    <td>1.10</td>
+                    <td>1.11</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>sma_100</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0005</td>
+                    <td>0.3939</td>
+                    <td>454.89</td>
+                    <td>462.40</td>
+                    <td>11.03</td>
+                    <td>6.41</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>sma_14</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0080</td>
+                    <td>0.2924</td>
+                    <td>461.39</td>
+                    <td>479.11</td>
+                    <td>31.03</td>
+                    <td>30.20</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>sma_20</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.0686</td>
+                    <td>0.2280</td>
+                    <td>458.16</td>
+                    <td>472.40</td>
+                    <td>31.39</td>
+                    <td>30.28</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>sma_30</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.2719</td>
+                    <td>0.1742</td>
+                    <td>452.86</td>
+                    <td>462.81</td>
+                    <td>31.70</td>
+                    <td>27.08</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>sma_50</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.2035</td>
+                    <td>0.1897</td>
+                    <td>452.57</td>
+                    <td>454.41</td>
+                    <td>21.73</td>
+                    <td>11.45</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>sma_7</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0001</td>
+                    <td>0.3939</td>
+                    <td>465.32</td>
+                    <td>488.98</td>
+                    <td>32.36</td>
+                    <td>30.89</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>stoch_d</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0274</td>
+                    <td>0.2576</td>
+                    <td>60.00</td>
+                    <td>74.80</td>
+                    <td>28.89</td>
+                    <td>16.71</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>stoch_k</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0182</td>
+                    <td>0.2697</td>
+                    <td>59.82</td>
+                    <td>75.42</td>
+                    <td>30.83</td>
+                    <td>20.07</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>trend</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.4659</td>
+                    <td>468.08</td>
+                    <td>497.64</td>
+                    <td>33.80</td>
+                    <td>28.38</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>volatility_20</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0017</td>
+                    <td>0.3311</td>
+                    <td>0.02</td>
+                    <td>0.03</td>
+                    <td>0.01</td>
+                    <td>0.01</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>volatility_volume</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.9516</td>
+                    <td>0.0879</td>
+                    <td>47163858.06</td>
+                    <td>51214687.83</td>
+                    <td>39695256.43</td>
+                    <td>45524156.67</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>volume</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1417</td>
+                    <td>0.2015</td>
+                    <td>3194506.82</td>
+                    <td>2771145.00</td>
+                    <td>1799597.70</td>
+                    <td>1518931.70</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>volume_lag_1</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1417</td>
+                    <td>0.2015</td>
+                    <td>3200271.21</td>
+                    <td>2786960.00</td>
+                    <td>1795815.04</td>
+                    <td>1510186.64</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>volume_lag_14</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.3466</td>
+                    <td>0.1629</td>
+                    <td>3359824.24</td>
+                    <td>3303520.00</td>
+                    <td>1818456.66</td>
+                    <td>2030631.13</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>volume_lag_3</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1162</td>
+                    <td>0.2091</td>
+                    <td>3213290.91</td>
+                    <td>2793385.00</td>
+                    <td>1791581.38</td>
+                    <td>1507167.28</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>volume_lag_30</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1310</td>
+                    <td>0.2045</td>
+                    <td>3572001.52</td>
+                    <td>3419160.00</td>
+                    <td>1882727.01</td>
+                    <td>2044084.02</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>volume_lag_7</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.1590</td>
+                    <td>0.1970</td>
+                    <td>3248984.09</td>
+                    <td>2862285.00</td>
+                    <td>1785185.61</td>
+                    <td>1492586.21</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>volume_price_ratio</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.4905</td>
+                    <td>0.1447</td>
+                    <td>0.99</td>
+                    <td>0.93</td>
+                    <td>0.47</td>
+                    <td>0.42</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>volume_ratio</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.5998</td>
+                    <td>0.1326</td>
+                    <td>0.96</td>
+                    <td>0.89</td>
+                    <td>0.46</td>
+                    <td>0.37</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>volume_sma_14</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0053</td>
+                    <td>0.3030</td>
+                    <td>3249429.22</td>
+                    <td>2981520.36</td>
+                    <td>672725.99</td>
+                    <td>623005.59</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>volume_sma_20</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0425</td>
+                    <td>0.2439</td>
+                    <td>3301471.25</td>
+                    <td>3081228.00</td>
+                    <td>606373.38</td>
+                    <td>596108.04</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>volume_sma_30</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0021</td>
+                    <td>0.3258</td>
+                    <td>3368256.14</td>
+                    <td>3176579.83</td>
+                    <td>489114.69</td>
+                    <td>393962.74</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>volume_sma_7</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0001</td>
+                    <td>0.3833</td>
+                    <td>3220520.56</td>
+                    <td>2800455.00</td>
+                    <td>996907.76</td>
+                    <td>851917.46</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>williams_r</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0182</td>
+                    <td>0.2697</td>
+                    <td>-40.18</td>
+                    <td>-24.58</td>
+                    <td>30.83</td>
+                    <td>20.07</td>
+                </tr>
+            
+            </table>
+            <p style="margin-top: 20px; color: #666;">
+                <small>Generated using Kolmogorov-Smirnov test for distribution comparison</small>
+            </p>
+        </body>
+        </html>
+        

@@ -1,0 +1,1310 @@
+2025-11-05 08:51:41.842 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:41.899 
+  [33m[1mWarning:[0m to view this Streamlit app on a browser, run it with the following
+  command:
+
+    streamlit run scripts/backtest_supertrend_vs_baseline.py [ARGUMENTS]
+2025-11-05 08:51:41.899 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:41.899 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.feature_engine:[CACHE] Feature cache dir: .feature_cache
+INFO:main_production_system.dashboard.core.redis_cache_manager:[CACHE] ✅ Redis connection established
+INFO:main_production_system.dashboard.core.redis_cache_manager:[CACHE] Using Redis cache (namespace: ml_dashboard)
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:42.601970] | symbol=CRWD, use_polygon=False | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching CRWD data + features (use_polygon=False)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:42.602035] | symbol=CRWD, timeframe=1h, days=60 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for CRWD...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching CRWD 1h 60d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 414 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.052862] | rows=414 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.052989] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.053379] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.053990] | version=2.0.0 [PREPROCESS] Found 5 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.054967] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-712244.27, 1398200.58]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.055024] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.056436] | version=2.0.0 [PREPROCESS] Found 59 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.057093] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.057968] | version=2.0.0 [PREPROCESS] ✅ Complete: 414/414 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.058491] | rows=414, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 414 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 1/7: Initializing UltimateFeatureEngineer...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: Generating 39+ features (SuperTrend, KDJ, RSI, MACD, BB, etc.)...
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] Starting with 414 rows, 6 columns
+INFO:core.wave_detection.ultimate_feature_engineer:[CLEANUP] ✅ Complete: 0 NaN remaining (368 → 0)
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] ✅ Complete: 414 rows, 44 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: ✅ Generated 39 new feature columns (45 total)
+WARNING:main_production_system.dashboard.core.feature_engine:SuperTrendAI not available - using fallback features
+ERROR:main_production_system.dashboard.core.feature_engine:SuperTrend calculation error: SuperTrendAI class unavailable
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] SuperTrend K-Means added. Shape: (414, 52)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Removed legacy trend/ATR columns. New feature count: 52
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Updated Bollinger Bands: window=30, basis=SMA, source=Close, std=2, offset=0
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: Validating critical features...
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: ⚠️ Missing 8 critical features: ['SuperTrend', 'KDJ_K', 'KDJ_D', 'RSI', 'MACD', 'MACD_Signal', 'MACD_Histogram', 'Volume_SMA']
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES]         Available: 3/11
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: Checking for NaN values...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: 3 columns with NaN (expected for indicators)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: Adding lag features (periods: [1, 2, 3, 5, 10])...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.300783] | rows=414, lags=[1, 2, 3, 5, 10] | version=2.0.0 [LAGS] Starting lag feature generation
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.300919] | version=2.0.0 [LAGS] Creating lags for 2 features: ['Volume', 'Close']
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.301467] | version=2.0.0 [LAGS] Created 10 lag features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.301722] | version=2.0.0 [LAGS] Dropped 29 rows with NaN from lags (7.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.301739] | version=2.0.0 [LAGS] ✅ Complete: Added 10 lag features, 385 rows remaining
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: ✅ Added lag features: 65 columns, 385 rows
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: Normalizing features...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.301773] | rows=385, columns=65 | version=2.0.0 [NORMALIZE] Starting feature normalization
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.301863] | version=2.0.0 [NORMALIZE] Step 1/3: Applying RobustScaler to Volume, MACD, ATR
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.303536] | version=2.0.0 [NORMALIZE] Applied RobustScaler to 12 features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.303560] | version=2.0.0 [NORMALIZE] Step 2/3: Applying MinMaxScaler to MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.304301] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 10 MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.304318] | version=2.0.0 [NORMALIZE] Step 3/3: Applying MinMaxScaler to bounded ratios
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.305438] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 14 bounded features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.306195] | version=2.0.0 [NORMALIZE] Saved scalers to data/cache/scalers/feature_scalers.pkl
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.306219] | version=2.0.0 [NORMALIZE] ✅ Complete: Normalized 36 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: ✅ Normalized features: 6 scaler groups
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: Filtering to feature_set='all'...
+INFO:main_production_system.dashboard.core.feature_engine:[FILTER] Mode 'all': Keeping all 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: ✅ Final output: 385 rows × 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ COMPLETE: Feature engineering successful (normalized=True, lags=True)
+2025-11-05 08:51:43.311 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.311 Session state does not function when running a script without `streamlit run`
+2025-11-05 08:51:43.311 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.311 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.311 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.311 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.311 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.311 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.311 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:43.311347] | candles=385, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 385 candles + 66 features
+WARNING:core.kaggle_hybrid_with_prophet:TensorFlow not available. BiLSTM features will be disabled.
+WARNING:core.kaggle_hybrid_with_prophet:Prophet not available. Prophet features will be disabled.
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 385 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.315663] | rows=385, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (385, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.316890] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.316936] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.317053] | pre_nan=0, post_nan=0, rows_retained=385, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (385, 66) (was (385, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.317173] | version=2.0.0 [INFERENCE] Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 832, in predict_signal
+    raise ValueError("Both ensemble and XGBoost prediction failed")
+ValueError: Both ensemble and XGBoost prediction failed
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.317481] | rows=385, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (385, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.318345] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.318361] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.318456] | pre_nan=0, post_nan=0, rows_retained=385, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (385, 66) (was (385, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.350606] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085143.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085143.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 186 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.350925] | rows=186, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (186, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.351267] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.351287] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.351361] | pre_nan=0, post_nan=0, rows_retained=186, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (186, 6) (was (186, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.351443] | version=2.0.0 [INFERENCE] Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 832, in predict_signal
+    raise ValueError("Both ensemble and XGBoost prediction failed")
+ValueError: Both ensemble and XGBoost prediction failed
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.351683] | rows=186, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (186, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.351992] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.352012] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.352083] | pre_nan=0, post_nan=0, rows_retained=186, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (186, 6) (was (186, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.352667] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085143.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085143.parquet
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:43.352786] | symbol=CRWD, use_polygon=False | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching CRWD data + features (use_polygon=False)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:43.352813] | symbol=CRWD, timeframe=4h, days=60 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for CRWD...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching CRWD 4h 60d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 119 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.557848] | rows=119 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.557976] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.558341] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.558857] | version=2.0.0 [PREPROCESS] Found 2 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.559433] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-1548643.13, 3935079.38]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.559467] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.560260] | version=2.0.0 [PREPROCESS] Found 59 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.560654] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.561100] | version=2.0.0 [PREPROCESS] ✅ Complete: 119/119 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.561342] | rows=119, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 119 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 1/7: Initializing UltimateFeatureEngineer...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: Generating 39+ features (SuperTrend, KDJ, RSI, MACD, BB, etc.)...
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] Starting with 119 rows, 6 columns
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Moving Averages] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Momentum] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Volatility] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Volume] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+  - volume_ma_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Price Patterns] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+  - volume_ma_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Lag Features] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+  - volume_ma_50: 41.2%
+INFO:core.wave_detection.ultimate_feature_engineer:[CLEANUP] ✅ Complete: 0 NaN remaining (368 → 0)
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] ✅ Complete: 119 rows, 44 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: ✅ Generated 39 new feature columns (45 total)
+WARNING:main_production_system.dashboard.core.feature_engine:SuperTrendAI not available - using fallback features
+ERROR:main_production_system.dashboard.core.feature_engine:SuperTrend calculation error: SuperTrendAI class unavailable
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] SuperTrend K-Means added. Shape: (119, 52)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Removed legacy trend/ATR columns. New feature count: 52
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Updated Bollinger Bands: window=30, basis=SMA, source=Close, std=2, offset=0
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: Validating critical features...
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: ⚠️ Missing 8 critical features: ['SuperTrend', 'KDJ_K', 'KDJ_D', 'RSI', 'MACD', 'MACD_Signal', 'MACD_Histogram', 'Volume_SMA']
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES]         Available: 3/11
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: Checking for NaN values...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: 3 columns with NaN (expected for indicators)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: Adding lag features (periods: [1, 2, 3, 5, 10])...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.652552] | rows=119, lags=[1, 2, 3, 5, 10] | version=2.0.0 [LAGS] Starting lag feature generation
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.652660] | version=2.0.0 [LAGS] Creating lags for 2 features: ['Volume', 'Close']
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.653220] | version=2.0.0 [LAGS] Created 10 lag features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.653454] | version=2.0.0 [LAGS] Dropped 29 rows with NaN from lags (24.37%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.653468] | version=2.0.0 [LAGS] ✅ Complete: Added 10 lag features, 90 rows remaining
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: ✅ Added lag features: 65 columns, 90 rows
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: Normalizing features...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.653507] | rows=90, columns=65 | version=2.0.0 [NORMALIZE] Starting feature normalization
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.653598] | version=2.0.0 [NORMALIZE] Step 1/3: Applying RobustScaler to Volume, MACD, ATR
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.654879] | version=2.0.0 [NORMALIZE] Applied RobustScaler to 12 features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.654894] | version=2.0.0 [NORMALIZE] Step 2/3: Applying MinMaxScaler to MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.655573] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 10 MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.655590] | version=2.0.0 [NORMALIZE] Step 3/3: Applying MinMaxScaler to bounded ratios
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.656757] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 14 bounded features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.657424] | version=2.0.0 [NORMALIZE] Saved scalers to data/cache/scalers/feature_scalers.pkl
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.657444] | version=2.0.0 [NORMALIZE] ✅ Complete: Normalized 36 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: ✅ Normalized features: 6 scaler groups
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: Filtering to feature_set='all'...
+INFO:main_production_system.dashboard.core.feature_engine:[FILTER] Mode 'all': Keeping all 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: ✅ Final output: 90 rows × 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ COMPLETE: Feature engineering successful (normalized=True, lags=True)
+2025-11-05 08:51:43.661 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.661 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.661 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.661 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.661 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.661 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.661 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.661 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:43.662013] | candles=90, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 90 candles + 66 features
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 90 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.664113] | rows=90, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (90, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.665075] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.665092] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.665196] | pre_nan=0, post_nan=0, rows_retained=90, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (90, 66) (was (90, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.665319] | version=2.0.0 [INFERENCE] Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 832, in predict_signal
+    raise ValueError("Both ensemble and XGBoost prediction failed")
+ValueError: Both ensemble and XGBoost prediction failed
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.665587] | rows=90, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (90, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.666308] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.666322] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.666437] | pre_nan=0, post_nan=0, rows_retained=90, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (90, 66) (was (90, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.669278] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085143.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085143.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 0 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.669499] | rows=0, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (0, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.669777] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.669794] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.669880] | pre_nan=0, post_nan=0, rows_retained=0, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (0, 6) (was (0, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.669970] | version=2.0.0 [INFERENCE] Signal generation failed: No valid rows after feature preparation
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: No valid rows after feature preparation
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 648, in predict_signal
+    raise ValueError("No valid rows after feature preparation")
+ValueError: No valid rows after feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.670139] | rows=0, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (0, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.670415] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.670432] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.670499] | pre_nan=0, post_nan=0, rows_retained=0, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (0, 6) (was (0, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.670975] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085143.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085143.parquet
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:43.671080] | symbol=CRWD, use_polygon=False | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching CRWD data + features (use_polygon=False)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:43.671102] | symbol=CRWD, timeframe=1d, days=60 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for CRWD...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching CRWD 1d 60d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 60 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.850863] | rows=60 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.850986] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.851339] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.851854] | version=2.0.0 [PREPROCESS] Found 2 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.852443] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-2397582.44, 8267400.57]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.852472] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.853295] | version=2.0.0 [PREPROCESS] Found 12 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.853443] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.853887] | version=2.0.0 [PREPROCESS] ✅ Complete: 60/60 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.854207] | rows=60, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 60 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 1/7: Initializing UltimateFeatureEngineer...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: Generating 39+ features (SuperTrend, KDJ, RSI, MACD, BB, etc.)...
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] Starting with 60 rows, 6 columns
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Moving Averages] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Momentum] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Volatility] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Volume] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Price Patterns] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Lag Features] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+INFO:core.wave_detection.ultimate_feature_engineer:[CLEANUP] ✅ Complete: 0 NaN remaining (368 → 0)
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] ✅ Complete: 60 rows, 44 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: ✅ Generated 39 new feature columns (45 total)
+WARNING:main_production_system.dashboard.core.feature_engine:SuperTrendAI not available - using fallback features
+ERROR:main_production_system.dashboard.core.feature_engine:SuperTrend calculation error: SuperTrendAI class unavailable
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] SuperTrend K-Means added. Shape: (60, 52)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Removed legacy trend/ATR columns. New feature count: 52
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Updated Bollinger Bands: window=30, basis=SMA, source=Close, std=2, offset=0
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: Validating critical features...
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: ⚠️ Missing 8 critical features: ['SuperTrend', 'KDJ_K', 'KDJ_D', 'RSI', 'MACD', 'MACD_Signal', 'MACD_Histogram', 'Volume_SMA']
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES]         Available: 3/11
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: Checking for NaN values...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: 3 columns with NaN (expected for indicators)
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES]         High NaN columns: {'BB_Middle': 29, 'BB_Upper': 29, 'BB_Lower': 29}
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: Adding lag features (periods: [1, 2, 3, 5, 10])...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.916407] | rows=60, lags=[1, 2, 3, 5, 10] | version=2.0.0 [LAGS] Starting lag feature generation
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.916515] | version=2.0.0 [LAGS] Creating lags for 2 features: ['Volume', 'Close']
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.917145] | version=2.0.0 [LAGS] Created 10 lag features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.917388] | version=2.0.0 [LAGS] Dropped 29 rows with NaN from lags (48.33%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.917404] | version=2.0.0 [LAGS] ✅ Complete: Added 10 lag features, 31 rows remaining
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: ✅ Added lag features: 65 columns, 31 rows
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: Normalizing features...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.917435] | rows=31, columns=65 | version=2.0.0 [NORMALIZE] Starting feature normalization
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.917513] | version=2.0.0 [NORMALIZE] Step 1/3: Applying RobustScaler to Volume, MACD, ATR
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.918930] | version=2.0.0 [NORMALIZE] Applied RobustScaler to 12 features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.918963] | version=2.0.0 [NORMALIZE] Step 2/3: Applying MinMaxScaler to MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.919903] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 10 MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.919929] | version=2.0.0 [NORMALIZE] Step 3/3: Applying MinMaxScaler to bounded ratios
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.920809] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 14 bounded features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.921531] | version=2.0.0 [NORMALIZE] Saved scalers to data/cache/scalers/feature_scalers.pkl
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:43.921554] | version=2.0.0 [NORMALIZE] ✅ Complete: Normalized 36 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: ✅ Normalized features: 6 scaler groups
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: Filtering to feature_set='all'...
+INFO:main_production_system.dashboard.core.feature_engine:[FILTER] Mode 'all': Keeping all 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: ✅ Final output: 31 rows × 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ COMPLETE: Feature engineering successful (normalized=True, lags=True)
+2025-11-05 08:51:43.925 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.925 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.925 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.925 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.925 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.925 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.925 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:43.925 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:43.925909] | candles=31, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 31 candles + 66 features
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 31 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.927910] | rows=31, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (31, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.928727] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.928745] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.928840] | pre_nan=0, post_nan=0, rows_retained=31, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (31, 66) (was (31, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.928944] | version=2.0.0 [INFERENCE] Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 832, in predict_signal
+    raise ValueError("Both ensemble and XGBoost prediction failed")
+ValueError: Both ensemble and XGBoost prediction failed
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.929199] | rows=31, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (31, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.929911] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.929927] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.930015] | pre_nan=0, post_nan=0, rows_retained=31, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (31, 66) (was (31, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.932783] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085143.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085143.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 0 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.933119] | rows=0, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (0, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.933470] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.933490] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.933565] | pre_nan=0, post_nan=0, rows_retained=0, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (0, 6) (was (0, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.933647] | version=2.0.0 [INFERENCE] Signal generation failed: No valid rows after feature preparation
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: No valid rows after feature preparation
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 648, in predict_signal
+    raise ValueError("No valid rows after feature preparation")
+ValueError: No valid rows after feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.933810] | rows=0, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (0, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.934075] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.934092] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.934159] | pre_nan=0, post_nan=0, rows_retained=0, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (0, 6) (was (0, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:43.934780] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085143.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085143.parquet
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:43.935002] | symbol=AAPL, use_polygon=False | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching AAPL data + features (use_polygon=False)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:43.935044] | symbol=AAPL, timeframe=1h, days=60 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for AAPL...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching AAPL 1h 60d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 414 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.294363] | rows=414 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.294492] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.294868] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.295460] | version=2.0.0 [PREPROCESS] Found 10 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.296133] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-6218339.56, 17052901.18]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.296168] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.297418] | version=2.0.0 [PREPROCESS] Found 59 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.298100] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.298730] | version=2.0.0 [PREPROCESS] ✅ Complete: 414/414 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.299171] | rows=414, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 414 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 1/7: Initializing UltimateFeatureEngineer...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: Generating 39+ features (SuperTrend, KDJ, RSI, MACD, BB, etc.)...
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] Starting with 414 rows, 6 columns
+INFO:core.wave_detection.ultimate_feature_engineer:[CLEANUP] ✅ Complete: 0 NaN remaining (368 → 0)
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] ✅ Complete: 414 rows, 44 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: ✅ Generated 39 new feature columns (45 total)
+WARNING:main_production_system.dashboard.core.feature_engine:SuperTrendAI not available - using fallback features
+ERROR:main_production_system.dashboard.core.feature_engine:SuperTrend calculation error: SuperTrendAI class unavailable
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] SuperTrend K-Means added. Shape: (414, 52)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Removed legacy trend/ATR columns. New feature count: 52
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Updated Bollinger Bands: window=30, basis=SMA, source=Close, std=2, offset=0
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: Validating critical features...
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: ⚠️ Missing 8 critical features: ['SuperTrend', 'KDJ_K', 'KDJ_D', 'RSI', 'MACD', 'MACD_Signal', 'MACD_Histogram', 'Volume_SMA']
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES]         Available: 3/11
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: Checking for NaN values...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: 3 columns with NaN (expected for indicators)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: Adding lag features (periods: [1, 2, 3, 5, 10])...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.548020] | rows=414, lags=[1, 2, 3, 5, 10] | version=2.0.0 [LAGS] Starting lag feature generation
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.548154] | version=2.0.0 [LAGS] Creating lags for 2 features: ['Volume', 'Close']
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.548715] | version=2.0.0 [LAGS] Created 10 lag features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.548967] | version=2.0.0 [LAGS] Dropped 29 rows with NaN from lags (7.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.548982] | version=2.0.0 [LAGS] ✅ Complete: Added 10 lag features, 385 rows remaining
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: ✅ Added lag features: 65 columns, 385 rows
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: Normalizing features...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.549019] | rows=385, columns=65 | version=2.0.0 [NORMALIZE] Starting feature normalization
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.549119] | version=2.0.0 [NORMALIZE] Step 1/3: Applying RobustScaler to Volume, MACD, ATR
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.550574] | version=2.0.0 [NORMALIZE] Applied RobustScaler to 12 features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.550589] | version=2.0.0 [NORMALIZE] Step 2/3: Applying MinMaxScaler to MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.551279] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 10 MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.551294] | version=2.0.0 [NORMALIZE] Step 3/3: Applying MinMaxScaler to bounded ratios
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.552310] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 14 bounded features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.552859] | version=2.0.0 [NORMALIZE] Saved scalers to data/cache/scalers/feature_scalers.pkl
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.552879] | version=2.0.0 [NORMALIZE] ✅ Complete: Normalized 36 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: ✅ Normalized features: 6 scaler groups
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: Filtering to feature_set='all'...
+INFO:main_production_system.dashboard.core.feature_engine:[FILTER] Mode 'all': Keeping all 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: ✅ Final output: 385 rows × 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ COMPLETE: Feature engineering successful (normalized=True, lags=True)
+2025-11-05 08:51:44.558 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.558 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.558 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.558 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.558 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.558 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.558 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.558 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:44.558325] | candles=385, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 385 candles + 66 features
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 385 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.560177] | rows=385, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (385, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.561021] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.561037] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.561161] | pre_nan=0, post_nan=0, rows_retained=385, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (385, 66) (was (385, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.561280] | version=2.0.0 [INFERENCE] Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 832, in predict_signal
+    raise ValueError("Both ensemble and XGBoost prediction failed")
+ValueError: Both ensemble and XGBoost prediction failed
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.561518] | rows=385, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (385, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.562246] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.562260] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.562361] | pre_nan=0, post_nan=0, rows_retained=385, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (385, 66) (was (385, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.565833] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085144.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085144.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 186 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.566184] | rows=186, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (186, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.566523] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.566539] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.566627] | pre_nan=0, post_nan=0, rows_retained=186, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (186, 6) (was (186, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.566722] | version=2.0.0 [INFERENCE] Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 832, in predict_signal
+    raise ValueError("Both ensemble and XGBoost prediction failed")
+ValueError: Both ensemble and XGBoost prediction failed
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.566988] | rows=186, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (186, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.567242] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.567257] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.567333] | pre_nan=0, post_nan=0, rows_retained=186, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (186, 6) (was (186, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.567955] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085144.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085144.parquet
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:44.568079] | symbol=AAPL, use_polygon=False | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching AAPL data + features (use_polygon=False)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:44.568104] | symbol=AAPL, timeframe=4h, days=60 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for AAPL...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching AAPL 4h 60d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 119 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.757825] | rows=119 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.757941] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.758265] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.758719] | version=2.0.0 [PREPROCESS] Found 3 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.759240] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-13243158.23, 50936507.03]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.759268] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.759976] | version=2.0.0 [PREPROCESS] Found 59 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.760321] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.760716] | version=2.0.0 [PREPROCESS] ✅ Complete: 119/119 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.760932] | rows=119, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 119 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 1/7: Initializing UltimateFeatureEngineer...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: Generating 39+ features (SuperTrend, KDJ, RSI, MACD, BB, etc.)...
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] Starting with 119 rows, 6 columns
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Moving Averages] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Momentum] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Volatility] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Volume] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+  - volume_ma_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Price Patterns] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+  - volume_ma_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Lag Features] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+  - volume_ma_50: 41.2%
+INFO:core.wave_detection.ultimate_feature_engineer:[CLEANUP] ✅ Complete: 0 NaN remaining (368 → 0)
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] ✅ Complete: 119 rows, 44 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: ✅ Generated 39 new feature columns (45 total)
+WARNING:main_production_system.dashboard.core.feature_engine:SuperTrendAI not available - using fallback features
+ERROR:main_production_system.dashboard.core.feature_engine:SuperTrend calculation error: SuperTrendAI class unavailable
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] SuperTrend K-Means added. Shape: (119, 52)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Removed legacy trend/ATR columns. New feature count: 52
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Updated Bollinger Bands: window=30, basis=SMA, source=Close, std=2, offset=0
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: Validating critical features...
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: ⚠️ Missing 8 critical features: ['SuperTrend', 'KDJ_K', 'KDJ_D', 'RSI', 'MACD', 'MACD_Signal', 'MACD_Histogram', 'Volume_SMA']
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES]         Available: 3/11
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: Checking for NaN values...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: 3 columns with NaN (expected for indicators)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: Adding lag features (periods: [1, 2, 3, 5, 10])...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.849701] | rows=119, lags=[1, 2, 3, 5, 10] | version=2.0.0 [LAGS] Starting lag feature generation
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.849816] | version=2.0.0 [LAGS] Creating lags for 2 features: ['Volume', 'Close']
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.850378] | version=2.0.0 [LAGS] Created 10 lag features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.850613] | version=2.0.0 [LAGS] Dropped 29 rows with NaN from lags (24.37%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.850627] | version=2.0.0 [LAGS] ✅ Complete: Added 10 lag features, 90 rows remaining
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: ✅ Added lag features: 65 columns, 90 rows
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: Normalizing features...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.850666] | rows=90, columns=65 | version=2.0.0 [NORMALIZE] Starting feature normalization
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.850762] | version=2.0.0 [NORMALIZE] Step 1/3: Applying RobustScaler to Volume, MACD, ATR
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.852052] | version=2.0.0 [NORMALIZE] Applied RobustScaler to 12 features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.852068] | version=2.0.0 [NORMALIZE] Step 2/3: Applying MinMaxScaler to MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.852717] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 10 MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.852737] | version=2.0.0 [NORMALIZE] Step 3/3: Applying MinMaxScaler to bounded ratios
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.853446] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 14 bounded features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.854074] | version=2.0.0 [NORMALIZE] Saved scalers to data/cache/scalers/feature_scalers.pkl
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:44.854089] | version=2.0.0 [NORMALIZE] ✅ Complete: Normalized 36 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: ✅ Normalized features: 6 scaler groups
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: Filtering to feature_set='all'...
+INFO:main_production_system.dashboard.core.feature_engine:[FILTER] Mode 'all': Keeping all 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: ✅ Final output: 90 rows × 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ COMPLETE: Feature engineering successful (normalized=True, lags=True)
+2025-11-05 08:51:44.857 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.857 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.857 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.857 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.857 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.857 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.857 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:44.857 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:44.857771] | candles=90, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 90 candles + 66 features
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 90 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.859526] | rows=90, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (90, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.860426] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.860446] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.860545] | pre_nan=0, post_nan=0, rows_retained=90, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (90, 66) (was (90, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.860652] | version=2.0.0 [INFERENCE] Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 832, in predict_signal
+    raise ValueError("Both ensemble and XGBoost prediction failed")
+ValueError: Both ensemble and XGBoost prediction failed
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.860902] | rows=90, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (90, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.861651] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.861667] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.861758] | pre_nan=0, post_nan=0, rows_retained=90, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (90, 66) (was (90, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.864355] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085144.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085144.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 0 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.864771] | rows=0, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (0, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.865108] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.865127] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.865195] | pre_nan=0, post_nan=0, rows_retained=0, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (0, 6) (was (0, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.865266] | version=2.0.0 [INFERENCE] Signal generation failed: No valid rows after feature preparation
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: No valid rows after feature preparation
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 648, in predict_signal
+    raise ValueError("No valid rows after feature preparation")
+ValueError: No valid rows after feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.865405] | rows=0, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (0, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.865641] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.865657] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.865719] | pre_nan=0, post_nan=0, rows_retained=0, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (0, 6) (was (0, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:44.866302] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085144.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085144.parquet
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:44.866402] | symbol=AAPL, use_polygon=False | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching AAPL data + features (use_polygon=False)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:44.866423] | symbol=AAPL, timeframe=1d, days=60 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for AAPL...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching AAPL 1d 60d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 60 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.174839] | rows=60 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.174962] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.175339] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.175785] | version=2.0.0 [PREPROCESS] Found 1 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.176291] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-14813865.38, 115931798.88]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.176316] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.177062] | version=2.0.0 [PREPROCESS] Found 12 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.177199] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.177601] | version=2.0.0 [PREPROCESS] ✅ Complete: 60/60 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.177807] | rows=60, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 60 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 1/7: Initializing UltimateFeatureEngineer...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: Generating 39+ features (SuperTrend, KDJ, RSI, MACD, BB, etc.)...
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] Starting with 60 rows, 6 columns
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Moving Averages] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Momentum] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Volatility] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Volume] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Price Patterns] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Lag Features] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+INFO:core.wave_detection.ultimate_feature_engineer:[CLEANUP] ✅ Complete: 0 NaN remaining (368 → 0)
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] ✅ Complete: 60 rows, 44 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: ✅ Generated 39 new feature columns (45 total)
+WARNING:main_production_system.dashboard.core.feature_engine:SuperTrendAI not available - using fallback features
+ERROR:main_production_system.dashboard.core.feature_engine:SuperTrend calculation error: SuperTrendAI class unavailable
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] SuperTrend K-Means added. Shape: (60, 52)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Removed legacy trend/ATR columns. New feature count: 52
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Updated Bollinger Bands: window=30, basis=SMA, source=Close, std=2, offset=0
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: Validating critical features...
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: ⚠️ Missing 8 critical features: ['SuperTrend', 'KDJ_K', 'KDJ_D', 'RSI', 'MACD', 'MACD_Signal', 'MACD_Histogram', 'Volume_SMA']
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES]         Available: 3/11
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: Checking for NaN values...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: 3 columns with NaN (expected for indicators)
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES]         High NaN columns: {'BB_Middle': 29, 'BB_Upper': 29, 'BB_Lower': 29}
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: Adding lag features (periods: [1, 2, 3, 5, 10])...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.234840] | rows=60, lags=[1, 2, 3, 5, 10] | version=2.0.0 [LAGS] Starting lag feature generation
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.234953] | version=2.0.0 [LAGS] Creating lags for 2 features: ['Volume', 'Close']
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.235551] | version=2.0.0 [LAGS] Created 10 lag features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.235794] | version=2.0.0 [LAGS] Dropped 29 rows with NaN from lags (48.33%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.235810] | version=2.0.0 [LAGS] ✅ Complete: Added 10 lag features, 31 rows remaining
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: ✅ Added lag features: 65 columns, 31 rows
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: Normalizing features...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.235845] | rows=31, columns=65 | version=2.0.0 [NORMALIZE] Starting feature normalization
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.235935] | version=2.0.0 [NORMALIZE] Step 1/3: Applying RobustScaler to Volume, MACD, ATR
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.237272] | version=2.0.0 [NORMALIZE] Applied RobustScaler to 12 features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.237289] | version=2.0.0 [NORMALIZE] Step 2/3: Applying MinMaxScaler to MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.237977] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 10 MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.237991] | version=2.0.0 [NORMALIZE] Step 3/3: Applying MinMaxScaler to bounded ratios
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.239026] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 14 bounded features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.239788] | version=2.0.0 [NORMALIZE] Saved scalers to data/cache/scalers/feature_scalers.pkl
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.239832] | version=2.0.0 [NORMALIZE] ✅ Complete: Normalized 36 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: ✅ Normalized features: 6 scaler groups
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: Filtering to feature_set='all'...
+INFO:main_production_system.dashboard.core.feature_engine:[FILTER] Mode 'all': Keeping all 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: ✅ Final output: 31 rows × 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ COMPLETE: Feature engineering successful (normalized=True, lags=True)
+2025-11-05 08:51:45.243 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.243 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.243 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.243 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.243 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.243 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.243 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.243 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:45.243952] | candles=31, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 31 candles + 66 features
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 31 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.245992] | rows=31, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (31, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.246811] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.246829] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.246924] | pre_nan=0, post_nan=0, rows_retained=31, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (31, 66) (was (31, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.247060] | version=2.0.0 [INFERENCE] Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 832, in predict_signal
+    raise ValueError("Both ensemble and XGBoost prediction failed")
+ValueError: Both ensemble and XGBoost prediction failed
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.247400] | rows=31, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (31, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.248393] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.248411] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.248504] | pre_nan=0, post_nan=0, rows_retained=31, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (31, 66) (was (31, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.251265] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085145.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085145.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 0 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.251433] | rows=0, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (0, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.251700] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.251716] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.251782] | pre_nan=0, post_nan=0, rows_retained=0, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (0, 6) (was (0, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.251853] | version=2.0.0 [INFERENCE] Signal generation failed: No valid rows after feature preparation
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: No valid rows after feature preparation
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 648, in predict_signal
+    raise ValueError("No valid rows after feature preparation")
+ValueError: No valid rows after feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.251966] | rows=0, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (0, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.252209] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.252225] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.252289] | pre_nan=0, post_nan=0, rows_retained=0, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (0, 6) (was (0, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.252735] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085145.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085145.parquet
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:45.252893] | symbol=SPY, use_polygon=False | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching SPY data + features (use_polygon=False)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:45.252942] | symbol=SPY, timeframe=1h, days=60 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for SPY...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching SPY 1h 60d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 414 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.505156] | rows=414 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.505273] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.505643] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.506222] | version=2.0.0 [PREPROCESS] Found 9 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.506917] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-4884336.25, 23480150.20]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.506950] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.508121] | version=2.0.0 [PREPROCESS] Found 59 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.508648] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.509168] | version=2.0.0 [PREPROCESS] ✅ Complete: 414/414 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.509573] | rows=414, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 414 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 1/7: Initializing UltimateFeatureEngineer...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: Generating 39+ features (SuperTrend, KDJ, RSI, MACD, BB, etc.)...
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] Starting with 414 rows, 6 columns
+INFO:core.wave_detection.ultimate_feature_engineer:[CLEANUP] ✅ Complete: 0 NaN remaining (368 → 0)
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] ✅ Complete: 414 rows, 44 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: ✅ Generated 39 new feature columns (45 total)
+WARNING:main_production_system.dashboard.core.feature_engine:SuperTrendAI not available - using fallback features
+ERROR:main_production_system.dashboard.core.feature_engine:SuperTrend calculation error: SuperTrendAI class unavailable
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] SuperTrend K-Means added. Shape: (414, 52)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Removed legacy trend/ATR columns. New feature count: 52
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Updated Bollinger Bands: window=30, basis=SMA, source=Close, std=2, offset=0
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: Validating critical features...
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: ⚠️ Missing 8 critical features: ['SuperTrend', 'KDJ_K', 'KDJ_D', 'RSI', 'MACD', 'MACD_Signal', 'MACD_Histogram', 'Volume_SMA']
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES]         Available: 3/11
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: Checking for NaN values...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: 3 columns with NaN (expected for indicators)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: Adding lag features (periods: [1, 2, 3, 5, 10])...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.756711] | rows=414, lags=[1, 2, 3, 5, 10] | version=2.0.0 [LAGS] Starting lag feature generation
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.756849] | version=2.0.0 [LAGS] Creating lags for 2 features: ['Volume', 'Close']
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.757413] | version=2.0.0 [LAGS] Created 10 lag features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.757665] | version=2.0.0 [LAGS] Dropped 29 rows with NaN from lags (7.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.757680] | version=2.0.0 [LAGS] ✅ Complete: Added 10 lag features, 385 rows remaining
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: ✅ Added lag features: 65 columns, 385 rows
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: Normalizing features...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.757718] | rows=385, columns=65 | version=2.0.0 [NORMALIZE] Starting feature normalization
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.757822] | version=2.0.0 [NORMALIZE] Step 1/3: Applying RobustScaler to Volume, MACD, ATR
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.759326] | version=2.0.0 [NORMALIZE] Applied RobustScaler to 12 features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.759347] | version=2.0.0 [NORMALIZE] Step 2/3: Applying MinMaxScaler to MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.760087] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 10 MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.760105] | version=2.0.0 [NORMALIZE] Step 3/3: Applying MinMaxScaler to bounded ratios
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.760870] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 14 bounded features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.761454] | version=2.0.0 [NORMALIZE] Saved scalers to data/cache/scalers/feature_scalers.pkl
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.761472] | version=2.0.0 [NORMALIZE] ✅ Complete: Normalized 36 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: ✅ Normalized features: 6 scaler groups
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: Filtering to feature_set='all'...
+INFO:main_production_system.dashboard.core.feature_engine:[FILTER] Mode 'all': Keeping all 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: ✅ Final output: 385 rows × 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ COMPLETE: Feature engineering successful (normalized=True, lags=True)
+2025-11-05 08:51:45.768 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.768 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.768 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.768 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.768 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.768 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.768 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:45.768 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:45.768579] | candles=385, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 385 candles + 66 features
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 385 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.770319] | rows=385, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (385, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.771142] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.771158] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.771283] | pre_nan=0, post_nan=0, rows_retained=385, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (385, 66) (was (385, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.771405] | version=2.0.0 [INFERENCE] Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 832, in predict_signal
+    raise ValueError("Both ensemble and XGBoost prediction failed")
+ValueError: Both ensemble and XGBoost prediction failed
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.771682] | rows=385, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (385, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.772735] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.772751] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.772867] | pre_nan=0, post_nan=0, rows_retained=385, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (385, 66) (was (385, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.775864] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085145.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085145.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 186 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.776042] | rows=186, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (186, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.776306] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.776320] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.776396] | pre_nan=0, post_nan=0, rows_retained=186, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (186, 6) (was (186, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.776483] | version=2.0.0 [INFERENCE] Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 832, in predict_signal
+    raise ValueError("Both ensemble and XGBoost prediction failed")
+ValueError: Both ensemble and XGBoost prediction failed
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.776703] | rows=186, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (186, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.776951] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.776965] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.777036] | pre_nan=0, post_nan=0, rows_retained=186, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (186, 6) (was (186, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:45.777502] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085145.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085145.parquet
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:45.777609] | symbol=SPY, use_polygon=False | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching SPY data + features (use_polygon=False)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:45.777630] | symbol=SPY, timeframe=4h, days=60 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for SPY...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching SPY 4h 60d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 119 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.957915] | rows=119 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.958002] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.958238] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.958589] | version=2.0.0 [PREPROCESS] Found 1 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.958998] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [-2033279.63, 66727960.12]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.959019] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.959580] | version=2.0.0 [PREPROCESS] Found 59 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.959891] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.960253] | version=2.0.0 [PREPROCESS] ✅ Complete: 119/119 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:45.960438] | rows=119, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 119 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 1/7: Initializing UltimateFeatureEngineer...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: Generating 39+ features (SuperTrend, KDJ, RSI, MACD, BB, etc.)...
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] Starting with 119 rows, 6 columns
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Moving Averages] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Momentum] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Volatility] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Volume] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+  - volume_ma_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Price Patterns] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+  - volume_ma_50: 41.2%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Lag Features] High NaN% in columns:
+  - close_ma_50: 41.2%
+  - close_std_50: 41.2%
+  - volume_ma_50: 41.2%
+INFO:core.wave_detection.ultimate_feature_engineer:[CLEANUP] ✅ Complete: 0 NaN remaining (368 → 0)
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] ✅ Complete: 119 rows, 44 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: ✅ Generated 39 new feature columns (45 total)
+WARNING:main_production_system.dashboard.core.feature_engine:SuperTrendAI not available - using fallback features
+ERROR:main_production_system.dashboard.core.feature_engine:SuperTrend calculation error: SuperTrendAI class unavailable
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] SuperTrend K-Means added. Shape: (119, 52)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Removed legacy trend/ATR columns. New feature count: 52
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Updated Bollinger Bands: window=30, basis=SMA, source=Close, std=2, offset=0
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: Validating critical features...
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: ⚠️ Missing 8 critical features: ['SuperTrend', 'KDJ_K', 'KDJ_D', 'RSI', 'MACD', 'MACD_Signal', 'MACD_Histogram', 'Volume_SMA']
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES]         Available: 3/11
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: Checking for NaN values...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: 3 columns with NaN (expected for indicators)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: Adding lag features (periods: [1, 2, 3, 5, 10])...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.045117] | rows=119, lags=[1, 2, 3, 5, 10] | version=2.0.0 [LAGS] Starting lag feature generation
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.045240] | version=2.0.0 [LAGS] Creating lags for 2 features: ['Volume', 'Close']
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.045774] | version=2.0.0 [LAGS] Created 10 lag features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.046004] | version=2.0.0 [LAGS] Dropped 29 rows with NaN from lags (24.37%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.046019] | version=2.0.0 [LAGS] ✅ Complete: Added 10 lag features, 90 rows remaining
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: ✅ Added lag features: 65 columns, 90 rows
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: Normalizing features...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.046059] | rows=90, columns=65 | version=2.0.0 [NORMALIZE] Starting feature normalization
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.046154] | version=2.0.0 [NORMALIZE] Step 1/3: Applying RobustScaler to Volume, MACD, ATR
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.047429] | version=2.0.0 [NORMALIZE] Applied RobustScaler to 12 features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.047452] | version=2.0.0 [NORMALIZE] Step 2/3: Applying MinMaxScaler to MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.048457] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 10 MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.048489] | version=2.0.0 [NORMALIZE] Step 3/3: Applying MinMaxScaler to bounded ratios
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.049293] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 14 bounded features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.049991] | version=2.0.0 [NORMALIZE] Saved scalers to data/cache/scalers/feature_scalers.pkl
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.050013] | version=2.0.0 [NORMALIZE] ✅ Complete: Normalized 36 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: ✅ Normalized features: 6 scaler groups
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: Filtering to feature_set='all'...
+INFO:main_production_system.dashboard.core.feature_engine:[FILTER] Mode 'all': Keeping all 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: ✅ Final output: 90 rows × 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ COMPLETE: Feature engineering successful (normalized=True, lags=True)
+2025-11-05 08:51:46.053 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.053 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.053 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.053 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.053 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.053 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.053 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.053 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:46.053906] | candles=90, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 90 candles + 66 features
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 90 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.055724] | rows=90, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (90, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.056713] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.056732] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.056847] | pre_nan=0, post_nan=0, rows_retained=90, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (90, 66) (was (90, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.056966] | version=2.0.0 [INFERENCE] Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 832, in predict_signal
+    raise ValueError("Both ensemble and XGBoost prediction failed")
+ValueError: Both ensemble and XGBoost prediction failed
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.057214] | rows=90, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (90, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.057944] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.057959] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.058058] | pre_nan=0, post_nan=0, rows_retained=90, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (90, 66) (was (90, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.060584] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085146.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085146.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 0 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.060788] | rows=0, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (0, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.061107] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.061135] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.061226] | pre_nan=0, post_nan=0, rows_retained=0, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (0, 6) (was (0, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.061325] | version=2.0.0 [INFERENCE] Signal generation failed: No valid rows after feature preparation
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: No valid rows after feature preparation
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 648, in predict_signal
+    raise ValueError("No valid rows after feature preparation")
+ValueError: No valid rows after feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.061464] | rows=0, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (0, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.061769] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.061785] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.061868] | pre_nan=0, post_nan=0, rows_retained=0, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (0, 6) (was (0, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.062382] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085146.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085146.parquet
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:46.062506] | symbol=SPY, use_polygon=False | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching SPY data + features (use_polygon=False)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:46.062531] | symbol=SPY, timeframe=1d, days=60 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for SPY...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] Fetching SPY 1d 60d from yfinance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA] ✅ SUCCESS: Loaded 60 rows from yfinance
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.313801] | rows=60 | version=2.0.0 [PREPROCESS] Starting OHLCV preprocessing
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.313944] | version=2.0.0 [PREPROCESS] Step 1/4: Removing NaN rows from OHLCV columns
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.314350] | version=2.0.0 [PREPROCESS] Step 2/4: Treating outliers (Z-score > 3)
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.314956] | version=2.0.0 [PREPROCESS] Found 2 outliers in Volume (Z-score > 3)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.315674] | version=2.0.0 [PREPROCESS] Capped Volume outliers at [13257130.36, 131658958.11]
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.315709] | version=2.0.0 [PREPROCESS] Step 3/4: Validating time continuity
+WARNING:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.316680] | version=2.0.0 [PREPROCESS] Found 12 time gaps > 1.5x expected frequency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.316851] | version=2.0.0 [PREPROCESS] Step 4/4: Validating OHLCV logical consistency
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.317656] | version=2.0.0 [PREPROCESS] ✅ Complete: 60/60 rows retained (100.00%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.318017] | rows=60, feature_set=all, normalize=True, add_lags=True | version=2.0.0 [FEATURES] Starting feature engineering
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Starting feature engineering on 60 candles (feature_set='all')...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 1/7: Initializing UltimateFeatureEngineer...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: Generating 39+ features (SuperTrend, KDJ, RSI, MACD, BB, etc.)...
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] Starting with 60 rows, 6 columns
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Moving Averages] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Momentum] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Volatility] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Volume] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Price Patterns] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+WARNING:core.wave_detection.ultimate_feature_engineer:⚠️ [Lag Features] High NaN% in columns:
+  - close_ma_20: 31.7%
+  - close_ma_50: 81.7%
+  - close_std_20: 31.7%
+  - close_std_50: 81.7%
+  - close_rsi_14: 21.7%
+INFO:core.wave_detection.ultimate_feature_engineer:[CLEANUP] ✅ Complete: 0 NaN remaining (368 → 0)
+INFO:core.wave_detection.ultimate_feature_engineer:[FEATURE_ENG] ✅ Complete: 60 rows, 44 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 2/7: ✅ Generated 39 new feature columns (45 total)
+WARNING:main_production_system.dashboard.core.feature_engine:SuperTrendAI not available - using fallback features
+ERROR:main_production_system.dashboard.core.feature_engine:SuperTrend calculation error: SuperTrendAI class unavailable
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] SuperTrend K-Means added. Shape: (60, 52)
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Removed legacy trend/ATR columns. New feature count: 52
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Updated Bollinger Bands: window=30, basis=SMA, source=Close, std=2, offset=0
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: Validating critical features...
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 3/7: ⚠️ Missing 8 critical features: ['SuperTrend', 'KDJ_K', 'KDJ_D', 'RSI', 'MACD', 'MACD_Signal', 'MACD_Histogram', 'Volume_SMA']
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES]         Available: 3/11
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: Checking for NaN values...
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 4/7: 3 columns with NaN (expected for indicators)
+WARNING:main_production_system.dashboard.core.feature_engine:[FEATURES]         High NaN columns: {'BB_Middle': 29, 'BB_Upper': 29, 'BB_Lower': 29}
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: Adding lag features (periods: [1, 2, 3, 5, 10])...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.382643] | rows=60, lags=[1, 2, 3, 5, 10] | version=2.0.0 [LAGS] Starting lag feature generation
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.382762] | version=2.0.0 [LAGS] Creating lags for 2 features: ['Volume', 'Close']
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.383400] | version=2.0.0 [LAGS] Created 10 lag features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.383656] | version=2.0.0 [LAGS] Dropped 29 rows with NaN from lags (48.33%)
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.383673] | version=2.0.0 [LAGS] ✅ Complete: Added 10 lag features, 31 rows remaining
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 5/7: ✅ Added lag features: 65 columns, 31 rows
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: Normalizing features...
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.383709] | rows=31, columns=65 | version=2.0.0 [NORMALIZE] Starting feature normalization
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.383803] | version=2.0.0 [NORMALIZE] Step 1/3: Applying RobustScaler to Volume, MACD, ATR
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.385186] | version=2.0.0 [NORMALIZE] Applied RobustScaler to 12 features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.385204] | version=2.0.0 [NORMALIZE] Step 2/3: Applying MinMaxScaler to MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.386103] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 10 MA features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.386128] | version=2.0.0 [NORMALIZE] Step 3/3: Applying MinMaxScaler to bounded ratios
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.387030] | version=2.0.0 [NORMALIZE] Applied MinMaxScaler to 14 bounded features
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.387706] | version=2.0.0 [NORMALIZE] Saved scalers to data/cache/scalers/feature_scalers.pkl
+INFO:main_production_system.dashboard.core.feature_engine:[2025-11-05T08:51:46.387725] | version=2.0.0 [NORMALIZE] ✅ Complete: Normalized 36 features
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 6/7: ✅ Normalized features: 6 scaler groups
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: Filtering to feature_set='all'...
+INFO:main_production_system.dashboard.core.feature_engine:[FILTER] Mode 'all': Keeping all 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] Step 7/7: ✅ Final output: 31 rows × 72 columns
+INFO:main_production_system.dashboard.core.feature_engine:[FEATURES] ✅ COMPLETE: Feature engineering successful (normalized=True, lags=True)
+2025-11-05 08:51:46.391 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.391 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.391 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.391 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.391 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.391 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.391 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:46.391 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:46.391519] | candles=31, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 31 candles + 66 features
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 31 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.393442] | rows=31, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (31, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.394226] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.394243] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.394350] | pre_nan=0, post_nan=0, rows_retained=31, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (31, 66) (was (31, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.394465] | version=2.0.0 [INFERENCE] Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: Both ensemble and XGBoost prediction failed
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 832, in predict_signal
+    raise ValueError("Both ensemble and XGBoost prediction failed")
+ValueError: Both ensemble and XGBoost prediction failed
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.394723] | rows=31, columns=72 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (31, 72)...
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped Date column
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Dropped OHLCV columns: ['Open', 'High', 'Low', 'Close', 'Volume']
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.395460] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.395476] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.395576] | pre_nan=0, post_nan=0, rows_retained=31, columns_final=66 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (31, 66) (was (31, 72))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.398331] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085146.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085146.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Generating signal from 0 candles...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.398642] | rows=0, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (0, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.398970] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.398989] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.399061] | pre_nan=0, post_nan=0, rows_retained=0, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (0, 6) (was (0, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+ERROR:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.399138] | version=2.0.0 [INFERENCE] Signal generation failed: No valid rows after feature preparation
+ERROR:main_production_system.dashboard.core.model_manager:[INFERENCE] ❌ Signal generation failed: No valid rows after feature preparation
+ERROR:main_production_system.dashboard.core.model_manager:Signal generation exception
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py", line 648, in predict_signal
+    raise ValueError("No valid rows after feature preparation")
+ValueError: No valid rows after feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.399287] | rows=0, columns=6 | version=2.0.0 [INFERENCE] Starting feature preparation
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Preparing features for inference: (0, 6)...
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.399551] | total_nan=0, columns_with_nan=0, high_nan_count=0 | version=2.0.0 [INFERENCE] Pre-imputation NaN analysis
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.399567] | version=2.0.0 [INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ No NaN values found - features ready
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.399633] | pre_nan=0, post_nan=0, rows_retained=0, columns_final=6 | version=2.0.0 [INFERENCE] Feature preparation complete
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] ✅ Prepared: (0, 6) (was (0, 6))
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Pre-imputation: 0 NaN | Post-imputation: 0 NaN
+INFO:main_production_system.dashboard.core.model_manager:[2025-11-05T08:51:46.400196] | version=2.0.0 [INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085146.parquet
+INFO:main_production_system.dashboard.core.model_manager:[INFERENCE] Exported feature matrix for debugging: data/cache/debug/inference_features_20251105_085146.parquet
+====================================================================================================
+Backtest: SuperTrend vs Baseline
+====================================================================================================
+Saved results to: outputs/backtests/supertrend_vs_baseline_20251105_085146.csv
+  symbol timeframe  rows  features_st  features_baseline  dir_win_rate  \
+0   CRWD        1h   385           72                  6      0.548303   
+1   CRWD        4h    90           72                  6      0.550562   
+2   CRWD        1d    31           72                  6      0.482759   
+3   AAPL        1h   385           72                  6      0.510471   
+4   AAPL        4h    90           72                  6      0.606742   
+5   AAPL        1d    31           72                  6      0.600000   
+6    SPY        1h   385           72                  6      0.548303   
+7    SPY        4h    90           72                  6      0.640449   
+8    SPY        1d    31           72                  6      0.586207   
+
+   dir_avg_ret   dir_vol  dir_sharpe_like  dir_max_drawdown  model_signal_st  \
+0     0.000635  0.008340         1.207969         -0.086352                0   
+1     0.003021  0.015130         3.169691         -0.061986                0   
+2     0.003518  0.018141         3.078813         -0.062624                0   
+3     0.000398  0.005438         1.162370         -0.057523                0   
+4     0.001439  0.010223         2.233664         -0.054961                0   
+5     0.001776  0.012287         2.294832         -0.044149                0   
+6     0.000129  0.002512         0.817741         -0.026012                0   
+7     0.000571  0.004955         1.828257         -0.024290                0   
+8     0.000550  0.007718         1.131301         -0.024290                0   
+
+   model_conf_st  model_signal_baseline  model_conf_baseline  
+0            0.0                      0                  0.0  
+1            0.0                      0                  0.0  
+2            0.0                      0                  0.0  
+3            0.0                      0                  0.0  
+4            0.0                      0                  0.0  
+5            0.0                      0                  0.0  
+6            0.0                      0                  0.0  
+7            0.0                      0                  0.0  
+8            0.0                      0                  0.0  

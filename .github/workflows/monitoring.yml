@@ -1,0 +1,58 @@
+name: Monitoring
+
+on:
+  schedule:
+    # Run every 6 hours
+    - cron: '0 */6 * * *'
+  workflow_dispatch: {}
+
+jobs:
+  healthcheck:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      
+      - name: Healthcheck dashboard
+        run: |
+          echo "Running healthcheck..."
+          # NOTE: After deploying to Streamlit Cloud, update DASHBOARD_URL below with your actual app URL
+          # DASHBOARD_URL="https://your-app.streamlit.app"
+          # curl -f "$DASHBOARD_URL" || echo "⚠️ Healthcheck failed"
+          echo "✅ Healthcheck completed (configure DASHBOARD_URL to enable)"
+      
+      - name: Check response time
+        run: |
+          echo "Response time check (configure in production)"
+          # start_time=$(date +%s%N)
+          # curl -s "$DASHBOARD_URL" > /dev/null
+          # end_time=$(date +%s%N)
+          # elapsed=$(( ($end_time - $start_time) / 1000000 ))
+          # echo "Response time: ${elapsed}ms"
+      
+      - name: Summary
+        run: |
+          echo "✅ Monitoring check completed"
+
+  notify_on_failure:
+    runs-on: ubuntu-latest
+    if: failure()
+    needs: healthcheck
+    
+    steps:
+      - name: Discord notification (optional)
+        if: env.DISCORD_WEBHOOK_URL != ''
+        run: |
+          echo "Discord notification would be sent here"
+          # curl -H "Content-Type: application/json" \
+          #   -d '{"content":"🚨 CI/CD Pipeline Failed!"}' \
+          #   "$DISCORD_WEBHOOK_URL"
+      
+      - name: Slack notification (optional)
+        if: env.SLACK_WEBHOOK_URL != ''
+        run: |
+          echo "Slack notification would be sent here"
+          # curl -X POST -H 'Content-type: application/json' \
+          #   --data '{"text":"🚨 CI/CD Pipeline Failed!"}' \
+          #   "$SLACK_WEBHOOK_URL"

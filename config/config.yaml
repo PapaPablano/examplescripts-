@@ -1,0 +1,50 @@
+# Environment
+env: "development"
+
+data:
+  primary_provider: "yfinance"
+  fallback_providers: ["alpha_vantage", "polygon"]
+  cache_ttl: 300  # seconds
+  refresh_interval: 300  # seconds
+  max_symbols_batch: 10  # max symbols to fetch in batch operation
+
+model:
+  use_xgboost: true
+  use_arima: true
+  use_arima_garch: false  # ARIMA-GARCH model toggle
+  confidence_level: 0.95  # for confidence intervals
+  ensemble_weights:
+    xgboost: 0.7
+    arima: 0.3
+  xgboost_params:
+    n_estimators: 100
+    learning_rate: 0.1
+
+models:
+  use_xgboost: true
+  use_arima: true
+  use_arima_garch: false
+  confidence_level: 0.95
+  ensemble_weights:
+    xgboost: 0.7
+    arima: 0.3
+  xgboost_params:
+    n_estimators: 100
+    learning_rate: 0.1
+
+dashboard:
+  title: "Kaggle-Inspired Trading Dashboard"
+  page_icon: "📊"
+  layout: "wide"
+  theme: "dark_kaggle"
+  primary_color: "#20BEFF"
+  success_color: "#00D4AA"
+  danger_color: "#FF2B43"
+  background_dark: "#0E1117"
+  surface_dark: "#262730"
+  chart_height: 600
+  port: 8502
+
+api:
+  host: "0.0.0.0"
+  port: 8000

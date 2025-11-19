@@ -1,0 +1,472 @@
+2025-11-05 08:51:18.412 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:18.468 
+  [33m[1mWarning:[0m to view this Streamlit app on a browser, run it with the following
+  command:
+
+    streamlit run scripts/comprehensive_backtest.py [ARGUMENTS]
+2025-11-05 08:51:18.468 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:18.468 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.feature_engine:[CACHE] Feature cache dir: .feature_cache
+INFO:main_production_system.dashboard.core.redis_cache_manager:[CACHE] ✅ Redis connection established
+INFO:main_production_system.dashboard.core.redis_cache_manager:[CACHE] Using Redis cache (namespace: ml_dashboard)
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:19.150505] | symbol=CRWD, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching CRWD data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for CRWD 1h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.data_infrastructure.market_calendar:✅ NYSE market calendar initialized
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: CRWD 1h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 1h/regular needs 132 trading days (191 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (132 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching CRWD from 2025-04-28 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+2025-11-05 08:51:20.150 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:20.150 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:20.150 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:20.150 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.data_infrastructure.timescale_fetcher:TimescaleDBFetcher initialized for localhost:5432/timescale
+ERROR:main_production_system.data_infrastructure.timescale_fetcher:❌ Failed to connect to TimescaleDB: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+
+WARNING:main_production_system.dashboard.core.data_pipeline:TimescaleDB fetcher not connected
+2025-11-05 08:51:20.178 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:20.178 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:20.178 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching CRWD from 2024-10-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching CRWD from 2024-03-21 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching CRWD from 2023-09-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching CRWD from 2023-02-19 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:20.178418] | symbol=CRWD, timeframe=1h, days=180 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for CRWD...
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1221 rows, 2025-02-26 15:30:00 to 2025-11-05 14:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:51:20.187 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:20.188 Session state does not function when running a script without `streamlit run`
+2025-11-05 08:51:20.188 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:20.188 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:20.188 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:20.188 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:20.188 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:20.188 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:20.188 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:20.188421] | candles=1221, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1221 candles + 66 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:20.188687] | symbol=CRWD, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching CRWD data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for CRWD 4h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: CRWD 4h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 4h/regular needs 792 trading days (1163 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (792 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching CRWD from 2022-08-30 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching CRWD from 2019-05-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching CRWD from 2016-02-02 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching CRWD from 2012-11-01 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching CRWD from 2009-08-01 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 4h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:26.047039] | symbol=CRWD, timeframe=4h, days=730 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for CRWD...
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1424 rows, 2022-12-29 18:30:00 to 2025-11-05 14:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:51:26.059 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.059 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.059 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.059 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.059 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.059 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.059 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.059 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:26.059971] | candles=1424, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1424 candles + 66 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:26.060220] | symbol=CRWD, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching CRWD data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:26.060247] | symbol=CRWD, timeframe=1d, days=500 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for CRWD...
+2025-11-05 08:51:26.062 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.062 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.062 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.062 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.062 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.062 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.062 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:26.062 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:26.062294] | candles=471, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 471 candles + 66 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:26.062549] | symbol=AAPL, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching AAPL data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for AAPL 1h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: AAPL 1h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 1h/regular needs 132 trading days (191 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (132 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching AAPL from 2025-04-28 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching AAPL from 2024-10-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching AAPL from 2024-03-21 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching AAPL from 2023-09-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching AAPL from 2023-02-19 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 1h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:27.042425] | symbol=AAPL, timeframe=1h, days=180 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for AAPL...
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1221 rows, 2025-02-26 15:30:00 to 2025-11-05 14:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:51:27.050 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:27.050 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:27.050 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:27.050 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:27.050 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:27.050 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:27.050 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:27.050 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:27.050529] | candles=1221, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1221 candles + 66 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:27.050761] | symbol=AAPL, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching AAPL data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for AAPL 4h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: AAPL 4h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 4h/regular needs 792 trading days (1163 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (792 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching AAPL from 2022-08-30 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching AAPL from 2019-05-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching AAPL from 2016-02-02 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching AAPL from 2012-11-01 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching AAPL from 2009-08-01 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 4h candles for AAPL (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:32.907989] | symbol=AAPL, timeframe=4h, days=730 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for AAPL...
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1424 rows, 2022-12-29 18:30:00 to 2025-11-05 14:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:51:32.922 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.922 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.922 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.922 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.922 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.922 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.922 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.922 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:32.922274] | candles=1424, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1424 candles + 66 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:32.922512] | symbol=AAPL, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching AAPL data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:32.922538] | symbol=AAPL, timeframe=1d, days=500 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for AAPL...
+2025-11-05 08:51:32.924 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.924 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.924 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.924 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.924 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.924 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.924 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:32.924 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:32.924207] | candles=470, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 470 candles + 66 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:32.924495] | symbol=SPY, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching SPY data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for SPY 1h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: SPY 1h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 1h/regular needs 132 trading days (191 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (132 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching SPY from 2025-04-28 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching SPY from 2024-10-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching SPY from 2024-03-21 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching SPY from 2023-09-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching SPY from 2023-02-19 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 1h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:33.918629] | symbol=SPY, timeframe=1h, days=180 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for SPY...
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1221 rows, 2025-02-26 15:30:00 to 2025-11-05 14:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:51:33.932 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:33.932 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:33.932 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:33.932 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:33.932 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:33.932 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:33.932 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:33.932 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:33.932236] | candles=1221, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1221 candles + 66 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:33.932482] | symbol=SPY, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching SPY data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for SPY 4h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: SPY 4h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 4h/regular needs 792 trading days (1163 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (792 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching SPY from 2022-08-30 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching SPY from 2019-05-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching SPY from 2016-02-02 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching SPY from 2012-11-01 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching SPY from 2009-08-01 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1930 4h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 4h candles for SPY (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:39.872976] | symbol=SPY, timeframe=4h, days=730 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for SPY...
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1424 rows, 2022-12-29 18:30:00 to 2025-11-05 14:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:51:39.882 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.882 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.882 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.882 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.882 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.882 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.882 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.882 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:39.882992] | candles=1424, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1424 candles + 66 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:39.883239] | symbol=SPY, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching SPY data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:39.883267] | symbol=SPY, timeframe=1d, days=500 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for SPY...
+2025-11-05 08:51:39.889 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.889 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.889 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.889 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.889 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.889 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.889 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:39.889 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:39.889491] | candles=471, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 471 candles + 66 features
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:39.889737] | symbol=CRWD, use_polygon=True | version=2.0.0 [PIPELINE] Fetching data + features
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Fetching CRWD data + features (use_polygon=True)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Attempting data fetch with fallback chain for CRWD 1h...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 1: Attempting TimescaleDB with quality assurance...
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Starting fetch: CRWD 1h regular
+INFO:main_production_system.data_infrastructure.data_quality_validator:[DATA_QA] Calculated backfill: 1h/regular needs 132 trading days (191 calendar days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Requirements: 792 rows (132 trading days)
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 1/5: Fetching CRWD from 2025-04-28 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 1 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 2/5: Fetching CRWD from 2024-10-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 2 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 3/5: Fetching CRWD from 2024-03-21 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 3 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 4/5: Fetching CRWD from 2023-09-05 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 4 failed: TimescaleDB not available
+INFO:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Attempt 5/5: Fetching CRWD from 2023-02-19 to 2025-11-05
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1287 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[DATA_QA] Fetch attempt 5 failed: TimescaleDB not available
+WARNING:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ⚠️  Level 1 failed (RuntimeError): TimescaleDB not available. Attempting Level 2 (Timescale fallback)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 2: Attempting Timescale market-hours fallback...
+INFO:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Fetching 1000 1h candles for CRWD (session: regular)
+ERROR:main_production_system.dashboard.core.data_pipeline:[TIMESCALE_MKT] Failed: TimescaleDB not available
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 2 failed (RuntimeError): TimescaleDB not available. Falling back to Level 3 (standard pipeline)...
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Level 3: Using standard pipeline (Polygon/YFinance)...
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:40.866996] | symbol=CRWD, timeframe=1h, days=180 | version=2.0.0 [PIPELINE] Starting unified load+preprocess+engineer
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] Starting unified load+engineer for CRWD...
+ERROR:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ❌ Level 3 FALLBACK USED: Standard pipeline (1221 rows, 2025-02-26 15:30:00 to 2025-11-05 14:30:00)
+         WARNING: Data quality/consistency not guaranteed
+2025-11-05 08:51:40.873 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:40.873 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:40.873 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:40.873 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:40.873 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:40.873 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:40.873 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-11-05 08:51:40.873 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:main_production_system.dashboard.core.data_pipeline:[2025-11-05T08:51:40.873454] | candles=1221, features=66 | version=2.0.0 [PIPELINE] Complete
+INFO:main_production_system.dashboard.core.data_pipeline:[PIPELINE] ✅ Complete: 1221 candles + 66 features
+WARNING:core.kaggle_hybrid_with_prophet:TensorFlow not available. BiLSTM features will be disabled.
+WARNING:core.kaggle_hybrid_with_prophet:Prophet not available. Prophet features will be disabled.
+========================================================================================================================
+🧪 COMPREHENSIVE BACKTEST: ML Stock Analysis System
+========================================================================================================================
+
+[1/5] DATA VALIDATION
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+✅ CRWD 1h :  1221 rows, 72 features, NaN:   0
+✅ CRWD 4h :  1424 rows, 72 features, NaN:   0
+✅ CRWD 1d :   471 rows, 72 features, NaN:   0
+✅ AAPL 1h :  1221 rows, 72 features, NaN:   0
+✅ AAPL 4h :  1424 rows, 72 features, NaN:   0
+✅ AAPL 1d :   470 rows, 72 features, NaN:   0
+✅ SPY 1h :  1221 rows, 72 features, NaN:   0
+✅ SPY 4h :  1424 rows, 72 features, NaN:   0
+✅ SPY 1d :   471 rows, 72 features, NaN:   0
+
+[2/5] FEATURE QUALITY ANALYSIS
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+📊 Feature Statistics for CRWD (1h):
+  Total rows: 1221
+  Total features: 72
+  Feature columns:
+    ├─ Momentum: 6 (['close_rsi_14', 'close_macd', 'close_macd_signal']...)
+    ├─ Trend: 5 (['supertrend_trend', 'supertrend_line', 'supertrend_signal']...)
+    ├─ Volatility: 2 (['st_atr', 'atr_adaptive']...)
+    ├─ Volume: 11 (['Volume', 'volume_ma_10', 'volume_ma_20']...)
+    └─ Lags: 27 (t-1 to t-5 periods)
+
+[3/5] SIGNAL ACCURACY ANALYSIS
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+📈 Price Movement Distribution (1h candles):
+  Up moves:    647 (53.8%)
+  Down moves:  555 (46.2%)
+  Random baseline (50/50): 601 / 601
+  Average move: +0.031%
+  Avg up move: +0.715%
+  Avg down move: -0.765%
+
+[4/5] FORECAST QUALITY METRICS
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+🎯 Confidence Interval Calibration:
+  90% CI should contain ~90% of actual moves
+  95% CI should contain ~95% of actual moves
+  99% CI should contain ~99% of actual moves
+
+📊 Market Volatility:
+  Hourly volatility: 1.166%
+  Expected 1h move range: 2.33% (2σ)
+  Expected daily move: 5.71%
+
+[5/5] RISK METRICS & PERFORMANCE
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+💰 Return Metrics:
+  Total return: +nan%
+  Annualized return: +nan%
+  Best day: +6.65%
+  Worst day: -8.40%
+
+⚠️ Risk Metrics:
+  Volatility (annual): 18.51%
+  Sharpe ratio: nan (>1.0 is good, >2.0 is excellent)
+  Sortino ratio: nan
+  Max drawdown: -2210.99%
+  Win rate: 53.6%
+
+[6/6] MODEL SIGNAL VALIDATION
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Traceback (most recent call last):
+  File "/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/scripts/comprehensive_backtest.py", line 161, in <module>
+    from main_production_system.dashboard.core.model_manager import generate_signal
+ImportError: cannot import name 'generate_signal' from 'main_production_system.dashboard.core.model_manager' (/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/main_production_system/dashboard/core/model_manager.py)

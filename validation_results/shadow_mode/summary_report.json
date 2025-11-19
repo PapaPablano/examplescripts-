@@ -1,0 +1,63 @@
+{
+  "deployment_start": "2025-10-26T20:08:25.447070",
+  "deployment_end": "2025-11-09T20:08:25.447070",
+  "successful_deployments": [
+    "CLSK",
+    "DIS",
+    "CRWD"
+  ],
+  "failed_deployments": [],
+  "results": {
+    "CLSK": {
+      "ticker": "CLSK",
+      "model_type": "balanced_production",
+      "timestamp": "2025-10-26T20:18:04.850167",
+      "total_windows": 557,
+      "mean_mae": 1.7440586328545775,
+      "mean_mae_pct": 12.786364129649211,
+      "mean_directional_accuracy": 49.38445755321877,
+      "stable_windows": 538,
+      "volatile_windows": 19,
+      "best_window_mae": 0.015583333333333105,
+      "worst_window_mae": 25.23450833333336,
+      "expected_mae_pct": 0.15,
+      "expected_direction": 49.4,
+      "mae_improvement": 12.63636412964921,
+      "direction_improvement": -0.015542446781225294
+    },
+    "DIS": {
+      "ticker": "DIS",
+      "model_type": "price_level_specialist",
+      "timestamp": "2025-10-26T20:18:12.063725",
+      "total_windows": 36,
+      "mean_mae": 2.2233696238425926,
+      "mean_mae_pct": 1.9418378765295181,
+      "mean_directional_accuracy": 45.833333333333336,
+      "stable_windows": 36,
+      "volatile_windows": 0,
+      "best_window_mae": 0.7852883333333788,
+      "worst_window_mae": 6.501528333333371,
+      "expected_mae_pct": 0.09,
+      "expected_direction": 45.8,
+      "mae_improvement": 1.851837876529518,
+      "direction_improvement": 0.033333333333338544
+    },
+    "CRWD": {
+      "ticker": "CRWD",
+      "model_type": "balanced_production",
+      "timestamp": "2025-10-26T20:18:18.823093",
+      "total_windows": 35,
+      "mean_mae": 18.219996001904804,
+      "mean_mae_pct": 3.915788822753586,
+      "mean_directional_accuracy": 50.20408163265305,
+      "stable_windows": 31,
+      "volatile_windows": 4,
+      "best_window_mae": 2.6735275499999944,
+      "worst_window_mae": 108.75925833333358,
+      "expected_mae_pct": 3.92,
+      "expected_direction": 50.2,
+      "mae_improvement": -0.004211177246413733,
+      "direction_improvement": 0.004081632653047507
+    }
+  }
+}

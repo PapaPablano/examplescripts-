@@ -1,0 +1,29 @@
+DIRECTIONAL MODELS COMPARISON SUMMARY
+==================================================
+
+Performance by Ticker:
+             mean_directional_accuracy  std_directional_accuracy  mean_mae  std_mae  total_windows
+ticker                                                                                            
+NASDAQ_CLSK                      48.47                     25.42      0.69     0.95            982
+NASDAQ_SOFI                      54.82                     24.86      0.59     0.39            114
+NYSE_DIS                         54.24                     27.03      0.72     0.64            112
+NYSE_SMR                         53.98                     23.76      1.52     1.23            113
+NYSE_TSM                         50.45                     25.99      3.28     2.64            112
+
+Overall Performance:
+  Total Windows: 1433
+  Average Directional Accuracy: 50.0%
+  Average MAE: 0.952
+
+Best Performers:
+  Highest Directional Accuracy: NASDAQ_SOFI (54.8%)
+  Lowest MAE: NASDAQ_SOFI (0.590)
+
+Worst Performers:
+  Lowest Directional Accuracy: NASDAQ_CLSK (48.5%)
+  Highest MAE: NYSE_TSM (3.280)
+
+Regime-Specific Performance:
+  HIGH Regime: 48.8% accuracy, 0.800 MAE, 666 windows
+  LOW Regime: 52.9% accuracy, 1.900 MAE, 223 windows
+  MEDIUM Regime: 50.3% accuracy, 0.700 MAE, 544 windows

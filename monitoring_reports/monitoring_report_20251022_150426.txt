@@ -1,0 +1,52 @@
+
+╔════════════════════════════════════════════════════════════════════╗
+║      HYBRID ENSEMBLE - PRODUCTION MONITORING REPORT                ║
+║      Generated: 2025-10-22 15:04:26                     ║
+╚════════════════════════════════════════════════════════════════════╝
+
+MODEL HEALTH STATUS
+───────────────────────────────────────────────────────────────────
+Overall Status: ⚠️  DEGRADED
+Performance Trend: DEGRADING
+Days Until Retraining: 30
+
+ACTIVE ALERTS: None
+
+WARNINGS: None
+
+RECENT PERFORMANCE METRICS
+───────────────────────────────────────────────────────────────────
+MAE (Mean Absolute Error):      15.4000
+RMSE (Root Mean Squared Error):  19.4000
+MAPE (Mean Absolute % Error):      2.54%
+Directional Accuracy:             54.0%
+
+Ensemble vs ARIMA Baseline:
+  ARIMA MAE:                     17.5000
+  Ensemble Improvement:            12.0%
+
+System Performance:
+  Prediction Latency:               70.0ms
+  Model Drift Detected:         No
+
+PERFORMANCE TREND (Last 5 observations)
+───────────────────────────────────────────────────────────────────
+MAE:                15.00 → 15.10 → 15.20 → 15.30 → 15.40
+Accuracy:           58.0% → 57.0% → 56.0% → 55.0% → 54.0%
+
+═══════════════════════════════════════════════════════════════════
+
+RECOMMENDATIONS
+───────────────────────────────────────────────────────────────────
+⚠️  MODEL RETRAINING RECOMMENDED
+   Action: Run xgboost_tuning.py with fresh data
+✗ Performance is degrading - investigate immediately
+
+═══════════════════════════════════════════════════════════════════
+
+For detailed analysis, see:
+  • Metrics: monitoring_reports/metrics_history.csv
+  • Alerts: monitoring_reports/alerts_log.json
+  • Health: monitoring_reports/model_health.json
+
+═══════════════════════════════════════════════════════════════════

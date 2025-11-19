@@ -1,0 +1,69 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://192.168.1.200:8501
+  External URL: http://69.236.121.152:8501
+
+  For better performance, install the Watchdog module:
+
+  $ xcode-select --install
+  $ pip install watchdog
+            
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | root | Logging initialized
+[32mINFO[0m | root | Log level: INFO
+[32mINFO[0m | root | Log file: logs/dashboard.log
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | ℹ️ Polygon provider available but no API key provided
+[32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | ℹ️ Alpha Vantage provider not configured (no API key)
+[32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | ✓ Initialized Yahoo Finance provider (no API key required)
+[32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | ✅ Yahoo Finance provider initialized (TERTIARY - UNLIMITED)
+[32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | 🎯 Active provider: yahoo_finance
+[32mINFO[0m | kaggle_inspired_dashboard.data.providers.data_providers | 📊 DataProviderManager ready with 1 provider(s)
+[32mINFO[0m | kaggle_inspired_dashboard.data.integrated_service | IntegratedDataService initialized with DataProviderManager + CustomTradingFeatures
+[32mINFO[0m | kaggle_inspired_dashboard.models.model_service | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+[32mINFO[0m | kaggle_inspired_dashboard.models.model_service | ✅ Loaded regime model: xgboost_low_volatility
+[32mINFO[0m | kaggle_inspired_dashboard.models.model_service | ✅ Loaded regime model: xgboost_medium_volatility
+[32mINFO[0m | kaggle_inspired_dashboard.models.model_service | ✅ Loaded regime model: xgboost_high_volatility
+[32mINFO[0m | kaggle_inspired_dashboard.models.model_service | Total models loaded: 4
+[32mINFO[0m | kaggle_inspired_dashboard.models.model_service | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+[32mINFO[0m | kaggle_inspired_dashboard.api.api_handler | APIHandler initialized
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | root | Logging initialized
+[32mINFO[0m | root | Log level: INFO
+[32mINFO[0m | root | Log file: logs/dashboard.log
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | root | Logging initialized
+[32mINFO[0m | root | Log level: INFO
+[32mINFO[0m | root | Log file: logs/dashboard.log
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | root | Logging initialized
+[32mINFO[0m | root | Log level: INFO
+[32mINFO[0m | root | Log file: logs/dashboard.log
+[32mINFO[0m | root | ============================================================
+[32mINFO[0m | __main__ | Starting analysis for CRWD (1d)
+[32mINFO[0m | __main__ | Using local model for CRWD
+[32mINFO[0m | kaggle_inspired_dashboard.data.data_service | DataService initialized with yfinance provider
+[32mINFO[0m | kaggle_inspired_dashboard.models.model_service | ✅ Loaded XGBoost model from kaggle_inspired_dashboard/models/trained/xgboost_model.pkl
+[32mINFO[0m | kaggle_inspired_dashboard.models.model_service | ✅ Loaded regime model: xgboost_low_volatility
+[32mINFO[0m | kaggle_inspired_dashboard.models.model_service | ✅ Loaded regime model: xgboost_medium_volatility
+[32mINFO[0m | kaggle_inspired_dashboard.models.model_service | ✅ Loaded regime model: xgboost_high_volatility
+[32mINFO[0m | kaggle_inspired_dashboard.models.model_service | Total models loaded: 4
+[32mINFO[0m | kaggle_inspired_dashboard.models.model_service | ModelService initialized with ensemble: ['xgboost', 'xgboost_low_volatility', 'xgboost_medium_volatility', 'xgboost_high_volatility']
+[32mINFO[0m | kaggle_inspired_dashboard.data.data_service | Fetched 126 rows for CRWD
+[32mINFO[0m | kaggle_inspired_dashboard.data.data_service | Engineered 33 features for 107 rows
+[32mINFO[0m | kaggle_inspired_dashboard.data.data_service | Fetch+Process complete for CRWD: base_cols=33 advanced_cols=78 merged=91 rows
+[33mWARNING[0m | kaggle_inspired_dashboard.models.model_service | XGBoost prediction failed, using baseline: X has 111 features, but RandomForestRegressor is expecting 66 features as input.
+[32mINFO[0m | kaggle_inspired_dashboard.models.model_service | Generated predictions for CRWD: 91 points
+[32mINFO[0m | __main__ | Predictions generated for CRWD: 4 points
+2025-11-07 21:08:28.519 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.

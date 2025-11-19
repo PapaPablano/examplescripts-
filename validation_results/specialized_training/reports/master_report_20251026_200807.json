@@ -1,0 +1,43 @@
+{
+  "execution_summary": {
+    "start_time": "2025-10-26T20:08:06.499869",
+    "end_time": "2025-10-26T20:08:07.772504",
+    "duration_minutes": 0.02121058333333333,
+    "successful_phases": [],
+    "failed_phases": [
+      "shadow_mode",
+      "sofi_directional",
+      "dis_arima",
+      "high_regime"
+    ],
+    "total_phases": 4
+  },
+  "metrics_summary": {},
+  "detailed_results": {
+    "shadow_mode": {
+      "error": "[Errno 2] No such file or directory: '/Users/ericpeterson/ml_analysis_platform/validation_results/shadow_mode/shadow_deployment.log'"
+    },
+    "sofi_directional": {
+      "error": "[Errno 2] No such file or directory: '/Users/ericpeterson/ml_analysis_platform/validation_results/directional_tuning/sofi_tuning.log'"
+    },
+    "dis_arima": {
+      "error": "[Errno 2] No such file or directory: '/Users/ericpeterson/ml_analysis_platform/validation_results/arima_adjustment/dis_adjustment.log'"
+    },
+    "high_regime": {
+      "error": "[Errno 2] No such file or directory: '/Users/ericpeterson/ml_analysis_platform/validation_results/high_regime_pooling/high_regime_training.log'"
+    }
+  },
+  "recommendations": {
+    "immediate_actions": [],
+    "monitoring_requirements": [
+      "Monitor model performance daily for first week",
+      "Set up alerts for significant performance degradation",
+      "Track regime-specific performance metrics"
+    ],
+    "next_steps": [
+      "Deploy specialized models to production environment",
+      "Implement A/B testing framework for model comparison",
+      "Develop automated retraining pipeline"
+    ]
+  }
+}

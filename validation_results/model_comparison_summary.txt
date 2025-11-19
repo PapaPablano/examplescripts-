@@ -1,0 +1,22 @@
+COMPREHENSIVE MODEL COMPARISON SUMMARY
+==================================================
+
+Test Date: 2025-10-26 16:51:32
+Total Tickers Tested: 6
+Total Results: 24
+
+OVERALL PERFORMANCE BY MODEL:
+------------------------------
+baseline: 50.0% accuracy, 2.937 MAE
+directional: 50.0% accuracy, 2.937 MAE
+regime_specific: 50.0% accuracy, 2.937 MAE
+advanced: 50.0% accuracy, 2.937 MAE
+
+BEST MODEL PER TICKER:
+--------------------
+NASDAQ_CLSK: baseline (50.7%)
+NASDAQ_CRWD: baseline (47.5%)
+NASDAQ_SOFI: baseline (51.8%)
+NYSE_DIS: baseline (51.1%)
+NYSE_SMR: baseline (49.3%)
+NYSE_TSM: baseline (49.6%)

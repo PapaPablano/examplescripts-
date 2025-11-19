@@ -1,0 +1,65 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Testing
+.pytest_cache
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data and cache (large files)
+data/cache/**
+data/raw/**
+*.parquet
+*.csv
+*.db
+
+# Logs
+logs/**
+*.log
+
+# Documentation
+docs/
+*.md
+!README.md
+
+# Archive
+archive/
+archive_v1_legacy/
+
+# CI/CD
+.github/
+
+# Monitoring reports
+monitoring_reports/
+
+# Validation results
+validation_results/
+
+# Test outputs
+test_models/
+debug_models/
+
+# Docker
+Dockerfile
+.dockerignore

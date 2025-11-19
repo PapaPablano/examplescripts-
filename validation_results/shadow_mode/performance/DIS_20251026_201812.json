@@ -1,0 +1,17 @@
+{
+  "ticker": "DIS",
+  "model_type": "price_level_specialist",
+  "timestamp": "2025-10-26T20:18:12.063725",
+  "total_windows": 36,
+  "mean_mae": 2.2233696238425926,
+  "mean_mae_pct": 1.9418378765295181,
+  "mean_directional_accuracy": 45.833333333333336,
+  "stable_windows": 36,
+  "volatile_windows": 0,
+  "best_window_mae": 0.7852883333333788,
+  "worst_window_mae": 6.501528333333371,
+  "expected_mae_pct": 0.09,
+  "expected_direction": 45.8,
+  "mae_improvement": 1.851837876529518,
+  "direction_improvement": 0.033333333333338544
+}

@@ -1,0 +1,18 @@
+{
+  "params": {
+    "gamma": 0.0,
+    "learning_rate": 0.15000000000000002,
+    "max_depth": 10,
+    "min_child_weight": 3,
+    "n_estimators": 200,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8
+  },
+  "metrics": {
+    "mae": 11.684269237393465,
+    "rmse": 15.12803048698394,
+    "mape": 2.577722945637006
+  }
+}

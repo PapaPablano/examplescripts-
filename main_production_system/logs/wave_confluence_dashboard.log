@@ -1,0 +1,1176 @@
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://10.50.51.112:8501
+  External URL: http://12.166.138.19:8501
+
+  For better performance, install the Watchdog module:
+
+  $ xcode-select --install
+  $ pip install watchdog
+            
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+2025-10-29 15:53:22.893 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 15:53:22.898 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 15:53:22.899 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/src/option_analysis/data_providers.py:480: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for CRWD:
+Unsupported interval '4h'
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 3): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/src/option_analysis/data_providers.py:480: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+2025-10-29 15:54:02.691 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 15:54:02.692 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 15:54:02.693 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+2025-10-29 16:03:02.357 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 16:03:02.362 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 16:03:02.364 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 16:03:02.365 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage API error: Alpha Vantage info: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.
+Yahoo Finance fetch error: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+✗ yahoo_finance failed (attempt 1): Yahoo Finance data fetch failed for CRWD: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 2): Alpha Vantage API error: Alpha Vantage info: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.
+Insufficient data for peak/trough detection
+No peaks/troughs detected
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for CRWD:
+Unsupported interval '4h'
+2025-10-29 16:03:34.166 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 16:03:34.169 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+2025-10-29 16:13:34.885 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 16:13:34.889 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 16:13:34.891 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 16:13:34.891 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage API error: Alpha Vantage info: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.
+Yahoo Finance fetch error: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+✗ yahoo_finance failed (attempt 1): Yahoo Finance data fetch failed for CRWD: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 2): Alpha Vantage API error: Alpha Vantage info: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.
+Insufficient data for peak/trough detection
+No peaks/troughs detected
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for CRWD:
+Unsupported interval '4h'
+2025-10-29 16:13:40.737 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 16:13:40.741 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+2025-10-29 20:13:41.748 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 20:13:41.753 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:13:41.754 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:13:41.755 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SPY:
+Unsupported interval '4h'
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SPY:
+Unsupported interval '4h'
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SPY:
+Unsupported interval '4h'
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/src/option_analysis/data_providers.py:480: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 3): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 3): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SPY:
+Unsupported interval '4h'
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/src/option_analysis/data_providers.py:480: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/src/option_analysis/data_providers.py:480: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 3): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/src/option_analysis/data_providers.py:480: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 3): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/src/option_analysis/data_providers.py:480: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-06-25/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-06-25/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SPY:
+Unsupported interval '4h'
+2025-10-29 20:27:28.769 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 20:27:28.773 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:27:28.774 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:27:28.775 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SPY:
+Unsupported interval '4h'
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 3): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/src/option_analysis/data_providers.py:480: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-07-11/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-07-11/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SPY:
+Unsupported interval '4h'
+2025-10-29 20:27:35.738 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 20:27:35.742 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:27:35.743 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:27:35.744 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SPY:
+Unsupported interval '4h'
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 3): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/src/option_analysis/data_providers.py:480: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-07-11/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-07-11/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SPY:
+Unsupported interval '4h'
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SPY:
+Unsupported interval '4h'
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SPY:
+Unsupported interval '4h'
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 3): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/src/option_analysis/data_providers.py:480: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 2): Alpha Vantage API error: Alpha Vantage rate limit: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please visit https://www.alphavantage.co/premium/ if you would like to target a higher API call frequency.
+Yahoo Finance fetch error: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+✗ yahoo_finance failed (attempt 1): Yahoo Finance data fetch failed for SPY: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 3): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 3): Alpha Vantage API error: Alpha Vantage rate limit: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please visit https://www.alphavantage.co/premium/ if you would like to target a higher API call frequency.
+Insufficient data for peak/trough detection
+No peaks/troughs detected
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-07-11/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-07-11/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SPY:
+Unsupported interval '4h'
+2025-10-29 20:27:45.290 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 20:27:45.293 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for CRWD:
+Unsupported interval '4h'
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 2): Alpha Vantage API error: Alpha Vantage rate limit: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please visit https://www.alphavantage.co/premium/ if you would like to target a higher API call frequency.
+Yahoo Finance fetch error: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+✗ yahoo_finance failed (attempt 1): Yahoo Finance data fetch failed for CRWD: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 3): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 3): Alpha Vantage API error: Alpha Vantage rate limit: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please visit https://www.alphavantage.co/premium/ if you would like to target a higher API call frequency.
+Insufficient data for peak/trough detection
+No peaks/troughs detected
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/4/hour/2025-07-11/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/4/hour/2025-07-11/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for CRWD:
+Unsupported interval '4h'
+2025-10-29 20:27:54.545 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 20:27:54.548 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+2025-10-29 20:28:09.203 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 20:28:09.208 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:28:09.209 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:28:09.210 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage API error: Alpha Vantage rate limit: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please visit https://www.alphavantage.co/premium/ if you would like to target a higher API call frequency.
+Yahoo Finance fetch error: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+✗ yahoo_finance failed (attempt 1): Yahoo Finance data fetch failed for SPY: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 2): Alpha Vantage API error: Alpha Vantage rate limit: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please visit https://www.alphavantage.co/premium/ if you would like to target a higher API call frequency.
+Insufficient data for peak/trough detection
+No peaks/troughs detected
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SPY: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SPY/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SPY:
+Unsupported interval '4h'
+2025-10-29 20:28:14.802 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 20:28:14.805 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+2025-10-29 20:34:49.502 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 20:34:49.506 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:34:49.507 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:34:49.508 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SOFI: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+/Users/ericpeterson/Attention-Based Multi-Timeframe-Transformer/src/option_analysis/data_providers.py:480: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SOFI: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SOFI:
+Unsupported interval '4h'
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for SOFI: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 2): Alpha Vantage API error: Alpha Vantage info: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.
+Yahoo Finance fetch error: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+✗ yahoo_finance failed (attempt 1): Yahoo Finance data fetch failed for SOFI: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SOFI: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SOFI:
+Unsupported interval '4h'
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 3): Polygon data fetch failed for SOFI: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 3): Alpha Vantage API error: Alpha Vantage info: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.
+Insufficient data for peak/trough detection
+No peaks/troughs detected
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for SOFI: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 2): Alpha Vantage API error: Alpha Vantage info: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.
+Yahoo Finance fetch error: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+✗ yahoo_finance failed (attempt 1): Yahoo Finance data fetch failed for SOFI: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 3): Polygon data fetch failed for SOFI: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 3): Alpha Vantage API error: Alpha Vantage info: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.
+Insufficient data for peak/trough detection
+No peaks/troughs detected
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for SOFI: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/SOFI/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for SOFI:
+Unsupported interval '4h'
+2025-10-29 20:35:24.172 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 20:35:24.175 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+2025-10-29 20:42:38.939 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 20:42:38.943 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:42:38.945 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:42:38.946 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Error creating wave: Duration must be positive
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+2025-10-29 20:54:32.658 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 20:54:32.660 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:54:32.661 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-10-29 20:54:32.663 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/1/hour/2025-09-29/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage API error: Alpha Vantage info: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.
+Yahoo Finance fetch error: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+✗ yahoo_finance failed (attempt 1): Yahoo Finance data fetch failed for CRWD: Missing required columns. Found: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 2): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/10/minute/2025-10-22/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 2): Alpha Vantage API error: Alpha Vantage info: We have detected your API key as N9C6C8KU3REXAE6T and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.
+Insufficient data for peak/trough detection
+No peaks/troughs detected
+Finnhub initialization failed: Finnhub API key not configured.
+Set FINNHUB_API_KEY environment variable or pass api_key parameter.
+Get a free key at: https://finnhub.io/
+Polygon fetch error: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ polygon failed (attempt 1): Polygon data fetch failed for CRWD: Polygon API error: HTTPSConnectionPool(host='api.polygon.io', port=443): Max retries exceeded with url: /v2/aggs/ticker/CRWD/range/4/hour/2025-08-30/2025-10-29?limit=50000 (Caused by ResponseError('too many 429 error responses'))
+✗ alpha_vantage failed (attempt 1): Alpha Vantage data fetch failed for CRWD:
+Unsupported interval '4h'
+2025-10-29 20:54:38.321 The keyword arguments have been deprecated and will be removed in a future release. Use `config` instead to specify Plotly configuration options.
+2025-10-29 20:54:38.324 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.

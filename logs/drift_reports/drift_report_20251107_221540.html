@@ -1,0 +1,124 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Data Drift Report</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; }
+                h1 { color: #d32f2f; }
+                table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+                th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                th { background-color: #f2f2f2; }
+                .drifted { background-color: #ffebee; }
+                .summary { background-color: #e3f2fd; padding: 15px; border-radius: 5px; margin: 20px 0; }
+            </style>
+        </head>
+        <body>
+            <h1>⚠️ Data Drift Detected</h1>
+
+            <div class="summary">
+                <h2>Summary</h2>
+                <p><strong>Reference Data:</strong> 186 samples</p>
+                <p><strong>Current Data:</strong> 50 samples</p>
+                <p><strong>Features Tested:</strong> 7</p>
+                <p><strong>Drifted Features:</strong> 6</p>
+                <p><strong>Drift Threshold:</strong> p-value < 0.05</p>
+            </div>
+
+            <h2>Feature Drift Details</h2>
+            <table>
+                <tr>
+                    <th>Feature</th>
+                    <th>Status</th>
+                    <th>P-Value</th>
+                    <th>KS Statistic</th>
+                    <th>Ref Mean</th>
+                    <th>Cur Mean</th>
+                    <th>Ref Std</th>
+                    <th>Cur Std</th>
+                </tr>
+        
+                <tr class="drifted">
+                    <td><strong>lag_1</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.7151</td>
+                    <td>152.60</td>
+                    <td>188.60</td>
+                    <td>28.77</td>
+                    <td>9.40</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>lag_14</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.6305</td>
+                    <td>146.35</td>
+                    <td>179.15</td>
+                    <td>27.51</td>
+                    <td>11.41</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>lag_2</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.7004</td>
+                    <td>152.17</td>
+                    <td>188.15</td>
+                    <td>28.76</td>
+                    <td>9.70</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>lag_3</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.6858</td>
+                    <td>151.72</td>
+                    <td>187.56</td>
+                    <td>28.74</td>
+                    <td>10.19</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>lag_7</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.6344</td>
+                    <td>149.93</td>
+                    <td>184.83</td>
+                    <td>28.43</td>
+                    <td>11.65</td>
+                </tr>
+            
+                <tr class="drifted">
+                    <td><strong>rolling_mean_7</strong></td>
+                    <td>🚨 DRIFT</td>
+                    <td>0.0000</td>
+                    <td>0.6912</td>
+                    <td>151.72</td>
+                    <td>187.43</td>
+                    <td>28.49</td>
+                    <td>9.64</td>
+                </tr>
+            
+                <tr class="">
+                    <td><strong>rolling_std_7</strong></td>
+                    <td>✅ OK</td>
+                    <td>0.9051</td>
+                    <td>0.0858</td>
+                    <td>3.52</td>
+                    <td>3.64</td>
+                    <td>1.30</td>
+                    <td>1.37</td>
+                </tr>
+            
+            </table>
+            <p style="margin-top: 20px; color: #666;">
+                <small>Generated using Kolmogorov-Smirnov test for distribution comparison</small>
+            </p>
+        </body>
+        </html>
+        

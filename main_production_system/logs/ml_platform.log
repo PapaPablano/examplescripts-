@@ -1,0 +1,55 @@
+2025-10-24 23:18:44,912 - __main__ - INFO - 🔍 Running monitoring check...
+2025-10-24 23:18:50,812 - __main__ - INFO - 🔍 Running monitoring check...
+2025-10-24 23:18:53,531 - __main__ - INFO - 🔍 Running monitoring check...
+2025-10-24 23:18:53,531 - monitoring.production_monitor - INFO - Recorded metrics: MAE=12.248, Accuracy=65.9%
+2025-10-24 23:18:53,531 - __main__ - INFO - ✅ Monitoring check completed
+2025-10-24 23:19:00,081 - __main__ - INFO - 🚀 Initializing ML Analysis Platform...
+2025-10-24 23:19:00,081 - __main__ - WARNING - ⚠️ XGBoost model not found: ../xgboost_tuned_model.pkl
+2025-10-24 23:19:05,044 - __main__ - INFO - 🚀 Initializing ML Analysis Platform...
+2025-10-24 23:19:05,049 - core.xgboost_trainer - INFO - Model loaded from xgboost_tuned_model.pkl
+2025-10-24 23:19:05,049 - core.hybrid_ensemble - INFO - XGBoost model loaded from xgboost_tuned_model.pkl
+2025-10-24 23:19:05,049 - __main__ - INFO - ✅ Models loaded successfully
+2025-10-24 23:19:05,049 - __main__ - INFO - ✅ Monitoring system initialized
+2025-10-24 23:19:05,049 - __main__ - INFO - 🔮 Running batch predictions on CRWD_engineered.csv
+2025-10-24 23:19:05,052 - core.data_processor - INFO - Loaded 276 rows from CRWD_engineered.csv
+2025-10-24 23:19:05,060 - core.kdj_feature_engineer - INFO - Created 32 features, 256 valid samples
+2025-10-24 23:19:05,060 - __main__ - ERROR - ❌ Batch prediction failed: feature_names mismatch: ['open', 'high', 'low', 'close', 'volume', 'close_lag_1', 'close_lag_2', 'close_lag_5', 'close_lag_10', 'close_return_1', 'close_return_5', 'close_return_10', 'close_ma_5', 'close_std_5', 'volume_ma_5', 'close_ma_10', 'close_std_10', 'volume_ma_10', 'close_ma_20', 'close_std_20', 'volume_ma_20', 'close_rsi_14', 'close_kdj_k', 'close_kdj_d', 'close_kdj_j', 'close_j_minus_d', 'close_j_position_relative_d', 'close_macd', 'close_macd_signal', 'close_bollinger_upper', 'close_bollinger_lower'] ['open_lag1', 'high_lag1', 'low_lag1', 'close_lag1', 'hl_ratio', 'oc_ratio', 'ch_ratio', 'cl_ratio', 'return_1d', 'return_3d', 'return_5d', 'volatility_5d', 'volatility_10d', 'volume_lag1', 'volume_ma5', 'volume_ratio', 'ma_5', 'price_to_ma_5', 'ma_10', 'price_to_ma_10', 'ma_20', 'price_to_ma_20', 'price_position_5d', 'price_position_10d', 'price_position_20d', 'momentum_3d', 'momentum_7d', 'kdj_k', 'kdj_d', 'kdj_j', 'j_minus_d', 'j_position_relative_d']
+expected close_kdj_k, low, close_macd_signal, open, close_lag_10, close_bollinger_lower, close_lag_5, close_ma_10, close_return_1, close_return_10, close_j_position_relative_d, volume, close_bollinger_upper, close_return_5, close_rsi_14, close_ma_5, close, close_j_minus_d, high, close_lag_2, close_lag_1, close_std_10, close_macd, close_kdj_j, close_std_20, close_kdj_d, volume_ma_20, volume_ma_10, close_std_5, close_ma_20, volume_ma_5 in input data
+training data did not have the following fields: price_position_5d, close_lag1, return_1d, ma_20, price_to_ma_10, momentum_3d, j_minus_d, j_position_relative_d, return_3d, price_to_ma_5, open_lag1, volume_ratio, high_lag1, oc_ratio, price_position_20d, ma_10, cl_ratio, ma_5, volatility_5d, kdj_d, return_5d, volume_ma5, kdj_k, hl_ratio, price_position_10d, price_to_ma_20, volume_lag1, low_lag1, volatility_10d, momentum_7d, ch_ratio, kdj_j
+2025-10-24 23:19:34,955 - __main__ - INFO - 🚀 Initializing ML Analysis Platform...
+2025-10-24 23:19:34,959 - core.xgboost_trainer - INFO - Model loaded from xgboost_tuned_model.pkl
+2025-10-24 23:19:34,959 - core.hybrid_ensemble - INFO - XGBoost model loaded from xgboost_tuned_model.pkl
+2025-10-24 23:19:34,959 - __main__ - INFO - ✅ Models loaded successfully
+2025-10-24 23:19:34,959 - __main__ - INFO - ✅ Monitoring system initialized
+2025-10-24 23:19:34,959 - __main__ - INFO - 🔮 Running batch predictions on CRWD_engineered.csv
+2025-10-24 23:19:34,961 - core.data_processor - INFO - Loaded 276 rows from CRWD_engineered.csv
+2025-10-24 23:19:34,968 - core.legacy_feature_engineer - INFO - Created 31 features, 276 valid samples
+2025-10-24 23:19:34,969 - __main__ - ERROR - ❌ Batch prediction failed: feature_names mismatch: ['open', 'high', 'low', 'close', 'volume', 'close_lag_1', 'close_lag_2', 'close_lag_5', 'close_lag_10', 'close_return_1', 'close_return_5', 'close_return_10', 'close_ma_5', 'close_std_5', 'volume_ma_5', 'close_ma_10', 'close_std_10', 'volume_ma_10', 'close_ma_20', 'close_std_20', 'volume_ma_20', 'close_rsi_14', 'close_kdj_k', 'close_kdj_d', 'close_kdj_j', 'close_j_minus_d', 'close_j_position_relative_d', 'close_macd', 'close_macd_signal', 'close_bollinger_upper', 'close_bollinger_lower'] ['open', 'high', 'low', 'close', 'volume', 'close_lag_1', 'close_lag_2', 'close_lag_5', 'close_lag_10', 'close_return_1', 'close_return_5', 'close_return_10', 'close_ma_5', 'close_ma_10', 'close_ma_20', 'close_std_5', 'close_std_10', 'close_std_20', 'volume_ma_5', 'volume_ma_10', 'volume_ma_20', 'close_rsi_14', 'close_kdj_k', 'close_kdj_d', 'close_kdj_j', 'close_j_minus_d', 'close_j_position_relative_d', 'close_macd', 'close_macd_signal', 'close_bollinger_upper', 'close_bollinger_lower']
+2025-10-24 23:19:42,502 - __main__ - INFO - 🚀 Initializing ML Analysis Platform...
+2025-10-24 23:19:42,505 - core.xgboost_trainer - INFO - Model loaded from xgboost_tuned_model.pkl
+2025-10-24 23:19:42,505 - core.hybrid_ensemble - INFO - XGBoost model loaded from xgboost_tuned_model.pkl
+2025-10-24 23:19:42,505 - __main__ - INFO - ✅ Models loaded successfully
+2025-10-24 23:19:42,505 - __main__ - INFO - ✅ Monitoring system initialized
+2025-10-24 23:19:42,505 - __main__ - INFO - 🔮 Running batch predictions on CRWD_engineered.csv
+2025-10-24 23:19:42,507 - core.data_processor - INFO - Loaded 276 rows from CRWD_engineered.csv
+2025-10-24 23:19:42,515 - core.legacy_feature_engineer - INFO - Created 31 features, 276 valid samples
+2025-10-24 23:19:42,517 - __main__ - ERROR - ❌ Batch prediction failed: Object of type float32 is not JSON serializable
+2025-10-24 23:19:48,868 - __main__ - INFO - 🚀 Initializing ML Analysis Platform...
+2025-10-24 23:19:48,871 - core.xgboost_trainer - INFO - Model loaded from xgboost_tuned_model.pkl
+2025-10-24 23:19:48,871 - core.hybrid_ensemble - INFO - XGBoost model loaded from xgboost_tuned_model.pkl
+2025-10-24 23:19:48,871 - __main__ - INFO - ✅ Models loaded successfully
+2025-10-24 23:19:48,871 - __main__ - INFO - ✅ Monitoring system initialized
+2025-10-24 23:19:48,871 - __main__ - INFO - 🔮 Running batch predictions on CRWD_engineered.csv
+2025-10-24 23:19:48,873 - core.data_processor - INFO - Loaded 276 rows from CRWD_engineered.csv
+2025-10-24 23:19:48,880 - core.legacy_feature_engineer - INFO - Created 31 features, 276 valid samples
+2025-10-24 23:19:48,882 - __main__ - INFO - ✅ Results saved to test_prediction.json
+2025-10-24 23:21:03,540 - __main__ - INFO - 🌐 Starting dashboard...
+2025-10-24 23:21:15,502 - __main__ - INFO - 🚀 Initializing ML Analysis Platform...
+2025-10-24 23:21:15,505 - core.xgboost_trainer - INFO - Model loaded from xgboost_tuned_model.pkl
+2025-10-24 23:21:15,505 - core.hybrid_ensemble - INFO - XGBoost model loaded from xgboost_tuned_model.pkl
+2025-10-24 23:21:15,505 - __main__ - INFO - ✅ Models loaded successfully
+2025-10-24 23:21:15,505 - __main__ - INFO - ✅ Monitoring system initialized
+2025-10-24 23:21:15,505 - __main__ - INFO - 🔮 Running batch predictions on CRWD_engineered.csv
+2025-10-24 23:21:15,507 - core.data_processor - INFO - Loaded 276 rows from CRWD_engineered.csv
+2025-10-24 23:21:15,515 - core.legacy_feature_engineer - INFO - Created 31 features, 276 valid samples
+2025-10-24 23:21:15,517 - __main__ - INFO - ✅ Results saved to deployment_test.json

@@ -1,0 +1,48 @@
+{
+  "model_version": "v1.0-kdj-enhanced-20251022",
+  "deployment_date": "2025-10-22T15:04:26.072557",
+  "xgboost_model_path": "/Users/ericpeterson/ml_analysis_platform/xgboost_tuned_model.pkl",
+  "xgboost_metadata": {
+    "total_experiments": 3,
+    "best_mae": 11.684269237393464,
+    "best_rmse": 15.12803048698394,
+    "best_mape": 2.577722945637006,
+    "hyperparameters": {
+      "colsample_bytree": 0.8,
+      "gamma": 0.0,
+      "learning_rate": 0.15000000000000002,
+      "max_depth": 10,
+      "min_child_weight": 3,
+      "n_estimators": 200,
+      "reg_alpha": 0.0,
+      "reg_lambda": 1.0,
+      "subsample": 0.8
+    },
+    "timestamp": "2025-10-22T18:03:07.085869"
+  },
+  "arima_classifier_status": "Validated & Ready",
+  "ensemble_weights": {
+    "arima_garch": 0.5,
+    "xgboost": 0.5
+  },
+  "feature_engineering_config": {
+    "kdj_indicators": [
+      "kdj_k",
+      "kdj_d",
+      "kdj_j",
+      "j_minus_d",
+      "j_position_relative_d"
+    ],
+    "total_features": 31,
+    "feature_validation": false,
+    "data_leakage_prevention": "shift-by-1 enforced"
+  },
+  "monitoring_enabled": true,
+  "alert_thresholds": {
+    "mae_degradation": 0.15,
+    "rmse_degradation": 0.15,
+    "directional_accuracy_min": 0.5,
+    "model_drift_detected": true,
+    "prediction_latency_ms": 100
+  }
+}
